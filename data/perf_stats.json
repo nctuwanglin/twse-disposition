@@ -121,6 +121,22 @@
   "period_end": "2026-09-30",
   "period_start": "2026-09-18"
  },
+ "2305:2026-11-23:2026-11-27": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "2305",
+  "during_pct": null,
+  "entry_close": null,
+  "exchange": "TWSE",
+  "exit_close": null,
+  "missing": [
+   "during_pct",
+   "after5_pct"
+  ],
+  "name": "全友",
+  "period_end": "2026-11-27",
+  "period_start": "2026-11-23"
+ },
  "2360:2026-11-09:2026-11-13": {
   "after5_date": "2026-11-20",
   "after5_overlap": false,
@@ -760,6 +776,21 @@
   "period_end": "2026-10-13",
   "period_start": "2026-10-06"
  },
+ "3491:2026-11-19:2026-11-27": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "3491",
+  "during_pct": -1.9867549668874163,
+  "entry_close": 1510.0,
+  "exchange": "TPEx",
+  "exit_close": 1480.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "昇達科",
+  "period_end": "2026-11-27",
+  "period_start": "2026-11-19"
+ },
  "3518:2026-10-07:2026-10-14": {
   "after5_date": "2026-10-21",
   "after5_overlap": false,
@@ -809,6 +840,28 @@
   "name": "台勝科",
   "period_end": "2026-11-13",
   "period_start": "2026-11-09"
+ },
+ "3532:2026-11-23:2026-11-27": {
+  "after5_overlap": true,
+  "after5_overlap_events": [
+   {
+    "code": "3532",
+    "period_end": "2026-12-02",
+    "period_start": "2026-11-26"
+   }
+  ],
+  "after5_pct": null,
+  "code": "3532",
+  "during_pct": -2.144772117962468,
+  "entry_close": 186.5,
+  "exchange": "TWSE",
+  "exit_close": 182.5,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "台勝科",
+  "period_end": "2026-11-27",
+  "period_start": "2026-11-23"
  },
  "3597:2026-10-14:2026-10-20": {
   "after5_date": "2026-10-29",
@@ -1175,6 +1228,28 @@
   "name": "達航科技",
   "period_end": "2026-11-05",
   "period_start": "2026-10-30"
+ },
+ "4577:2026-11-23:2026-11-27": {
+  "after5_overlap": true,
+  "after5_overlap_events": [
+   {
+    "code": "4577",
+    "period_end": "2026-12-02",
+    "period_start": "2026-11-26"
+   }
+  ],
+  "after5_pct": null,
+  "code": "4577",
+  "during_pct": -22.754491017964074,
+  "entry_close": 83.5,
+  "exchange": "TPEx",
+  "exit_close": 64.5,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "達航科技",
+  "period_end": "2026-11-27",
+  "period_start": "2026-11-23"
  },
  "4707:2026-07-09:2026-07-22": {
   "after5_overlap": false,
@@ -1669,6 +1744,21 @@
   "period_end": "2026-10-13",
   "period_start": "2026-10-06"
  },
+ "6538:2026-11-23:2026-11-27": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "6538",
+  "during_pct": 8.196721311475418,
+  "entry_close": 183.0,
+  "exchange": "TPEx",
+  "exit_close": 198.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "倉和",
+  "period_end": "2026-11-27",
+  "period_start": "2026-11-23"
+ },
  "6617:2026-07-08:2026-07-21": {
   "after5_overlap": false,
   "after5_pct": -20.873786407766993,
@@ -1884,16 +1974,14 @@
   "period_start": "2026-10-28"
  },
  "6751:2026-11-17:2026-11-23": {
+  "after5_date": "2026-11-30",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 11.549295774647895,
   "code": "6751",
   "during_pct": -37.16814159292036,
   "entry_close": 113.0,
   "exchange": "TPEx",
   "exit_close": 71.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "智聯服務",
   "period_end": "2026-11-23",
   "period_start": "2026-11-17"
@@ -1948,6 +2036,21 @@
   "name": "裕慶-KY",
   "period_end": "2026-10-15",
   "period_start": "2026-10-08"
+ },
+ "7584:2026-11-23:2026-11-27": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "7584",
+  "during_pct": -15.096359743040688,
+  "entry_close": 46.7,
+  "exchange": "TPEx",
+  "exit_close": 39.65,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "樂意",
+  "period_end": "2026-11-27",
+  "period_start": "2026-11-23"
  },
  "7610:2026-07-30:2026-08-07": {
   "after5_overlap": false,

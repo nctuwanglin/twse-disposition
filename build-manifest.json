@@ -2,10 +2,10 @@
   "announcement_asof": "2026-11-27",
   "artifacts": {
     "assets/health.js": "cb04c7f25d9f4eb20dba9fe2019f1fe2f14de3a81f65898debd7e9da9a693ce0",
-    "dispo.json": "e6b736d651e3beb841860ed984717eed9de703079f341ab14b7798f15223c054",
-    "index.html": "94897609e44a23f22df26fd78c85d7f549428fb66fe4e7306e34a622dd985f12"
+    "dispo.json": "7e92427e2a38aa81f35cf29a36e233e33a3760d68d524aac893e341f81bcfadf",
+    "index.html": "bfd8b6c8779365ee32f0b1c13fa362b3619e3cd0ba0d4aa0e73da7f1d8f1d6ff"
   },
-  "data_date": "2026-11-27",
+  "data_date": "2026-11-30",
   "generator": "69df15ba2b71",
   "mode": "live",
   "schema": 1,
@@ -21,13 +21,13 @@
       "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal",
       "error": null,
       "ok": true,
-      "rows": 88
+      "rows": 85
     },
     "tpex_quotes": {
-      "as_of": "20261127",
+      "as_of": "20261130",
       "error": null,
       "ok": true,
-      "rows": 981
+      "rows": 995
     },
     "tpex_warning": {
       "as_of": null,
@@ -36,15 +36,15 @@
       "rows": null
     },
     "trading_calendar": {
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "error": null,
       "ok": true,
-      "rows": 59
+      "rows": 60
     },
     "twse_notetrans": {
       "as_of": null,
-      "error": "格式驗證失敗：第 1 列缺少有效欄位 ('Code', 'RecentlyMetAttentionSecuritiesCriteria')",
-      "ok": false,
+      "error": null,
+      "ok": true,
       "rows": null
     },
     "twse_punish": {
@@ -52,10 +52,10 @@
       "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish",
       "error": null,
       "ok": true,
-      "rows": 59
+      "rows": 58
     },
     "twse_quotes": {
-      "as_of": "20261127",
+      "as_of": "20261130",
       "error": null,
       "ok": true,
       "rows": 1395
