@@ -1049,7 +1049,14 @@
   "period_start": "2026-08-03"
  },
  "3653:2026-11-24:2026-11-30": {
-  "after5_overlap": false,
+  "after5_overlap": true,
+  "after5_overlap_events": [
+   {
+    "code": "3653",
+    "period_end": "2026-12-09",
+    "period_start": "2026-12-03"
+   }
+  ],
   "after5_pct": null,
   "code": "3653",
   "during_pct": 41.38398914518318,
