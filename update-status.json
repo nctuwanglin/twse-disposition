@@ -1,16 +1,14 @@
 {
   "data_date": "2026-12-02",
-  "degraded_sources": [
-    "tpex_quotes"
-  ],
+  "degraded_sources": [],
   "last_attempt": {
-    "at": "2026-12-02T07:13:10Z",
-    "outcome": "partial",
-    "run_id": "46830501080"
+    "at": "2026-12-02T10:58:48Z",
+    "outcome": "success",
+    "run_id": "46866230267"
   },
-  "last_market_change_at": "2026-12-02T07:13:10Z",
-  "last_successful_check_at": "2026-12-02T07:13:10Z",
-  "market_hash": "160b30c919730ac4ec628ccc0bfcd7606e72eab419b5bb11086fe85960dca326",
+  "last_market_change_at": "2026-12-02T10:58:48Z",
+  "last_successful_check_at": "2026-12-02T10:58:48Z",
+  "market_hash": "43bb13b1c81b076cd921d2cbfc64dd79c873c3e513d2aace0a5319a59ec33a27",
   "pipeline_since_run_id": "37106777249",
   "pipeline_version": 2,
   "schema": 1,
@@ -26,13 +24,13 @@
       "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal",
       "error": null,
       "ok": true,
-      "rows": 83
+      "rows": 84
     },
     "tpex_quotes": {
-      "as_of": "20261201",
-      "error": "報價日 20261201 與 TWSE 20261202 不一致，已棄用",
-      "ok": false,
-      "rows": null
+      "as_of": "20261202",
+      "error": null,
+      "ok": true,
+      "rows": 993
     },
     "tpex_warning": {
       "as_of": null,
@@ -57,7 +55,7 @@
       "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish",
       "error": null,
       "ok": true,
-      "rows": 54
+      "rows": 56
     },
     "twse_quotes": {
       "as_of": "20261202",
