@@ -1,11 +1,11 @@
 {
-  "announcement_asof": "2026-11-27",
+  "announcement_asof": "2026-12-01",
   "artifacts": {
     "assets/health.js": "cb04c7f25d9f4eb20dba9fe2019f1fe2f14de3a81f65898debd7e9da9a693ce0",
-    "dispo.json": "981c68f5766d86abb196a882381830b90b7d1197a0612809022944064c1a0b7f",
-    "index.html": "6f44c8b8eb057e764630202fc5d761795de6ecffc8b7442474695ab7ba30ee16"
+    "dispo.json": "160b30c919730ac4ec628ccc0bfcd7606e72eab419b5bb11086fe85960dca326",
+    "index.html": "e99026fdb1bfab03a28ae29908576a4d314137025aa76e149eff0e4d5ecbf2f1"
   },
-  "data_date": "2026-11-30",
+  "data_date": "2026-12-02",
   "generator": "69df15ba2b71",
   "mode": "live",
   "schema": 1,
@@ -21,13 +21,13 @@
       "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal",
       "error": null,
       "ok": true,
-      "rows": 85
+      "rows": 83
     },
     "tpex_quotes": {
-      "as_of": "20261130",
-      "error": null,
-      "ok": true,
-      "rows": 995
+      "as_of": "20261201",
+      "error": "報價日 20261201 與 TWSE 20261202 不一致，已棄用",
+      "ok": false,
+      "rows": null
     },
     "tpex_warning": {
       "as_of": null,
@@ -36,10 +36,10 @@
       "rows": null
     },
     "trading_calendar": {
-      "as_of": "2026-11-30",
+      "as_of": "2026-12-02",
       "error": null,
       "ok": true,
-      "rows": 60
+      "rows": 42
     },
     "twse_notetrans": {
       "as_of": null,
@@ -52,13 +52,13 @@
       "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish",
       "error": null,
       "ok": true,
-      "rows": 58
+      "rows": 54
     },
     "twse_quotes": {
-      "as_of": "20261130",
+      "as_of": "20261202",
       "error": null,
       "ok": true,
-      "rows": 1395
+      "rows": 1396
     }
   }
 }

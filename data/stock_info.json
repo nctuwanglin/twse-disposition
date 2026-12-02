@@ -1650,5 +1650,11 @@
     "exchange": "TWSE",
     "tags": "",
     "sector": "生技醫療"
+  },
+  "6902": {
+    "name": "GOGOLOOK",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "數位雲端"
   }
 }
