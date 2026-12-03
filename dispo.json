@@ -290,20 +290,22 @@
    "criteria": "連續四次 (11/30–12/3)",
    "raw_criteria": "115年11月30日至115年12月03日連續四次<br>115年11月23日至115年12月03日等九個營業日已有五次",
    "thresholds": {
-    "current_close": 172.0,
-    "latest_date": "2026-12-03",
-    "history_days": 24,
+    "current_close": 166.0,
+    "latest_date": "2026-11-30",
+    "history_days": 21,
     "clause1": {
-     "ref_date": "2026-11-25",
-     "ref_close": 125.0,
-     "cum_pct": 37.6,
+     "ref_date": "2026-11-20",
+     "ref_close": 134.0,
+     "cum_pct": 23.88059701492537,
      "pct": 30.0,
-     "threshold": 162.5,
-     "diff_pct": -5.523255813953488,
-     "triggered": true
+     "threshold": 174.20000000000002,
+     "diff_pct": 4.939759036144588,
+     "triggered": false,
+     "next_session_ref_date": "2026-11-23",
+     "next_session_threshold": 163.15
     },
-    "vol_avg": 4730.347826086957,
-    "vol_days": 23
+    "vol_avg": 4322.1,
+    "vol_days": 20
    }
   },
   {
