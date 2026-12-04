@@ -1680,5 +1680,17 @@
     "exchange": "TWSE",
     "tags": "",
     "sector": "電子通路"
+  },
+  "2367": {
+    "name": "燿華",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "電子零組件"
+  },
+  "3105": {
+    "name": "穩懋",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "半導體"
   }
 }

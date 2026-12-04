@@ -137,16 +137,14 @@
   "period_start": "2026-09-18"
  },
  "2305:2026-11-23:2026-11-27": {
+  "after5_date": "2026-12-04",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 12.479201331114798,
   "code": "2305",
   "during_pct": 11.918063314711347,
   "entry_close": 26.85,
   "exchange": "TWSE",
   "exit_close": 30.05,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "全友",
   "period_end": "2026-11-27",
   "period_start": "2026-11-23"
@@ -566,6 +564,21 @@
   "period_end": "2026-10-23",
   "period_start": "2026-10-19"
  },
+ "3259:2026-11-27:2026-12-03": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "3259",
+  "during_pct": 28.93700787401574,
+  "entry_close": 5.08,
+  "exchange": "TPEx",
+  "exit_close": 6.55,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "鑫創",
+  "period_end": "2026-12-03",
+  "period_start": "2026-11-27"
+ },
  "3265:2026-10-14:2026-10-20": {
   "after5_date": "2026-10-29",
   "after5_overlap": false,
@@ -823,6 +836,13 @@
  "3441:2026-11-17:2026-11-25": {
   "after5_date": "2026-12-02",
   "after5_overlap": false,
+  "after5_overlap_events": [
+   {
+    "code": "3441",
+    "period_end": "2026-12-15",
+    "period_start": "2026-12-07"
+   }
+  ],
   "after5_pct": 35.20000000000001,
   "code": "3441",
   "during_pct": -29.97198879551821,
@@ -875,16 +895,14 @@
   "period_start": "2026-10-06"
  },
  "3491:2026-11-19:2026-11-27": {
+  "after5_date": "2026-12-04",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 9.459459459459453,
   "code": "3491",
   "during_pct": -1.9867549668874163,
   "entry_close": 1510.0,
   "exchange": "TPEx",
   "exit_close": 1480.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "昇達科",
   "period_end": "2026-11-27",
   "period_start": "2026-11-19"
@@ -940,6 +958,7 @@
   "period_start": "2026-11-09"
  },
  "3532:2026-11-23:2026-11-27": {
+  "after5_date": "2026-12-04",
   "after5_overlap": true,
   "after5_overlap_events": [
    {
@@ -948,15 +967,12 @@
     "period_start": "2026-11-26"
    }
   ],
-  "after5_pct": null,
+  "after5_pct": 12.328767123287676,
   "code": "3532",
   "during_pct": -2.144772117962468,
   "entry_close": 186.5,
   "exchange": "TWSE",
   "exit_close": 182.5,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "台勝科",
   "period_end": "2026-11-27",
   "period_start": "2026-11-23"
@@ -2313,16 +2329,14 @@
   "period_start": "2026-10-08"
  },
  "7584:2026-11-23:2026-11-27": {
+  "after5_date": "2026-12-04",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 3.5308953341740112,
   "code": "7584",
   "during_pct": -15.096359743040688,
   "entry_close": 46.7,
   "exchange": "TPEx",
   "exit_close": 39.65,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "樂意",
   "period_end": "2026-11-27",
   "period_start": "2026-11-23"
@@ -2430,6 +2444,21 @@
   "period_end": "2026-10-06",
   "period_start": "2026-09-30"
  },
+ "7827:2026-11-27:2026-12-03": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "7827",
+  "during_pct": 6.961178045515393,
+  "entry_close": 74.7,
+  "exchange": "TWSE",
+  "exit_close": 79.9,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "漢康-KY創",
+  "period_end": "2026-12-03",
+  "period_start": "2026-11-27"
+ },
  "7828:2026-08-03:2026-08-07": {
   "after5_overlap": false,
   "after5_pct": 0.5847953216374213,
@@ -2463,6 +2492,21 @@
   "name": "漢測",
   "period_end": "2026-11-30",
   "period_start": "2026-11-24"
+ },
+ "7856:2026-11-27:2026-12-03": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "7856",
+  "during_pct": 25.31645569620253,
+  "entry_close": 1580.0,
+  "exchange": "TPEx",
+  "exit_close": 1980.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "漢測",
+  "period_end": "2026-12-03",
+  "period_start": "2026-11-27"
  },
  "8021:2026-09-23:2026-10-01": {
   "after5_date": "2026-10-08",
@@ -2850,7 +2894,14 @@
   "period_start": "2026-10-05"
  },
  "8996:2026-11-24:2026-11-30": {
-  "after5_overlap": false,
+  "after5_overlap": true,
+  "after5_overlap_events": [
+   {
+    "code": "8996",
+    "period_end": "2026-12-11",
+    "period_start": "2026-12-07"
+   }
+  ],
   "after5_pct": null,
   "code": "8996",
   "during_pct": 17.715617715617714,
