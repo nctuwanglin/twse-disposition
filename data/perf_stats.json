@@ -1422,6 +1422,7 @@
   "period_start": "2026-10-30"
  },
  "4577:2026-11-23:2026-11-27": {
+  "after5_date": "2026-12-04",
   "after5_overlap": true,
   "after5_overlap_events": [
    {
@@ -1430,15 +1431,12 @@
     "period_start": "2026-11-26"
    }
   ],
-  "after5_pct": null,
+  "after5_pct": 55.038759689922486,
   "code": "4577",
   "during_pct": -22.754491017964074,
   "entry_close": 83.5,
   "exchange": "TPEx",
   "exit_close": 64.5,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "達航科技",
   "period_end": "2026-11-27",
   "period_start": "2026-11-23"
@@ -2008,16 +2006,14 @@
   "period_start": "2026-10-06"
  },
  "6538:2026-11-23:2026-11-27": {
+  "after5_date": "2026-12-04",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 16.666666666666675,
   "code": "6538",
   "during_pct": 8.196721311475418,
   "entry_close": 183.0,
   "exchange": "TPEx",
   "exit_close": 198.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "倉和",
   "period_end": "2026-11-27",
   "period_start": "2026-11-23"
