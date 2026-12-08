@@ -1728,5 +1728,29 @@
     "exchange": "TWSE",
     "tags": "",
     "sector": "其他"
+  },
+  "5490": {
+    "name": "同亨",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "電腦及週邊設備"
+  },
+  "6245": {
+    "name": "立端",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "通信網路"
+  },
+  "6590": {
+    "name": "普鴻",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "資訊服務"
+  },
+  "6865": {
+    "name": "偉康科技",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "數位雲端"
   }
 }
