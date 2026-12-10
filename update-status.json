@@ -4,13 +4,13 @@
     "twse_notetrans"
   ],
   "last_attempt": {
-    "at": "2026-12-10T00:18:57Z",
+    "at": "2026-12-10T03:12:34Z",
     "outcome": "partial",
-    "run_id": "48438447305"
+    "run_id": "48462483648"
   },
-  "last_market_change_at": "2026-12-10T00:18:57Z",
-  "last_successful_check_at": "2026-12-10T00:18:57Z",
-  "market_hash": "e173682e0a7780c3917f92c6aecdd9974fb374e6536b06e8713b1fac4d8808a3",
+  "last_market_change_at": "2026-12-10T03:12:34Z",
+  "last_successful_check_at": "2026-12-10T03:12:34Z",
+  "market_hash": "172c9da4c707e1def593e86439101ac9130069a80b8a85b3a302bb268d39699c",
   "pipeline_since_run_id": "37106777249",
   "pipeline_version": 2,
   "schema": 1,
@@ -54,11 +54,10 @@
     },
     "twse_punish": {
       "as_of": null,
-      "endpoint": "https://openapi.twse.com.tw/v1/announcement/punish",
+      "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish",
       "error": null,
-      "fallback_reason": "HTTPError: HTTP Error 404: ",
       "ok": true,
-      "rows": 7
+      "rows": 59
     },
     "twse_quotes": {
       "as_of": "20261209",
