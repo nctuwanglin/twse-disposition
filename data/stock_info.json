@@ -1752,5 +1752,11 @@
     "exchange": "TPEx",
     "tags": "",
     "sector": "數位雲端"
+  },
+  "8155": {
+    "name": "博智",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "電子零組件"
   }
 }
