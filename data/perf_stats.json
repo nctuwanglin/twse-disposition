@@ -559,16 +559,14 @@
   "period_start": "2026-10-19"
  },
  "3259:2026-11-27:2026-12-03": {
+  "after5_date": "2026-12-10",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -2.1374045801526687,
   "code": "3259",
   "during_pct": 28.93700787401574,
   "entry_close": 5.08,
   "exchange": "TPEx",
   "exit_close": 6.55,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "鑫創",
   "period_end": "2026-12-03",
   "period_start": "2026-11-27"
@@ -1094,6 +1092,21 @@
   "period_end": "2026-11-30",
   "period_start": "2026-11-24"
  },
+ "3653:2026-12-03:2026-12-09": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "3653",
+  "during_pct": -9.990300678952469,
+  "entry_close": 5155.0,
+  "exchange": "TWSE",
+  "exit_close": 4640.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "健策",
+  "period_end": "2026-12-09",
+  "period_start": "2026-12-03"
+ },
  "3675:2026-07-22:2026-08-04": {
   "after5_overlap": false,
   "after5_pct": 7.920792079207928,
@@ -1118,6 +1131,21 @@
   "name": "碩禾",
   "period_end": "2026-11-06",
   "period_start": "2026-11-02"
+ },
+ "3691:2026-12-03:2026-12-09": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "3691",
+  "during_pct": 1.1811023622047223,
+  "entry_close": 127.0,
+  "exchange": "TPEx",
+  "exit_close": 128.5,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "碩禾",
+  "period_end": "2026-12-09",
+  "period_start": "2026-12-03"
  },
  "3693:2026-11-25:2026-12-01": {
   "after5_date": "2026-12-08",
@@ -2445,16 +2473,14 @@
   "period_start": "2026-09-30"
  },
  "7827:2026-11-27:2026-12-03": {
+  "after5_date": "2026-12-10",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 4.630788485606985,
   "code": "7827",
   "during_pct": 6.961178045515393,
   "entry_close": 74.7,
   "exchange": "TWSE",
   "exit_close": 79.9,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "漢康-KY創",
   "period_end": "2026-12-03",
   "period_start": "2026-11-27"
@@ -2492,16 +2518,14 @@
   "period_start": "2026-11-24"
  },
  "7856:2026-11-27:2026-12-03": {
+  "after5_date": "2026-12-10",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -13.888888888888884,
   "code": "7856",
   "during_pct": 25.31645569620253,
   "entry_close": 1580.0,
   "exchange": "TPEx",
   "exit_close": 1980.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "漢測",
   "period_end": "2026-12-03",
   "period_start": "2026-11-27"
@@ -2919,5 +2943,20 @@
   "name": "美德醫療-DR",
   "period_end": "2026-10-20",
   "period_start": "2026-10-14"
+ },
+ "9103:2026-12-03:2026-12-09": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "9103",
+  "during_pct": -1.505376344086029,
+  "entry_close": 4.65,
+  "exchange": "TWSE",
+  "exit_close": 4.58,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "美德醫療-DR",
+  "period_end": "2026-12-09",
+  "period_start": "2026-12-03"
  }
 }

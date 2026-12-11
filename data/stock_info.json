@@ -1758,5 +1758,11 @@
     "exchange": "TPEx",
     "tags": "",
     "sector": "電子零組件"
+  },
+  "3051": {
+    "name": "力特",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "光電"
   }
 }
