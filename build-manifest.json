@@ -2,8 +2,8 @@
   "announcement_asof": "2026-12-10",
   "artifacts": {
     "assets/health.js": "cb04c7f25d9f4eb20dba9fe2019f1fe2f14de3a81f65898debd7e9da9a693ce0",
-    "dispo.json": "bf24fe0aac2226e7b23650e76ba45a63106438aa2183a32bb1d968ceb62af555",
-    "index.html": "23c48a533cdd7eb130f4fc45956ec6e9f69cee818057dc1e6990443f33a33535"
+    "dispo.json": "3985323f65222c310d633449a69e3c7c88914a12b718a1da513db5f0efb97725",
+    "index.html": "ffff50fa020dd7d06af12a8a4551b20720607b6f41c5077b01c0d07d32b4a9b5"
   },
   "data_date": "2026-12-10",
   "generator": "69df15ba2b71",
@@ -24,10 +24,10 @@
       "rows": 86
     },
     "tpex_quotes": {
-      "as_of": "20261210",
-      "error": null,
-      "ok": true,
-      "rows": 992
+      "as_of": null,
+      "error": "HTTPError: HTTP Error 525: <none>",
+      "ok": false,
+      "rows": null
     },
     "tpex_warning": {
       "as_of": null,
