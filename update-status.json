@@ -1,16 +1,14 @@
 {
-  "data_date": "2026-12-09",
-  "degraded_sources": [
-    "twse_notetrans"
-  ],
+  "data_date": "2026-12-10",
+  "degraded_sources": [],
   "last_attempt": {
-    "at": "2026-12-10T03:12:34Z",
-    "outcome": "partial",
-    "run_id": "48462483648"
+    "at": "2026-12-11T02:50:50Z",
+    "outcome": "success",
+    "run_id": "48701139775"
   },
-  "last_market_change_at": "2026-12-10T03:12:34Z",
-  "last_successful_check_at": "2026-12-10T03:12:34Z",
-  "market_hash": "172c9da4c707e1def593e86439101ac9130069a80b8a85b3a302bb268d39699c",
+  "last_market_change_at": "2026-12-11T02:50:50Z",
+  "last_successful_check_at": "2026-12-11T02:50:50Z",
+  "market_hash": "bf24fe0aac2226e7b23650e76ba45a63106438aa2183a32bb1d968ceb62af555",
   "pipeline_since_run_id": "37106777249",
   "pipeline_version": 2,
   "schema": 1,
@@ -26,13 +24,13 @@
       "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal",
       "error": null,
       "ok": true,
-      "rows": 85
+      "rows": 86
     },
     "tpex_quotes": {
-      "as_of": "20261209",
+      "as_of": "20261210",
       "error": null,
       "ok": true,
-      "rows": 978
+      "rows": 992
     },
     "tpex_warning": {
       "as_of": null,
@@ -41,15 +39,15 @@
       "rows": null
     },
     "trading_calendar": {
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "error": null,
       "ok": true,
-      "rows": 47
+      "rows": 48
     },
     "twse_notetrans": {
       "as_of": null,
-      "error": "格式驗證失敗：第 1 列缺少有效欄位 ('Code', 'RecentlyMetAttentionSecuritiesCriteria')",
-      "ok": false,
+      "error": null,
+      "ok": true,
       "rows": null
     },
     "twse_punish": {
@@ -60,10 +58,10 @@
       "rows": 59
     },
     "twse_quotes": {
-      "as_of": "20261209",
+      "as_of": "20261210",
       "error": null,
       "ok": true,
-      "rows": 1398
+      "rows": 1399
     }
   }
 }
