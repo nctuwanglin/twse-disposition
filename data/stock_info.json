@@ -1764,5 +1764,17 @@
     "exchange": "TWSE",
     "tags": "",
     "sector": "光電"
+  },
+  "1591": {
+    "name": "駿吉-KY",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "電機機械"
+  },
+  "1799": {
+    "name": "易威",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "生技醫療"
   }
 }

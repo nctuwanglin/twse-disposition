@@ -1,20 +1,20 @@
 {
  "schema": 1,
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "live",
  "taiex": {
-  "收盤指數": "38880.12",
-  "漲跌點數": "246.83",
-  "漲跌百分比": "0.64",
-  "漲跌": "+",
-  "日期": "1151210"
+  "收盤指數": "36814.39",
+  "漲跌點數": "2065.73",
+  "漲跌百分比": "5.31",
+  "漲跌": "-",
+  "日期": "1151211"
  },
  "counts": {
-  "active": 17,
-  "twse": 7,
+  "active": 15,
+  "twse": 5,
   "tpex": 10,
   "second": 2,
-  "notetrans": 5
+  "notetrans": 6
  },
  "active": [
   {
@@ -27,9 +27,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 7,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 133.0,
+   "change_pct": -9.830508474576272,
+   "vol_k": 284
   },
   {
    "code": "3529",
@@ -41,9 +41,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 3095.0,
+   "change_pct": -3.881987577639751,
+   "vol_k": 1122
   },
   {
    "code": "4577",
@@ -55,9 +55,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 4,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 93.6,
+   "change_pct": -10.0,
+   "vol_k": 197
   },
   {
    "code": "5490",
@@ -69,9 +69,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 42.1,
+   "change_pct": 1.3237063778580023,
+   "vol_k": 5309
   },
   {
    "code": "6245",
@@ -83,9 +83,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 111.5,
+   "change_pct": -5.9071729957805905,
+   "vol_k": 2562
   },
   {
    "code": "6590",
@@ -97,9 +97,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 169.5,
+   "change_pct": 9.70873786407767,
+   "vol_k": 1118
   },
   {
    "code": "6690",
@@ -111,9 +111,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 298.0,
+   "change_pct": -8.307692307692308,
+   "vol_k": 1080
   },
   {
    "code": "6865",
@@ -125,9 +125,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 46.5,
+   "change_pct": 2.4229074889867848,
+   "vol_k": 371
   },
   {
    "code": "6870",
@@ -139,37 +139,23 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 569.0,
+   "change_pct": -9.968354430379748,
+   "vol_k": 213
   },
   {
-   "code": "7717",
-   "name": "萊德光電-KY",
+   "code": "8155",
+   "name": "博智",
    "exchange": "TPEx",
-   "ann_date": "2026-12-03",
-   "period_start": "2026-12-04",
-   "period_end": "2026-12-10",
-   "auction": "2分撮合",
-   "disp_count": 1,
-   "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
-  },
-  {
-   "code": "2313",
-   "name": "華通",
-   "exchange": "TWSE",
-   "ann_date": "2026-12-03",
-   "period_start": "2026-12-04",
-   "period_end": "2026-12-10",
+   "ann_date": "2026-12-10",
+   "period_start": "2026-12-11",
+   "period_end": "2026-12-17",
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 226.0,
-   "change_pct": 5.361305361305361,
-   "vol_k": 12798
+   "close": 156.5,
+   "change_pct": -9.798270893371757,
+   "vol_k": 701
   },
   {
    "code": "2485",
@@ -181,9 +167,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 35.3,
-   "change_pct": 0.5698005698005699,
-   "vol_k": 1423
+   "close": 32.9,
+   "change_pct": -6.79886685552408,
+   "vol_k": 1524
   },
   {
    "code": "6213",
@@ -195,9 +181,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 5,
-   "close": 514.0,
-   "change_pct": -1.9083969465648856,
-   "vol_k": 3629
+   "close": 463.0,
+   "change_pct": -9.922178988326849,
+   "vol_k": 2238
   },
   {
    "code": "6272",
@@ -209,23 +195,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 24.7,
-   "change_pct": -5.0,
-   "vol_k": 311
-  },
-  {
-   "code": "6908",
-   "name": "宏碁遊戲-創",
-   "exchange": "TWSE",
-   "ann_date": "2026-12-03",
-   "period_start": "2026-12-04",
-   "period_end": "2026-12-10",
-   "auction": "2分撮合",
-   "disp_count": 1,
-   "career_count": 1,
-   "close": 29.1,
-   "change_pct": 4.676258992805756,
-   "vol_k": 141
+   "close": 23.7,
+   "change_pct": -4.048582995951417,
+   "vol_k": 205
   },
   {
    "code": "8466",
@@ -237,9 +209,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 19.15,
-   "change_pct": 1.0554089709762535,
-   "vol_k": 72
+   "close": 19.25,
+   "change_pct": 0.5221932114882507,
+   "vol_k": 138
   },
   {
    "code": "8996",
@@ -251,143 +223,216 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 5,
-   "close": 1290.0,
-   "change_pct": 5.737704918032787,
-   "vol_k": 504
+   "close": 1215.0,
+   "change_pct": -5.813953488372093,
+   "vol_k": 475
   }
  ],
  "upcoming": [
   {
-   "code": "8155",
-   "name": "博智",
+   "code": "3529",
+   "name": "力旺",
    "exchange": "TPEx",
-   "ann_date": "2026-12-10",
-   "period_start": "2026-12-11",
-   "period_end": "2026-12-17",
+   "ann_date": "2026-12-11",
+   "period_start": "2026-12-14",
+   "period_end": "2026-12-18",
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
-  }
- ],
- "notetrans": [
+   "close": 3095.0,
+   "change_pct": -3.881987577639751,
+   "vol_k": 1122
+  },
   {
    "code": "3051",
    "name": "力特",
    "exchange": "TWSE",
-   "criteria": "連續二次 (12/9–12/10)",
-   "raw_criteria": "115年12月9日至115年12月10日連續二次",
+   "ann_date": "2026-12-11",
+   "period_start": "2026-12-14",
+   "period_end": "2026-12-18",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 1,
+   "close": 23.9,
+   "change_pct": -2.845528455284553,
+   "vol_k": 12009
+  }
+ ],
+ "notetrans": [
+  {
+   "code": "1591",
+   "name": "駿吉-KY",
+   "exchange": "TPEx",
+   "criteria": "連續二次 (12/10–12/11)",
+   "raw_criteria": "115年12月10日至115年12月11日連續二次",
    "thresholds": {
-    "current_close": 24.6,
-    "latest_date": "2026-12-10",
-    "history_days": 29,
+    "current_close": 44.6,
+    "latest_date": "2026-12-11",
+    "history_days": 30,
     "clause1": {
-     "ref_date": "2026-12-02",
-     "ref_close": 17.0,
-     "cum_pct": 44.70588235294118,
-     "pct": 32.0,
-     "threshold": 22.44,
-     "diff_pct": -8.780487804878048,
+     "ref_date": "2026-12-03",
+     "ref_close": 32.9,
+     "cum_pct": 35.562310030395146,
+     "pct": 30.0,
+     "threshold": 42.77,
+     "diff_pct": -4.103139013452911,
      "triggered": true
     },
-    "vol_avg": 1901.3214285714287,
-    "vol_days": 28
+    "clause2": {
+     "ref_date": "2026-11-02",
+     "ref_close": 33.65,
+     "cum_pct": 32.540861812778616,
+     "pct": 100.0,
+     "threshold": 67.3,
+     "diff_pct": 50.896860986547075,
+     "triggered": false
+    },
+    "vol_avg": 282.37931034482756,
+    "vol_days": 29
    }
   },
   {
-   "code": "3491",
-   "name": "昇達科",
+   "code": "1799",
+   "name": "易威",
    "exchange": "TPEx",
-   "criteria": "115年11月30日至115年12月10日等九個營業日已有五",
-   "raw_criteria": "115年11月30日至115年12月10日等九個營業日已有五次",
+   "criteria": "連續二次 (12/10–12/11)",
+   "raw_criteria": "115年12月10日至115年12月11日連續二次",
    "thresholds": {
-    "current_close": 1555.0,
-    "latest_date": "2026-12-10",
-    "history_days": 29,
+    "current_close": 31.7,
+    "latest_date": "2026-12-11",
+    "history_days": 30,
     "clause1": {
-     "ref_date": "2026-12-02",
-     "ref_close": 1635.0,
-     "cum_pct": -4.892966360856269,
+     "ref_date": "2026-12-03",
+     "ref_close": 21.05,
+     "cum_pct": 50.593824228028495,
      "pct": 30.0,
-     "threshold": 2125.5,
-     "diff_pct": 36.68810289389067,
+     "threshold": 27.365000000000002,
+     "diff_pct": -13.675078864353305,
+     "triggered": true
+    },
+    "clause2": {
+     "ref_date": "2026-11-02",
+     "ref_close": 26.35,
+     "cum_pct": 20.30360531309297,
+     "pct": 100.0,
+     "threshold": 52.7,
+     "diff_pct": 66.24605678233439,
+     "triggered": false
+    },
+    "vol_avg": 211.0344827586207,
+    "vol_days": 29
+   }
+  },
+  {
+   "code": "4174",
+   "name": "浩鼎",
+   "exchange": "TPEx",
+   "criteria": "連續二次 (12/10–12/11)",
+   "raw_criteria": "115年12月10日至115年12月11日連續二次",
+   "thresholds": {
+    "current_close": 106.0,
+    "latest_date": "2026-12-11",
+    "history_days": 28,
+    "clause1": {
+     "ref_date": "2026-12-03",
+     "ref_close": 71.2,
+     "cum_pct": 48.876404494382015,
+     "pct": 30.0,
+     "threshold": 92.56,
+     "diff_pct": -12.679245283018867,
+     "triggered": true
+    },
+    "vol_avg": 1899.3333333333333,
+    "vol_days": 27
+   }
+  },
+  {
+   "code": "5490",
+   "name": "同亨",
+   "exchange": "TPEx",
+   "criteria": "連續二次 (12/10–12/11)",
+   "raw_criteria": "115年12月10日至115年12月11日連續二次",
+   "thresholds": {
+    "current_close": 42.1,
+    "latest_date": "2026-12-11",
+    "history_days": 30,
+    "clause1": {
+     "ref_date": "2026-12-03",
+     "ref_close": 29.6,
+     "cum_pct": 42.229729729729726,
+     "pct": 30.0,
+     "threshold": 38.480000000000004,
+     "diff_pct": -8.598574821852726,
+     "triggered": true
+    },
+    "clause2": {
+     "ref_date": "2026-11-02",
+     "ref_close": 24.35,
+     "cum_pct": 72.8952772073922,
+     "pct": 100.0,
+     "threshold": 48.7,
+     "diff_pct": 15.676959619952497,
+     "triggered": false
+    },
+    "vol_avg": 4880.0,
+    "vol_days": 29
+   }
+  },
+  {
+   "code": "6590",
+   "name": "普鴻",
+   "exchange": "TPEx",
+   "criteria": "連續二次 (12/10–12/11)",
+   "raw_criteria": "115年12月10日至115年12月11日連續二次",
+   "thresholds": {
+    "current_close": 169.5,
+    "latest_date": "2026-12-11",
+    "history_days": 30,
+    "clause1": {
+     "ref_date": "2026-12-03",
+     "ref_close": 96.7,
+     "cum_pct": 75.28438469493278,
+     "pct": 30.0,
+     "threshold": 125.71000000000001,
+     "diff_pct": -25.834808259587017,
+     "triggered": true
+    },
+    "clause2": {
+     "ref_date": "2026-11-02",
+     "ref_close": 84.3,
+     "cum_pct": 101.067615658363,
+     "pct": 100.0,
+     "threshold": 168.6,
+     "diff_pct": -0.530973451327437,
+     "triggered": true
+    },
+    "vol_avg": 696.7586206896551,
+    "vol_days": 29
+   }
+  },
+  {
+   "code": "6865",
+   "name": "偉康科技",
+   "exchange": "TPEx",
+   "criteria": "連續二次 (12/10–12/11)",
+   "raw_criteria": "115年12月10日至115年12月11日連續二次",
+   "thresholds": {
+    "current_close": 28.2,
+    "latest_date": "2026-11-30",
+    "history_days": 21,
+    "clause1": {
+     "ref_date": "2026-11-20",
+     "ref_close": 29.9,
+     "cum_pct": -5.685618729096988,
+     "pct": 30.0,
+     "threshold": 38.87,
+     "diff_pct": 37.83687943262411,
      "triggered": false,
-     "next_session_ref_date": "2026-12-03",
-     "next_session_threshold": 2333.5
+     "next_session_ref_date": "2026-11-23",
+     "next_session_threshold": 36.465
     },
-    "vol_avg": 2498.8214285714284,
-    "vol_days": 28
-   }
-  },
-  {
-   "code": "3529",
-   "name": "力旺",
-   "exchange": "TPEx",
-   "criteria": "連續二次 (12/9–12/10)",
-   "raw_criteria": "115年12月09日至115年12月10日連續二次",
-   "thresholds": {
-    "current_close": 3220.0,
-    "latest_date": "2026-12-10",
-    "history_days": 29,
-    "clause1": {
-     "ref_date": "2026-12-02",
-     "ref_close": 2170.0,
-     "cum_pct": 48.38709677419355,
-     "pct": 30.0,
-     "threshold": 2821.0,
-     "diff_pct": -12.391304347826088,
-     "triggered": true
-    },
-    "vol_avg": 1358.5357142857142,
-    "vol_days": 28
-   }
-  },
-  {
-   "code": "6690",
-   "name": "安碁資訊",
-   "exchange": "TPEx",
-   "criteria": "連續二次 (12/9–12/10)",
-   "raw_criteria": "115年12月09日至115年12月10日連續二次",
-   "thresholds": {
-    "current_close": 325.0,
-    "latest_date": "2026-12-10",
-    "history_days": 29,
-    "clause1": {
-     "ref_date": "2026-12-02",
-     "ref_close": 232.0,
-     "cum_pct": 40.08620689655172,
-     "pct": 30.0,
-     "threshold": 301.6,
-     "diff_pct": -7.199999999999992,
-     "triggered": true
-    },
-    "vol_avg": 1834.2142857142858,
-    "vol_days": 28
-   }
-  },
-  {
-   "code": "7714",
-   "name": "創泓科技",
-   "exchange": "TPEx",
-   "criteria": "連續二次 (12/9–12/10)",
-   "raw_criteria": "115年12月09日至115年12月10日連續二次",
-   "thresholds": {
-    "current_close": 207.0,
-    "latest_date": "2026-12-10",
-    "history_days": 29,
-    "clause1": {
-     "ref_date": "2026-12-02",
-     "ref_close": 143.5,
-     "cum_pct": 44.25087108013937,
-     "pct": 30.0,
-     "threshold": 186.55,
-     "diff_pct": -9.879227053140092,
-     "triggered": true
-    },
-    "vol_avg": 424.39285714285717,
-    "vol_days": 28
+    "vol_avg": 351.95,
+    "vol_days": 20
    }
   }
  ],
@@ -402,9 +447,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 67.1,
+   "change_pct": -9.93288590604027,
+   "vol_k": 1800
   },
   {
    "code": "3081",
@@ -416,9 +461,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 1525.0,
+   "change_pct": -9.763313609467456,
+   "vol_k": 329
   },
   {
    "code": "3162",
@@ -430,9 +475,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 55.4,
+   "change_pct": -6.890756302521008,
+   "vol_k": 1622
   },
   {
    "code": "3259",
@@ -458,9 +503,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 4,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 39.05,
+   "change_pct": -5.103280680437424,
+   "vol_k": 546
   },
   {
    "code": "3287",
@@ -472,9 +517,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 4,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 39.05,
+   "change_pct": -5.103280680437424,
+   "vol_k": 546
   },
   {
    "code": "3354",
@@ -486,9 +531,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 24.45,
+   "change_pct": -9.27643784786642,
+   "vol_k": 290
   },
   {
    "code": "3354",
@@ -500,9 +545,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 24.45,
+   "change_pct": -9.27643784786642,
+   "vol_k": 290
   },
   {
    "code": "3363",
@@ -514,9 +559,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 243.5,
+   "change_pct": -9.981515711645102,
+   "vol_k": 826
   },
   {
    "code": "3374",
@@ -528,9 +573,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 292.5,
+   "change_pct": -9.861325115562405,
+   "vol_k": 2400
   },
   {
    "code": "3441",
@@ -542,9 +587,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 7,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 133.0,
+   "change_pct": -9.830508474576272,
+   "vol_k": 284
   },
   {
    "code": "3441",
@@ -556,9 +601,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 7,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 133.0,
+   "change_pct": -9.830508474576272,
+   "vol_k": 284
   },
   {
    "code": "3491",
@@ -570,9 +615,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 1410.0,
+   "change_pct": -9.32475884244373,
+   "vol_k": 1432
   },
   {
    "code": "3691",
@@ -584,9 +629,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 112.5,
+   "change_pct": -5.46218487394958,
+   "vol_k": 2163
   },
   {
    "code": "3691",
@@ -598,9 +643,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 112.5,
+   "change_pct": -5.46218487394958,
+   "vol_k": 2163
   },
   {
    "code": "3693",
@@ -612,9 +657,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 447.5,
+   "change_pct": -8.11088295687885,
+   "vol_k": 802
   },
   {
    "code": "4174",
@@ -626,9 +671,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 106.0,
+   "change_pct": 6.425702811244981,
+   "vol_k": 4686
   },
   {
    "code": "4534",
@@ -640,9 +685,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 24.7,
+   "change_pct": -5.363984674329502,
+   "vol_k": 240
   },
   {
    "code": "4542",
@@ -654,9 +699,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 5,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 169.0,
+   "change_pct": -9.866666666666667,
+   "vol_k": 305
   },
   {
    "code": "4542",
@@ -668,9 +713,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 5,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 169.0,
+   "change_pct": -9.866666666666667,
+   "vol_k": 305
   },
   {
    "code": "4577",
@@ -682,9 +727,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 4,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 93.6,
+   "change_pct": -10.0,
+   "vol_k": 197
   },
   {
    "code": "4577",
@@ -696,9 +741,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 4,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 93.6,
+   "change_pct": -10.0,
+   "vol_k": 197
   },
   {
    "code": "4577",
@@ -710,9 +755,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 4,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 93.6,
+   "change_pct": -10.0,
+   "vol_k": 197
   },
   {
    "code": "4716",
@@ -724,9 +769,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 12.4,
+   "change_pct": -0.8,
+   "vol_k": 763
   },
   {
    "code": "5013",
@@ -738,23 +783,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
-  },
-  {
-   "code": "5205",
-   "name": "中茂",
-   "exchange": "TPEx",
-   "ann_date": "2026-10-22",
-   "period_start": "2026-10-23",
-   "period_end": "2026-10-30",
-   "auction": "2分撮合",
-   "disp_count": 1,
-   "career_count": 3,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 42.65,
+   "change_pct": 2.278177458033573,
+   "vol_k": 2663
   },
   {
    "code": "5475",
@@ -766,9 +797,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 4,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 164.5,
+   "change_pct": 7.868852459016394,
+   "vol_k": 18336
   },
   {
    "code": "6140",
@@ -780,9 +811,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 38.35,
+   "change_pct": -4.005006257822278,
+   "vol_k": 30898
   },
   {
    "code": "6538",
@@ -794,9 +825,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 204.5,
+   "change_pct": -9.911894273127754,
+   "vol_k": 1193
   },
   {
    "code": "6697",
@@ -808,9 +839,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 52.9,
+   "change_pct": -5.197132616487455,
+   "vol_k": 2143
   },
   {
    "code": "6697",
@@ -822,9 +853,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 52.9,
+   "change_pct": -5.197132616487455,
+   "vol_k": 2143
   },
   {
    "code": "6751",
@@ -836,9 +867,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 66.8,
+   "change_pct": -6.442577030812326,
+   "vol_k": 775
   },
   {
    "code": "6751",
@@ -850,9 +881,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 66.8,
+   "change_pct": -6.442577030812326,
+   "vol_k": 775
   },
   {
    "code": "6925",
@@ -864,9 +895,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 104.0,
+   "change_pct": -9.956709956709958,
+   "vol_k": 2701
   },
   {
    "code": "7584",
@@ -878,9 +909,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 32.95,
+   "change_pct": -9.972677595628415,
+   "vol_k": 120
   },
   {
    "code": "7717",
@@ -892,9 +923,23 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 682.0,
+   "change_pct": -6.0606060606060606,
+   "vol_k": 1942
+  },
+  {
+   "code": "7717",
+   "name": "萊德光電-KY",
+   "exchange": "TPEx",
+   "ann_date": "2026-12-03",
+   "period_start": "2026-12-04",
+   "period_end": "2026-12-10",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 2,
+   "close": 682.0,
+   "change_pct": -6.0606060606060606,
+   "vol_k": 1942
   },
   {
    "code": "7856",
@@ -906,9 +951,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 1535.0,
+   "change_pct": -9.970674486803519,
+   "vol_k": 213
   },
   {
    "code": "7856",
@@ -920,9 +965,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 1535.0,
+   "change_pct": -9.970674486803519,
+   "vol_k": 213
   },
   {
    "code": "8042",
@@ -934,9 +979,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 74.1,
+   "change_pct": -9.854014598540147,
+   "vol_k": 1288
   },
   {
    "code": "8084",
@@ -962,9 +1007,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 177.0,
+   "change_pct": -6.842105263157896,
+   "vol_k": 2534
   },
   {
    "code": "8099",
@@ -976,9 +1021,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 177.0,
+   "change_pct": -6.842105263157896,
+   "vol_k": 2534
   },
   {
    "code": "8272",
@@ -990,9 +1035,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 125.5,
+   "change_pct": 0.4,
+   "vol_k": 1307
   },
   {
    "code": "8291",
@@ -1004,37 +1049,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 6,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
-  },
-  {
-   "code": "8358",
-   "name": "金居",
-   "exchange": "TPEx",
-   "ann_date": "2026-10-22",
-   "period_start": "2026-10-23",
-   "period_end": "2026-10-30",
-   "auction": "2分撮合",
-   "disp_count": 1,
-   "career_count": 4,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
-  },
-  {
-   "code": "8437",
-   "name": "大地-KY",
-   "exchange": "TPEx",
-   "ann_date": "2026-10-22",
-   "period_start": "2026-10-23",
-   "period_end": "2026-10-30",
-   "auction": "2分撮合",
-   "disp_count": 1,
-   "career_count": 1,
-   "close": null,
-   "change_pct": null,
-   "vol_k": null
+   "close": 39.6,
+   "change_pct": -0.37735849056603776,
+   "vol_k": 8
   },
   {
    "code": "2305",
@@ -1046,9 +1063,23 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": 33.7,
-   "change_pct": 4.984423676012461,
-   "vol_k": 3171
+   "close": 30.7,
+   "change_pct": -8.90207715133531,
+   "vol_k": 2078
+  },
+  {
+   "code": "2313",
+   "name": "華通",
+   "exchange": "TWSE",
+   "ann_date": "2026-12-03",
+   "period_start": "2026-12-04",
+   "period_end": "2026-12-10",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 1,
+   "close": 203.5,
+   "change_pct": -9.955752212389381,
+   "vol_k": 20937
   },
   {
    "code": "2360",
@@ -1060,9 +1091,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 1120.0,
-   "change_pct": -0.4444444444444444,
-   "vol_k": 3983
+   "close": 1010.0,
+   "change_pct": -9.821428571428571,
+   "vol_k": 814
   },
   {
    "code": "2455",
@@ -1074,9 +1105,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 6,
-   "close": 332.0,
-   "change_pct": 2.4691358024691357,
-   "vol_k": 4514
+   "close": 299.5,
+   "change_pct": -9.789156626506024,
+   "vol_k": 2948
   },
   {
    "code": "2466",
@@ -1088,9 +1119,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 6,
-   "close": 397.5,
-   "change_pct": -2.93040293040293,
-   "vol_k": 3430
+   "close": 371.0,
+   "change_pct": -6.666666666666667,
+   "vol_k": 2063
   },
   {
    "code": "2466",
@@ -1102,9 +1133,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 6,
-   "close": 397.5,
-   "change_pct": -2.93040293040293,
-   "vol_k": 3430
+   "close": 371.0,
+   "change_pct": -6.666666666666667,
+   "vol_k": 2063
   },
   {
    "code": "2466",
@@ -1116,9 +1147,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 6,
-   "close": 397.5,
-   "change_pct": -2.93040293040293,
-   "vol_k": 3430
+   "close": 371.0,
+   "change_pct": -6.666666666666667,
+   "vol_k": 2063
   },
   {
    "code": "3189",
@@ -1130,9 +1161,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": 475.0,
-   "change_pct": -1.6563146997929608,
-   "vol_k": 19474
+   "close": 427.5,
+   "change_pct": -10.0,
+   "vol_k": 4786
   },
   {
    "code": "3443",
@@ -1144,9 +1175,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": 6570.0,
-   "change_pct": -1.8670649738610903,
-   "vol_k": 2665
+   "close": 5915.0,
+   "change_pct": -9.969558599695585,
+   "vol_k": 398
   },
   {
    "code": "3532",
@@ -1158,9 +1189,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 5,
-   "close": 189.5,
-   "change_pct": 4.40771349862259,
-   "vol_k": 2792
+   "close": 171.0,
+   "change_pct": -9.762532981530343,
+   "vol_k": 1496
   },
   {
    "code": "3532",
@@ -1172,9 +1203,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 5,
-   "close": 189.5,
-   "change_pct": 4.40771349862259,
-   "vol_k": 2792
+   "close": 171.0,
+   "change_pct": -9.762532981530343,
+   "vol_k": 1496
   },
   {
    "code": "3532",
@@ -1186,9 +1217,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 5,
-   "close": 189.5,
-   "change_pct": 4.40771349862259,
-   "vol_k": 2792
+   "close": 171.0,
+   "change_pct": -9.762532981530343,
+   "vol_k": 1496
   },
   {
    "code": "3593",
@@ -1200,9 +1231,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 5.5,
-   "change_pct": 0.0,
-   "vol_k": 11
+   "close": 5.59,
+   "change_pct": 1.6363636363636362,
+   "vol_k": 20
   },
   {
    "code": "3653",
@@ -1214,9 +1245,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": 5100.0,
-   "change_pct": 9.913793103448276,
-   "vol_k": 1417
+   "close": 4720.0,
+   "change_pct": -7.450980392156863,
+   "vol_k": 2447
   },
   {
    "code": "3653",
@@ -1228,9 +1259,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 3,
-   "close": 5100.0,
-   "change_pct": 9.913793103448276,
-   "vol_k": 1417
+   "close": 4720.0,
+   "change_pct": -7.450980392156863,
+   "vol_k": 2447
   },
   {
    "code": "4526",
@@ -1242,9 +1273,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": 37.9,
-   "change_pct": 3.4106412005457027,
-   "vol_k": 9598
+   "close": 34.2,
+   "change_pct": -9.762532981530342,
+   "vol_k": 7096
   },
   {
    "code": "4526",
@@ -1256,9 +1287,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 2,
-   "close": 37.9,
-   "change_pct": 3.4106412005457027,
-   "vol_k": 9598
+   "close": 34.2,
+   "change_pct": -9.762532981530342,
+   "vol_k": 7096
   },
   {
    "code": "4927",
@@ -1270,9 +1301,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 41.8,
-   "change_pct": -1.6470588235294115,
-   "vol_k": 6403
+   "close": 37.65,
+   "change_pct": -9.928229665071772,
+   "vol_k": 6599
   },
   {
    "code": "6108",
@@ -1298,9 +1329,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 5,
-   "close": 514.0,
-   "change_pct": -1.9083969465648856,
-   "vol_k": 3629
+   "close": 463.0,
+   "change_pct": -9.922178988326849,
+   "vol_k": 2238
   },
   {
    "code": "6225",
@@ -1312,9 +1343,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 4,
-   "close": 106.0,
-   "change_pct": 2.4154589371980677,
-   "vol_k": 84
+   "close": 99.7,
+   "change_pct": -5.943396226415095,
+   "vol_k": 212
   },
   {
    "code": "6451",
@@ -1326,9 +1357,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": 227.0,
-   "change_pct": 2.947845804988662,
-   "vol_k": 1678
+   "close": 204.5,
+   "change_pct": -9.911894273127754,
+   "vol_k": 650
   },
   {
    "code": "6456",
@@ -1340,9 +1371,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 63.1,
-   "change_pct": 1.938610662358643,
-   "vol_k": 7155
+   "close": 57.4,
+   "change_pct": -9.033280507131538,
+   "vol_k": 5502
   },
   {
    "code": "6715",
@@ -1354,9 +1385,23 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 3,
-   "close": 261.0,
-   "change_pct": 0.5780346820809248,
-   "vol_k": 284
+   "close": 235.0,
+   "change_pct": -9.961685823754788,
+   "vol_k": 228
+  },
+  {
+   "code": "6908",
+   "name": "宏碁遊戲-創",
+   "exchange": "TWSE",
+   "ann_date": "2026-12-03",
+   "period_start": "2026-12-04",
+   "period_end": "2026-12-10",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 1,
+   "close": 26.95,
+   "change_pct": -7.3883161512027495,
+   "vol_k": 92
   },
   {
    "code": "7610",
@@ -1368,9 +1413,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 5,
-   "close": 772.0,
-   "change_pct": 5.177111716621254,
-   "vol_k": 972
+   "close": 705.0,
+   "change_pct": -8.678756476683938,
+   "vol_k": 631
   },
   {
    "code": "7827",
@@ -1382,9 +1427,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
-   "close": 83.6,
-   "change_pct": 3.3374536464771327,
-   "vol_k": 372
+   "close": 87.4,
+   "change_pct": 4.545454545454545,
+   "vol_k": 334
   },
   {
    "code": "8021",
@@ -1396,9 +1441,9 @@
    "auction": "2分撮合",
    "disp_count": 2,
    "career_count": 7,
-   "close": 266.0,
-   "change_pct": 0.9487666034155597,
-   "vol_k": 3048
+   "close": 239.5,
+   "change_pct": -9.962406015037594,
+   "vol_k": 1840
   },
   {
    "code": "8996",
@@ -1410,9 +1455,9 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 5,
-   "close": 1290.0,
-   "change_pct": 5.737704918032787,
-   "vol_k": 504
+   "close": 1215.0,
+   "change_pct": -5.813953488372093,
+   "vol_k": 475
   },
   {
    "code": "9103",
@@ -1424,232 +1469,512 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 2,
-   "close": 4.94,
-   "change_pct": 7.860262008733623,
-   "vol_k": 1868
+   "close": 4.76,
+   "change_pct": -3.6437246963562755,
+   "vol_k": 797
   }
  ],
  "quotes": {
+  "1569": {
+   "close": 67.1,
+   "change": -7.4,
+   "change_pct": -9.93288590604027,
+   "vol_k": 1800,
+   "date": "20261211"
+  },
+  "1591": {
+   "close": 44.6,
+   "change": 0.95,
+   "change_pct": 2.176403207331042,
+   "vol_k": 1321,
+   "date": "20261211"
+  },
+  "1799": {
+   "close": 31.7,
+   "change": 2.5,
+   "change_pct": 8.561643835616438,
+   "vol_k": 3253,
+   "date": "20261211"
+  },
   "2305": {
-   "close": 33.7,
-   "change": 1.6,
-   "change_pct": 4.984423676012461,
-   "vol_k": 3171,
+   "close": 30.7,
+   "change": -3.0,
+   "change_pct": -8.90207715133531,
+   "vol_k": 2078,
    "monthly_avg": 33.03,
-   "date": "20261210"
+   "date": "20261211"
   },
   "2313": {
-   "close": 226.0,
-   "change": 11.5,
-   "change_pct": 5.361305361305361,
-   "vol_k": 12798,
+   "close": 203.5,
+   "change": -22.5,
+   "change_pct": -9.955752212389381,
+   "vol_k": 20937,
    "monthly_avg": 220.67,
-   "date": "20261210"
+   "date": "20261211"
   },
   "2360": {
-   "close": 1120.0,
-   "change": -5.0,
-   "change_pct": -0.4444444444444444,
-   "vol_k": 3983,
+   "close": 1010.0,
+   "change": -110.0,
+   "change_pct": -9.821428571428571,
+   "vol_k": 814,
    "monthly_avg": 1192.78,
-   "date": "20261210"
+   "date": "20261211"
   },
   "2455": {
-   "close": 332.0,
-   "change": 8.0,
-   "change_pct": 2.4691358024691357,
-   "vol_k": 4514,
+   "close": 299.5,
+   "change": -32.5,
+   "change_pct": -9.789156626506024,
+   "vol_k": 2948,
    "monthly_avg": 332.72,
-   "date": "20261210"
+   "date": "20261211"
   },
   "2466": {
-   "close": 397.5,
-   "change": -12.0,
-   "change_pct": -2.93040293040293,
-   "vol_k": 3430,
+   "close": 371.0,
+   "change": -26.5,
+   "change_pct": -6.666666666666667,
+   "vol_k": 2063,
    "monthly_avg": 404.44,
-   "date": "20261210"
+   "date": "20261211"
   },
   "2485": {
-   "close": 35.3,
-   "change": 0.2,
-   "change_pct": 0.5698005698005699,
-   "vol_k": 1423,
+   "close": 32.9,
+   "change": -2.4,
+   "change_pct": -6.79886685552408,
+   "vol_k": 1524,
    "monthly_avg": 35.8,
-   "date": "20261210"
+   "date": "20261211"
   },
   "3051": {
-   "close": 24.6,
-   "change": 0.65,
-   "change_pct": 2.713987473903966,
-   "vol_k": 17190,
+   "close": 23.9,
+   "change": -0.7,
+   "change_pct": -2.845528455284553,
+   "vol_k": 12009,
    "monthly_avg": 20.71,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "3081": {
+   "close": 1525.0,
+   "change": -165.0,
+   "change_pct": -9.763313609467456,
+   "vol_k": 329,
+   "date": "20261211"
+  },
+  "3162": {
+   "close": 55.4,
+   "change": -4.1,
+   "change_pct": -6.890756302521008,
+   "vol_k": 1622,
+   "date": "20261211"
   },
   "3189": {
-   "close": 475.0,
-   "change": -8.0,
-   "change_pct": -1.6563146997929608,
-   "vol_k": 19474,
+   "close": 427.5,
+   "change": -47.5,
+   "change_pct": -10.0,
+   "vol_k": 4786,
    "monthly_avg": 532.17,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "3287": {
+   "close": 39.05,
+   "change": -2.1,
+   "change_pct": -5.103280680437424,
+   "vol_k": 546,
+   "date": "20261211"
+  },
+  "3354": {
+   "close": 24.45,
+   "change": -2.5,
+   "change_pct": -9.27643784786642,
+   "vol_k": 290,
+   "date": "20261211"
+  },
+  "3363": {
+   "close": 243.5,
+   "change": -27.0,
+   "change_pct": -9.981515711645102,
+   "vol_k": 826,
+   "date": "20261211"
+  },
+  "3374": {
+   "close": 292.5,
+   "change": -32.0,
+   "change_pct": -9.861325115562405,
+   "vol_k": 2400,
+   "date": "20261211"
+  },
+  "3441": {
+   "close": 133.0,
+   "change": -14.5,
+   "change_pct": -9.830508474576272,
+   "vol_k": 284,
+   "date": "20261211"
   },
   "3443": {
-   "close": 6570.0,
-   "change": -125.0,
-   "change_pct": -1.8670649738610903,
-   "vol_k": 2665,
+   "close": 5915.0,
+   "change": -655.0,
+   "change_pct": -9.969558599695585,
+   "vol_k": 398,
    "monthly_avg": 6434.44,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "3491": {
+   "close": 1410.0,
+   "change": -145.0,
+   "change_pct": -9.32475884244373,
+   "vol_k": 1432,
+   "date": "20261211"
+  },
+  "3529": {
+   "close": 3095.0,
+   "change": -125.0,
+   "change_pct": -3.881987577639751,
+   "vol_k": 1122,
+   "date": "20261211"
   },
   "3532": {
-   "close": 189.5,
-   "change": 8.0,
-   "change_pct": 4.40771349862259,
-   "vol_k": 2792,
+   "close": 171.0,
+   "change": -18.5,
+   "change_pct": -9.762532981530343,
+   "vol_k": 1496,
    "monthly_avg": 197.56,
-   "date": "20261210"
+   "date": "20261211"
   },
   "3593": {
-   "close": 5.5,
-   "change": 0.0,
-   "change_pct": 0.0,
-   "vol_k": 11,
+   "close": 5.59,
+   "change": 0.09,
+   "change_pct": 1.6363636363636362,
+   "vol_k": 20,
    "monthly_avg": 5.29,
-   "date": "20261210"
+   "date": "20261211"
   },
   "3653": {
-   "close": 5100.0,
-   "change": 460.0,
-   "change_pct": 9.913793103448276,
-   "vol_k": 1417,
+   "close": 4720.0,
+   "change": -380.0,
+   "change_pct": -7.450980392156863,
+   "vol_k": 2447,
    "monthly_avg": 4989.44,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "3691": {
+   "close": 112.5,
+   "change": -6.5,
+   "change_pct": -5.46218487394958,
+   "vol_k": 2163,
+   "date": "20261211"
+  },
+  "3693": {
+   "close": 447.5,
+   "change": -39.5,
+   "change_pct": -8.11088295687885,
+   "vol_k": 802,
+   "date": "20261211"
+  },
+  "4174": {
+   "close": 106.0,
+   "change": 6.4,
+   "change_pct": 6.425702811244981,
+   "vol_k": 4686,
+   "date": "20261211"
   },
   "4526": {
-   "close": 37.9,
-   "change": 1.25,
-   "change_pct": 3.4106412005457027,
-   "vol_k": 9598,
+   "close": 34.2,
+   "change": -3.7,
+   "change_pct": -9.762532981530342,
+   "vol_k": 7096,
    "monthly_avg": 38.97,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "4534": {
+   "close": 24.7,
+   "change": -1.4,
+   "change_pct": -5.363984674329502,
+   "vol_k": 240,
+   "date": "20261211"
+  },
+  "4542": {
+   "close": 169.0,
+   "change": -18.5,
+   "change_pct": -9.866666666666667,
+   "vol_k": 305,
+   "date": "20261211"
+  },
+  "4577": {
+   "close": 93.6,
+   "change": -10.4,
+   "change_pct": -10.0,
+   "vol_k": 197,
+   "date": "20261211"
+  },
+  "4716": {
+   "close": 12.4,
+   "change": -0.1,
+   "change_pct": -0.8,
+   "vol_k": 763,
+   "date": "20261211"
   },
   "4927": {
-   "close": 41.8,
-   "change": -0.7,
-   "change_pct": -1.6470588235294115,
-   "vol_k": 6403,
+   "close": 37.65,
+   "change": -4.15,
+   "change_pct": -9.928229665071772,
+   "vol_k": 6599,
    "monthly_avg": 43.98,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "5013": {
+   "close": 42.65,
+   "change": 0.95,
+   "change_pct": 2.278177458033573,
+   "vol_k": 2663,
+   "date": "20261211"
+  },
+  "5475": {
+   "close": 164.5,
+   "change": 12.0,
+   "change_pct": 7.868852459016394,
+   "vol_k": 18336,
+   "date": "20261211"
+  },
+  "5490": {
+   "close": 42.1,
+   "change": 0.55,
+   "change_pct": 1.3237063778580023,
+   "vol_k": 5309,
+   "date": "20261211"
+  },
+  "6140": {
+   "close": 38.35,
+   "change": -1.6,
+   "change_pct": -4.005006257822278,
+   "vol_k": 30898,
+   "date": "20261211"
   },
   "6213": {
-   "close": 514.0,
-   "change": -10.0,
-   "change_pct": -1.9083969465648856,
-   "vol_k": 3629,
+   "close": 463.0,
+   "change": -51.0,
+   "change_pct": -9.922178988326849,
+   "vol_k": 2238,
    "monthly_avg": 521.22,
-   "date": "20261210"
+   "date": "20261211"
   },
   "6225": {
-   "close": 106.0,
-   "change": 2.5,
-   "change_pct": 2.4154589371980677,
-   "vol_k": 84,
+   "close": 99.7,
+   "change": -6.3,
+   "change_pct": -5.943396226415095,
+   "vol_k": 212,
    "monthly_avg": 100.58,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "6245": {
+   "close": 111.5,
+   "change": -7.0,
+   "change_pct": -5.9071729957805905,
+   "vol_k": 2562,
+   "date": "20261211"
   },
   "6272": {
-   "close": 24.7,
-   "change": -1.3,
-   "change_pct": -5.0,
-   "vol_k": 311,
+   "close": 23.7,
+   "change": -1.0,
+   "change_pct": -4.048582995951417,
+   "vol_k": 205,
    "monthly_avg": 23.73,
-   "date": "20261210"
+   "date": "20261211"
   },
   "6451": {
-   "close": 227.0,
-   "change": 6.5,
-   "change_pct": 2.947845804988662,
-   "vol_k": 1678,
+   "close": 204.5,
+   "change": -22.5,
+   "change_pct": -9.911894273127754,
+   "vol_k": 650,
    "monthly_avg": 228.17,
-   "date": "20261210"
+   "date": "20261211"
   },
   "6456": {
-   "close": 63.1,
-   "change": 1.2,
-   "change_pct": 1.938610662358643,
-   "vol_k": 7155,
+   "close": 57.4,
+   "change": -5.7,
+   "change_pct": -9.033280507131538,
+   "vol_k": 5502,
    "monthly_avg": 65.23,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "6538": {
+   "close": 204.5,
+   "change": -22.5,
+   "change_pct": -9.911894273127754,
+   "vol_k": 1193,
+   "date": "20261211"
+  },
+  "6590": {
+   "close": 169.5,
+   "change": 15.0,
+   "change_pct": 9.70873786407767,
+   "vol_k": 1118,
+   "date": "20261211"
+  },
+  "6690": {
+   "close": 298.0,
+   "change": -27.0,
+   "change_pct": -8.307692307692308,
+   "vol_k": 1080,
+   "date": "20261211"
+  },
+  "6697": {
+   "close": 52.9,
+   "change": -2.9,
+   "change_pct": -5.197132616487455,
+   "vol_k": 2143,
+   "date": "20261211"
   },
   "6715": {
-   "close": 261.0,
-   "change": 1.5,
-   "change_pct": 0.5780346820809248,
-   "vol_k": 284,
+   "close": 235.0,
+   "change": -26.0,
+   "change_pct": -9.961685823754788,
+   "vol_k": 228,
    "monthly_avg": 284.72,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "6751": {
+   "close": 66.8,
+   "change": -4.6,
+   "change_pct": -6.442577030812326,
+   "vol_k": 775,
+   "date": "20261211"
+  },
+  "6865": {
+   "close": 46.5,
+   "change": 1.1,
+   "change_pct": 2.4229074889867848,
+   "vol_k": 371,
+   "date": "20261211"
+  },
+  "6870": {
+   "close": 569.0,
+   "change": -63.0,
+   "change_pct": -9.968354430379748,
+   "vol_k": 213,
+   "date": "20261211"
   },
   "6908": {
-   "close": 29.1,
-   "change": 1.3,
-   "change_pct": 4.676258992805756,
-   "vol_k": 141,
+   "close": 26.95,
+   "change": -2.15,
+   "change_pct": -7.3883161512027495,
+   "vol_k": 92,
    "monthly_avg": 29.1,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "6925": {
+   "close": 104.0,
+   "change": -11.5,
+   "change_pct": -9.956709956709958,
+   "vol_k": 2701,
+   "date": "20261211"
+  },
+  "7584": {
+   "close": 32.95,
+   "change": -3.65,
+   "change_pct": -9.972677595628415,
+   "vol_k": 120,
+   "date": "20261211"
   },
   "7610": {
-   "close": 772.0,
-   "change": 38.0,
-   "change_pct": 5.177111716621254,
-   "vol_k": 972,
+   "close": 705.0,
+   "change": -67.0,
+   "change_pct": -8.678756476683938,
+   "vol_k": 631,
    "monthly_avg": 805.11,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "7717": {
+   "close": 682.0,
+   "change": -44.0,
+   "change_pct": -6.0606060606060606,
+   "vol_k": 1942,
+   "date": "20261211"
   },
   "7827": {
-   "close": 83.6,
-   "change": 2.7,
-   "change_pct": 3.3374536464771327,
-   "vol_k": 372,
+   "close": 87.4,
+   "change": 3.8,
+   "change_pct": 4.545454545454545,
+   "vol_k": 334,
    "monthly_avg": 78.12,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "7856": {
+   "close": 1535.0,
+   "change": -170.0,
+   "change_pct": -9.970674486803519,
+   "vol_k": 213,
+   "date": "20261211"
   },
   "8021": {
-   "close": 266.0,
-   "change": 2.5,
-   "change_pct": 0.9487666034155597,
-   "vol_k": 3048,
+   "close": 239.5,
+   "change": -26.5,
+   "change_pct": -9.962406015037594,
+   "vol_k": 1840,
    "monthly_avg": 282.67,
-   "date": "20261210"
+   "date": "20261211"
+  },
+  "8042": {
+   "close": 74.1,
+   "change": -8.1,
+   "change_pct": -9.854014598540147,
+   "vol_k": 1288,
+   "date": "20261211"
+  },
+  "8099": {
+   "close": 177.0,
+   "change": -13.0,
+   "change_pct": -6.842105263157896,
+   "vol_k": 2534,
+   "date": "20261211"
+  },
+  "8155": {
+   "close": 156.5,
+   "change": -17.0,
+   "change_pct": -9.798270893371757,
+   "vol_k": 701,
+   "date": "20261211"
+  },
+  "8272": {
+   "close": 125.5,
+   "change": 0.5,
+   "change_pct": 0.4,
+   "vol_k": 1307,
+   "date": "20261211"
+  },
+  "8291": {
+   "close": 39.6,
+   "change": -0.15,
+   "change_pct": -0.37735849056603776,
+   "vol_k": 8,
+   "date": "20261211"
   },
   "8466": {
-   "close": 19.15,
-   "change": 0.2,
-   "change_pct": 1.0554089709762535,
-   "vol_k": 72,
+   "close": 19.25,
+   "change": 0.1,
+   "change_pct": 0.5221932114882507,
+   "vol_k": 138,
    "monthly_avg": 18.17,
-   "date": "20261210"
+   "date": "20261211"
   },
   "8996": {
-   "close": 1290.0,
-   "change": 70.0,
-   "change_pct": 5.737704918032787,
-   "vol_k": 504,
+   "close": 1215.0,
+   "change": -75.0,
+   "change_pct": -5.813953488372093,
+   "vol_k": 475,
    "monthly_avg": 1232.78,
-   "date": "20261210"
+   "date": "20261211"
   },
   "9103": {
-   "close": 4.94,
-   "change": 0.36,
-   "change_pct": 7.860262008733623,
-   "vol_k": 1868,
+   "close": 4.76,
+   "change": -0.18,
+   "change_pct": -3.6437246963562755,
+   "vol_k": 797,
    "monthly_avg": 4.69,
-   "date": "20261210"
+   "date": "20261211"
   }
  },
- "prev_trading": "2026-12-09",
- "announcement_asof": "2026-12-10",
- "last_trade_date": "2026-12-10",
+ "prev_trading": "2026-12-10",
+ "announcement_asof": "2026-12-11",
+ "last_trade_date": "2026-12-11",
  "sources": {
   "taiex": {
    "ok": true,
@@ -1660,15 +1985,15 @@
   "tpex_disposal": {
    "ok": true,
    "as_of": null,
-   "rows": 86,
+   "rows": 87,
    "error": null,
    "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal"
   },
   "tpex_quotes": {
-   "ok": false,
-   "as_of": null,
-   "rows": null,
-   "error": "HTTPError: HTTP Error 525: <none>"
+   "ok": true,
+   "as_of": "20261211",
+   "rows": 983,
+   "error": null
   },
   "tpex_warning": {
    "ok": true,
@@ -1678,8 +2003,8 @@
   },
   "trading_calendar": {
    "ok": true,
-   "as_of": "2026-12-10",
-   "rows": 48,
+   "as_of": "2026-12-11",
+   "rows": 49,
    "error": null
   },
   "twse_notetrans": {
@@ -1691,29 +2016,29 @@
   "twse_punish": {
    "ok": true,
    "as_of": null,
-   "rows": 59,
+   "rows": 60,
    "error": null,
    "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish"
   },
   "twse_quotes": {
    "ok": true,
-   "as_of": "20261210",
+   "as_of": "20261211",
    "rows": 1399,
    "error": null
   }
  },
  "release_stats": {
   "during": {
-   "n": 200,
-   "avg": 0.9795731116784938,
-   "med": -0.055126791620729865,
-   "win": 49.5
+   "n": 203,
+   "avg": 0.9463662596517217,
+   "med": -0.11025358324145973,
+   "win": 49.26108374384236
   },
   "after5": {
-   "n": 161,
-   "avg": -2.5269817744365834,
-   "med": -4.506065857885622,
-   "win": 36.64596273291926
+   "n": 162,
+   "avg": -2.5506833071674606,
+   "med": -4.55930599167344,
+   "win": 36.41975308641975
   }
  },
  "trading_days": [
@@ -1764,14 +2089,15 @@
   "2026-12-07",
   "2026-12-08",
   "2026-12-09",
-  "2026-12-10"
+  "2026-12-10",
+  "2026-12-11"
  ],
  "comparison_baseline": {
-  "date": "2026-12-09",
-  "total_active": 16,
-  "twse": 9,
-  "tpex": 7,
-  "second": 3,
-  "notetrans": 2
+  "date": "2026-12-10",
+  "total_active": 17,
+  "twse": 7,
+  "tpex": 10,
+  "second": 2,
+  "notetrans": 5
  }
 }

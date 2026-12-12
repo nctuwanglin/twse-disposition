@@ -147,6 +147,21 @@
   "period_end": "2026-11-27",
   "period_start": "2026-11-23"
  },
+ "2313:2026-12-04:2026-12-10": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "2313",
+  "during_pct": -4.033970276008492,
+  "entry_close": 235.5,
+  "exchange": "TWSE",
+  "exit_close": 226.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "華通",
+  "period_end": "2026-12-10",
+  "period_start": "2026-12-04"
+ },
  "2360:2026-11-09:2026-11-13": {
   "after5_date": "2026-11-20",
   "after5_overlap": false,
@@ -1592,16 +1607,14 @@
   "period_start": "2026-10-07"
  },
  "5013:2026-11-30:2026-12-04": {
+  "after5_date": "2026-12-11",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -6.36663007683863,
   "code": "5013",
   "during_pct": 11.233211233211215,
   "entry_close": 40.95,
   "exchange": "TPEx",
   "exit_close": 45.55,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "強新",
   "period_end": "2026-12-04",
   "period_start": "2026-11-30"
@@ -2317,6 +2330,21 @@
   "period_end": "2026-07-30",
   "period_start": "2026-07-17"
  },
+ "6908:2026-12-04:2026-12-10": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "6908",
+  "during_pct": -3.482587064676612,
+  "entry_close": 30.15,
+  "exchange": "TWSE",
+  "exit_close": 29.1,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "宏碁遊戲-創",
+  "period_end": "2026-12-10",
+  "period_start": "2026-12-04"
+ },
  "6925:2026-10-28:2026-11-03": {
   "after5_date": "2026-11-10",
   "after5_overlap": false,
@@ -2425,6 +2453,21 @@
   "name": "萊德光電-KY",
   "period_end": "2026-11-24",
   "period_start": "2026-11-18"
+ },
+ "7717:2026-12-04:2026-12-10": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "7717",
+  "during_pct": 3.7142857142857144,
+  "entry_close": 700.0,
+  "exchange": "TPEx",
+  "exit_close": 726.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "萊德光電-KY",
+  "period_end": "2026-12-10",
+  "period_start": "2026-12-04"
  },
  "7772:2026-09-24:2026-10-02": {
   "after5_date": "2026-10-12",
