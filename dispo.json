@@ -330,20 +330,22 @@
    "criteria": "連續二次 (12/10–12/11)",
    "raw_criteria": "115年12月10日至115年12月11日連續二次",
    "thresholds": {
-    "current_close": 106.0,
-    "latest_date": "2026-12-11",
-    "history_days": 28,
+    "current_close": 65.5,
+    "latest_date": "2026-11-27",
+    "history_days": 19,
     "clause1": {
-     "ref_date": "2026-12-03",
-     "ref_close": 71.2,
-     "cum_pct": 48.876404494382015,
+     "ref_date": "2026-11-19",
+     "ref_close": 69.8,
+     "cum_pct": -6.160458452722059,
      "pct": 30.0,
-     "threshold": 92.56,
-     "diff_pct": -12.679245283018867,
-     "triggered": true
+     "threshold": 90.74,
+     "diff_pct": 38.53435114503816,
+     "triggered": false,
+     "next_session_ref_date": "2026-11-20",
+     "next_session_threshold": 83.2
     },
-    "vol_avg": 1899.3333333333333,
-    "vol_days": 27
+    "vol_avg": 1528.9444444444443,
+    "vol_days": 18
    }
   },
   {
@@ -385,29 +387,22 @@
    "criteria": "連續二次 (12/10–12/11)",
    "raw_criteria": "115年12月10日至115年12月11日連續二次",
    "thresholds": {
-    "current_close": 169.5,
-    "latest_date": "2026-12-11",
-    "history_days": 30,
+    "current_close": 84.8,
+    "latest_date": "2026-11-30",
+    "history_days": 21,
     "clause1": {
-     "ref_date": "2026-12-03",
-     "ref_close": 96.7,
-     "cum_pct": 75.28438469493278,
+     "ref_date": "2026-11-20",
+     "ref_close": 72.7,
+     "cum_pct": 16.643741403026127,
      "pct": 30.0,
-     "threshold": 125.71000000000001,
-     "diff_pct": -25.834808259587017,
-     "triggered": true
+     "threshold": 94.51,
+     "diff_pct": 11.450471698113217,
+     "triggered": false,
+     "next_session_ref_date": "2026-11-23",
+     "next_session_threshold": 103.87
     },
-    "clause2": {
-     "ref_date": "2026-11-02",
-     "ref_close": 84.3,
-     "cum_pct": 101.067615658363,
-     "pct": 100.0,
-     "threshold": 168.6,
-     "diff_pct": -0.530973451327437,
-     "triggered": true
-    },
-    "vol_avg": 696.7586206896551,
-    "vol_days": 29
+    "vol_avg": 484.35,
+    "vol_days": 20
    }
   },
   {
@@ -417,22 +412,29 @@
    "criteria": "連續二次 (12/10–12/11)",
    "raw_criteria": "115年12月10日至115年12月11日連續二次",
    "thresholds": {
-    "current_close": 28.2,
-    "latest_date": "2026-11-30",
-    "history_days": 21,
+    "current_close": 46.5,
+    "latest_date": "2026-12-11",
+    "history_days": 30,
     "clause1": {
-     "ref_date": "2026-11-20",
-     "ref_close": 29.9,
-     "cum_pct": -5.685618729096988,
+     "ref_date": "2026-12-03",
+     "ref_close": 31.0,
+     "cum_pct": 50.0,
      "pct": 30.0,
-     "threshold": 38.87,
-     "diff_pct": 37.83687943262411,
-     "triggered": false,
-     "next_session_ref_date": "2026-11-23",
-     "next_session_threshold": 36.465
+     "threshold": 40.300000000000004,
+     "diff_pct": -13.333333333333325,
+     "triggered": true
     },
-    "vol_avg": 351.95,
-    "vol_days": 20
+    "clause2": {
+     "ref_date": "2026-11-02",
+     "ref_close": 32.1,
+     "cum_pct": 44.85981308411214,
+     "pct": 100.0,
+     "threshold": 64.2,
+     "diff_pct": 38.06451612903226,
+     "triggered": false
+    },
+    "vol_avg": 412.86206896551727,
+    "vol_days": 29
    }
   }
  ],
