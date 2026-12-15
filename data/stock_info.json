@@ -1776,5 +1776,17 @@
     "exchange": "TPEx",
     "tags": "",
     "sector": "生技醫療"
+  },
+  "2465": {
+    "name": "麗臺",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "電腦及週邊設備"
+  },
+  "6209": {
+    "name": "今國光",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "光電"
   }
 }

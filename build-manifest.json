@@ -1,11 +1,11 @@
 {
-  "announcement_asof": "2026-12-11",
+  "announcement_asof": "2026-12-14",
   "artifacts": {
     "assets/health.js": "cb04c7f25d9f4eb20dba9fe2019f1fe2f14de3a81f65898debd7e9da9a693ce0",
-    "dispo.json": "77b179f20d294fcca9979ca9bb2885bbf7bd04577479471a0baf830edf3d364b",
-    "index.html": "a33d79f3c7c174ff6c00235760e541ab5c8e2e2b8852a9884cda81a2ea4e4ac5"
+    "dispo.json": "bfdc67c61a3a3ea9b9842bfd035cd763edc7ee2d08fc209940138490325f9ff9",
+    "index.html": "11dbf3e7aa02355781e96b13b1a73959b98a2f25ad4a7da5a3e5a888b89cfacb"
   },
-  "data_date": "2026-12-11",
+  "data_date": "2026-12-15",
   "generator": "69df15ba2b71",
   "mode": "live",
   "schema": 1,
@@ -21,13 +21,13 @@
       "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal",
       "error": null,
       "ok": true,
-      "rows": 87
+      "rows": 80
     },
     "tpex_quotes": {
-      "as_of": "20261211",
-      "error": null,
-      "ok": true,
-      "rows": 983
+      "as_of": null,
+      "error": "TimeoutError: The read operation timed out",
+      "ok": false,
+      "rows": null
     },
     "tpex_warning": {
       "as_of": null,
@@ -36,10 +36,10 @@
       "rows": null
     },
     "trading_calendar": {
-      "as_of": "2026-12-11",
-      "error": null,
-      "ok": true,
-      "rows": 49
+      "as_of": null,
+      "error": "交易日曆尚未涵蓋報價日 2026-12-15",
+      "ok": false,
+      "rows": null
     },
     "twse_notetrans": {
       "as_of": null,
@@ -52,13 +52,13 @@
       "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish",
       "error": null,
       "ok": true,
-      "rows": 60
+      "rows": 46
     },
     "twse_quotes": {
-      "as_of": "20261211",
+      "as_of": "20261215",
       "error": null,
       "ok": true,
-      "rows": 1399
+      "rows": 1400
     }
   }
 }
