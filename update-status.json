@@ -1,17 +1,16 @@
 {
   "data_date": "2026-12-15",
   "degraded_sources": [
-    "tpex_quotes",
-    "trading_calendar"
+    "tpex_quotes"
   ],
   "last_attempt": {
-    "at": "2026-12-15T06:59:38Z",
+    "at": "2026-12-15T10:08:50Z",
     "outcome": "partial",
-    "run_id": "49483598056"
+    "run_id": "49514987179"
   },
-  "last_market_change_at": "2026-12-15T06:59:38Z",
-  "last_successful_check_at": "2026-12-15T06:59:38Z",
-  "market_hash": "bfdc67c61a3a3ea9b9842bfd035cd763edc7ee2d08fc209940138490325f9ff9",
+  "last_market_change_at": "2026-12-15T10:08:50Z",
+  "last_successful_check_at": "2026-12-15T10:08:50Z",
+  "market_hash": "c4c6b8dd807bd1eb34af2686fbede8b8e9594122cc924fb1a05ba94a33e7ee30",
   "pipeline_since_run_id": "37106777249",
   "pipeline_version": 2,
   "schema": 1,
@@ -27,11 +26,11 @@
       "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal",
       "error": null,
       "ok": true,
-      "rows": 80
+      "rows": 81
     },
     "tpex_quotes": {
       "as_of": null,
-      "error": "TimeoutError: The read operation timed out",
+      "error": "HTTPError: HTTP Error 525: <none>",
       "ok": false,
       "rows": null
     },
@@ -42,10 +41,10 @@
       "rows": null
     },
     "trading_calendar": {
-      "as_of": null,
-      "error": "交易日曆尚未涵蓋報價日 2026-12-15",
-      "ok": false,
-      "rows": null
+      "as_of": "2026-12-15",
+      "error": null,
+      "ok": true,
+      "rows": 51
     },
     "twse_notetrans": {
       "as_of": null,
@@ -58,7 +57,7 @@
       "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish",
       "error": null,
       "ok": true,
-      "rows": 46
+      "rows": 47
     },
     "twse_quotes": {
       "as_of": "20261215",
