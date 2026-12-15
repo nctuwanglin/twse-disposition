@@ -3,18 +3,18 @@
  "date": "2026-12-15",
  "source": "live",
  "taiex": {
-  "收盤指數": "37028.17",
-  "漲跌點數": "213.78",
-  "漲跌百分比": "0.58",
-  "漲跌": "+",
-  "日期": "1151214"
+  "收盤指數": "36102.06",
+  "漲跌點數": "926.11",
+  "漲跌百分比": "2.50",
+  "漲跌": "-",
+  "日期": "1151215"
  },
  "counts": {
   "active": 13,
   "twse": 2,
   "tpex": 11,
   "second": 1,
-  "notetrans": 5
+  "notetrans": 7
  },
  "active": [
   {
@@ -242,7 +242,36 @@
    "vol_k": 3402
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "code": "6274",
+   "name": "台燿",
+   "exchange": "TPEx",
+   "ann_date": "2026-12-15",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 1,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
+   "code": "8046",
+   "name": "南電",
+   "exchange": "TWSE",
+   "ann_date": "2026-12-15",
+   "period_start": "2026-12-16",
+   "period_end": "2026-12-22",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 1,
+   "close": 483.5,
+   "change_pct": -6.2984496124031,
+   "vol_k": 20769
+  }
+ ],
  "notetrans": [
   {
    "code": "2465",
@@ -381,37 +410,99 @@
    }
   },
   {
-   "code": "6274",
-   "name": "台燿",
+   "code": "3564",
+   "name": "其陽",
    "exchange": "TPEx",
-   "criteria": "連續二次 (12/11–12/14)",
-   "raw_criteria": "115年12月11日至115年12月14日連續二次",
+   "criteria": "連續二次 (12/14–12/15)",
+   "raw_criteria": "115年12月14日至115年12月15日連續二次",
    "thresholds": {
-    "current_close": 565.0,
-    "latest_date": "2026-12-14",
-    "history_days": 31,
+    "current_close": 65.8,
+    "latest_date": "2026-12-15",
+    "history_days": 32,
     "clause1": {
-     "ref_date": "2026-12-04",
-     "ref_close": 828.0,
-     "cum_pct": -31.76328502415459,
+     "ref_date": "2026-12-07",
+     "ref_close": 44.2,
+     "cum_pct": 48.86877828054297,
      "pct": 30.0,
-     "threshold": 1076.4,
-     "diff_pct": 90.5132743362832,
-     "triggered": false,
-     "next_session_ref_date": "2026-12-07",
-     "next_session_threshold": 969.8000000000001
+     "threshold": 57.46000000000001,
+     "diff_pct": -12.674772036474149,
+     "triggered": true
     },
     "clause2": {
-     "ref_date": "2026-11-03",
-     "ref_close": 1090.0,
-     "cum_pct": -48.1651376146789,
+     "ref_date": "2026-11-04",
+     "ref_close": 56.8,
+     "cum_pct": 15.845070422535212,
      "pct": 100.0,
-     "threshold": 2180.0,
-     "diff_pct": 285.84070796460173,
+     "threshold": 113.6,
+     "diff_pct": 72.64437689969606,
      "triggered": false
     },
-    "vol_avg": 15308.066666666668,
-    "vol_days": 30
+    "vol_avg": 1451.4193548387098,
+    "vol_days": 31
+   }
+  },
+  {
+   "code": "4198",
+   "name": "欣大健康",
+   "exchange": "TPEx",
+   "criteria": "連續二次 (12/14–12/15)",
+   "raw_criteria": "115年12月14日至115年12月15日連續二次",
+   "thresholds": {
+    "current_close": 68.8,
+    "latest_date": "2026-12-15",
+    "history_days": 30,
+    "clause1": {
+     "ref_date": "2026-12-07",
+     "ref_close": 49.9,
+     "cum_pct": 37.87575150300601,
+     "pct": 30.0,
+     "threshold": 64.87,
+     "diff_pct": -5.7122093023255704,
+     "triggered": true
+    },
+    "clause2": {
+     "ref_date": "2026-11-02",
+     "ref_close": 46.1,
+     "cum_pct": 49.2407809110629,
+     "pct": 100.0,
+     "threshold": 92.2,
+     "diff_pct": 34.011627906976756,
+     "triggered": false
+    },
+    "vol_avg": 317.9655172413793,
+    "vol_days": 29
+   }
+  },
+  {
+   "code": "6423",
+   "name": "億而得",
+   "exchange": "TPEx",
+   "criteria": "連續二次 (12/14–12/15)",
+   "raw_criteria": "115年12月14日至115年12月15日連續二次",
+   "thresholds": {
+    "current_close": 107.5,
+    "latest_date": "2026-12-15",
+    "history_days": 32,
+    "clause1": {
+     "ref_date": "2026-12-07",
+     "ref_close": 70.7,
+     "cum_pct": 52.05091937765205,
+     "pct": 30.0,
+     "threshold": 91.91000000000001,
+     "diff_pct": -14.50232558139534,
+     "triggered": true
+    },
+    "clause2": {
+     "ref_date": "2026-11-04",
+     "ref_close": 78.7,
+     "cum_pct": 36.594663278271916,
+     "pct": 100.0,
+     "threshold": 157.4,
+     "diff_pct": 46.418604651162795,
+     "triggered": false
+    },
+    "vol_avg": 112.51612903225806,
+    "vol_days": 31
    }
   }
  ],
@@ -529,6 +620,34 @@
    "vol_k": null
   },
   {
+   "code": "3374",
+   "name": "精材",
+   "exchange": "TPEx",
+   "ann_date": "2026-10-30",
+   "period_start": "2026-11-02",
+   "period_end": "2026-11-10",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 3,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
+   "code": "3441",
+   "name": "聯一光",
+   "exchange": "TPEx",
+   "ann_date": "2026-10-28",
+   "period_start": "2026-10-29",
+   "period_end": "2026-11-06",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 7,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
    "code": "3441",
    "name": "聯一光",
    "exchange": "TPEx",
@@ -552,6 +671,20 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 1,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
+   "code": "3691",
+   "name": "碩禾",
+   "exchange": "TPEx",
+   "ann_date": "2026-10-30",
+   "period_start": "2026-11-02",
+   "period_end": "2026-11-06",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 2,
    "close": null,
    "change_pct": null,
    "vol_k": null
@@ -622,6 +755,20 @@
    "auction": "2分撮合",
    "disp_count": 1,
    "career_count": 5,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
+   "code": "4577",
+   "name": "達航科技",
+   "exchange": "TPEx",
+   "ann_date": "2026-10-29",
+   "period_start": "2026-10-30",
+   "period_end": "2026-11-05",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 4,
    "close": null,
    "change_pct": null,
    "vol_k": null
@@ -865,6 +1012,62 @@
    "vol_k": null
   },
   {
+   "code": "8099",
+   "name": "大世科",
+   "exchange": "TPEx",
+   "ann_date": "2026-10-30",
+   "period_start": "2026-11-02",
+   "period_end": "2026-11-06",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 2,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
+   "code": "8099",
+   "name": "大世科",
+   "exchange": "TPEx",
+   "ann_date": "2026-11-04",
+   "period_start": "2026-11-05",
+   "period_end": "2026-11-11",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 2,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
+   "code": "8272",
+   "name": "全景軟體",
+   "exchange": "TPEx",
+   "ann_date": "2026-11-04",
+   "period_start": "2026-11-05",
+   "period_end": "2026-11-11",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 1,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
+   "code": "8291",
+   "name": "尚茂",
+   "exchange": "TPEx",
+   "ann_date": "2026-11-02",
+   "period_start": "2026-11-03",
+   "period_end": "2026-11-09",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 6,
+   "close": null,
+   "change_pct": null,
+   "vol_k": null
+  },
+  {
    "code": "2305",
    "name": "全友",
    "exchange": "TWSE",
@@ -893,6 +1096,20 @@
    "vol_k": 44925
   },
   {
+   "code": "2360",
+   "name": "致茂",
+   "exchange": "TWSE",
+   "ann_date": "2026-11-06",
+   "period_start": "2026-11-09",
+   "period_end": "2026-11-13",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 1,
+   "close": 941.0,
+   "change_pct": -5.045408678102927,
+   "vol_k": 4207
+  },
+  {
    "code": "2455",
    "name": "全新",
    "exchange": "TWSE",
@@ -905,6 +1122,34 @@
    "close": 284.5,
    "change_pct": -3.7225042301184432,
    "vol_k": 3800
+  },
+  {
+   "code": "2466",
+   "name": "冠西電",
+   "exchange": "TWSE",
+   "ann_date": "2026-10-29",
+   "period_start": "2026-10-30",
+   "period_end": "2026-11-05",
+   "auction": "2分撮合",
+   "disp_count": 2,
+   "career_count": 6,
+   "close": 404.0,
+   "change_pct": 5.483028720626632,
+   "vol_k": 4645
+  },
+  {
+   "code": "2466",
+   "name": "冠西電",
+   "exchange": "TWSE",
+   "ann_date": "2026-11-03",
+   "period_start": "2026-11-04",
+   "period_end": "2026-11-10",
+   "auction": "2分撮合",
+   "disp_count": 2,
+   "career_count": 6,
+   "close": 404.0,
+   "change_pct": 5.483028720626632,
+   "vol_k": 4645
   },
   {
    "code": "2466",
@@ -960,7 +1205,21 @@
    "career_count": 2,
    "close": 6005.0,
    "change_pct": 0.3341687552213868,
-   "vol_k": 2556
+   "vol_k": 2584
+  },
+  {
+   "code": "3532",
+   "name": "台勝科",
+   "exchange": "TWSE",
+   "ann_date": "2026-11-06",
+   "period_start": "2026-11-09",
+   "period_end": "2026-11-13",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 5,
+   "close": 163.5,
+   "change_pct": -0.9090909090909091,
+   "vol_k": 3109
   },
   {
    "code": "3532",
@@ -1036,6 +1295,20 @@
    "code": "4526",
    "name": "東台",
    "exchange": "TWSE",
+   "ann_date": "2026-10-29",
+   "period_start": "2026-10-30",
+   "period_end": "2026-11-09",
+   "auction": "2分撮合",
+   "disp_count": 1,
+   "career_count": 2,
+   "close": 33.5,
+   "change_pct": -2.4745269286754,
+   "vol_k": 5602
+  },
+  {
+   "code": "4526",
+   "name": "東台",
+   "exchange": "TWSE",
    "ann_date": "2026-11-23",
    "period_start": "2026-11-24",
    "period_end": "2026-11-30",
@@ -1073,6 +1346,20 @@
    "close": null,
    "change_pct": null,
    "vol_k": null
+  },
+  {
+   "code": "6213",
+   "name": "聯茂",
+   "exchange": "TWSE",
+   "ann_date": "2026-11-04",
+   "period_start": "2026-11-05",
+   "period_end": "2026-11-11",
+   "auction": "2分撮合",
+   "disp_count": 2,
+   "career_count": 5,
+   "close": 428.0,
+   "change_pct": -0.46511627906976744,
+   "vol_k": 3402
   },
   {
    "code": "6225",
@@ -1274,6 +1561,14 @@
    "monthly_avg": 212.41,
    "date": "20261215"
   },
+  "2360": {
+   "close": 941.0,
+   "change": -50.0,
+   "change_pct": -5.045408678102927,
+   "vol_k": 4207,
+   "monthly_avg": 1151.55,
+   "date": "20261215"
+  },
   "2455": {
    "close": 284.5,
    "change": -11.0,
@@ -1334,7 +1629,7 @@
    "close": 6005.0,
    "change": 20.0,
    "change_pct": 0.3341687552213868,
-   "vol_k": 2556,
+   "vol_k": 2584,
    "monthly_avg": 6354.55,
    "date": "20261215"
   },
@@ -1499,8 +1794,8 @@
    "date": "20261215"
   }
  },
- "prev_trading": null,
- "announcement_asof": "2026-12-14",
+ "prev_trading": "2026-12-14",
+ "announcement_asof": "2026-12-15",
  "last_trade_date": "2026-12-15",
  "sources": {
   "taiex": {
@@ -1512,7 +1807,7 @@
   "tpex_disposal": {
    "ok": true,
    "as_of": null,
-   "rows": 80,
+   "rows": 81,
    "error": null,
    "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal"
   },
@@ -1520,7 +1815,7 @@
    "ok": false,
    "as_of": null,
    "rows": null,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "HTTPError: HTTP Error 525: <none>"
   },
   "tpex_warning": {
    "ok": true,
@@ -1529,10 +1824,10 @@
    "error": null
   },
   "trading_calendar": {
-   "ok": false,
-   "as_of": null,
-   "rows": null,
-   "error": "交易日曆尚未涵蓋報價日 2026-12-15"
+   "ok": true,
+   "as_of": "2026-12-15",
+   "rows": 51,
+   "error": null
   },
   "twse_notetrans": {
    "ok": true,
@@ -1543,7 +1838,7 @@
   "twse_punish": {
    "ok": true,
    "as_of": null,
-   "rows": 46,
+   "rows": 47,
    "error": null,
    "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish"
   },
@@ -1568,7 +1863,59 @@
    "win": 36.19631901840491
   }
  },
- "trading_days": [],
+ "trading_days": [
+  "2026-10-01",
+  "2026-10-02",
+  "2026-10-05",
+  "2026-10-06",
+  "2026-10-07",
+  "2026-10-08",
+  "2026-10-12",
+  "2026-10-13",
+  "2026-10-14",
+  "2026-10-15",
+  "2026-10-16",
+  "2026-10-19",
+  "2026-10-20",
+  "2026-10-21",
+  "2026-10-22",
+  "2026-10-27",
+  "2026-10-28",
+  "2026-10-29",
+  "2026-10-30",
+  "2026-11-02",
+  "2026-11-03",
+  "2026-11-04",
+  "2026-11-05",
+  "2026-11-06",
+  "2026-11-09",
+  "2026-11-10",
+  "2026-11-11",
+  "2026-11-12",
+  "2026-11-13",
+  "2026-11-16",
+  "2026-11-17",
+  "2026-11-18",
+  "2026-11-19",
+  "2026-11-20",
+  "2026-11-23",
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-14",
+  "2026-12-15"
+ ],
  "comparison_baseline": {
   "date": "2026-12-11",
   "total_active": 15,

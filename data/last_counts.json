@@ -1,12 +1,12 @@
 {
   "date": "2026-12-15",
   "quote_date": "2026-12-15",
-  "announcement_asof": "2026-12-14",
+  "announcement_asof": "2026-12-15",
   "total_active": 13,
   "twse": 2,
   "tpex": 11,
   "second": 1,
-  "notetrans": 5,
+  "notetrans": 7,
   "prev_day": {
     "date": "2026-12-11",
     "total_active": 15,
