@@ -280,31 +280,31 @@
    "criteria": "連續二次 (12/14–12/15)",
    "raw_criteria": "115年12月14日至115年12月15日連續二次",
    "thresholds": {
-    "current_close": 269.5,
-    "latest_date": "2026-12-15",
-    "history_days": 32,
+    "current_close": 284.5,
+    "latest_date": "2026-12-16",
+    "history_days": 33,
     "clause1": {
-     "ref_date": "2026-12-07",
+     "ref_date": "2026-12-08",
      "ref_close": 366.0,
-     "cum_pct": -26.366120218579237,
+     "cum_pct": -22.26775956284153,
      "pct": 32.0,
      "threshold": 483.12,
-     "diff_pct": 79.26530612244899,
+     "diff_pct": 69.81370826010544,
      "triggered": false,
-     "next_session_ref_date": "2026-12-08",
-     "next_session_threshold": 483.12
+     "next_session_ref_date": "2026-12-09",
+     "next_session_threshold": 467.94
     },
     "clause2": {
-     "ref_date": "2026-11-04",
-     "ref_close": 433.0,
-     "cum_pct": -37.75981524249423,
+     "ref_date": "2026-11-05",
+     "ref_close": 394.0,
+     "cum_pct": -27.79187817258883,
      "pct": 100.0,
-     "threshold": 866.0,
-     "diff_pct": 221.33580705009277,
+     "threshold": 788.0,
+     "diff_pct": 176.97715289982426,
      "triggered": false
     },
-    "vol_avg": 22855.74193548387,
-    "vol_days": 31
+    "vol_avg": 22995.78125,
+    "vol_days": 32
    }
   },
   {
@@ -312,32 +312,7 @@
    "name": "其陽",
    "exchange": "TPEx",
    "criteria": "連續二次 (12/14–12/15)",
-   "raw_criteria": "115年12月14日至115年12月15日連續二次",
-   "thresholds": {
-    "current_close": 65.8,
-    "latest_date": "2026-12-15",
-    "history_days": 32,
-    "clause1": {
-     "ref_date": "2026-12-07",
-     "ref_close": 44.2,
-     "cum_pct": 48.86877828054297,
-     "pct": 30.0,
-     "threshold": 57.46000000000001,
-     "diff_pct": -12.674772036474149,
-     "triggered": true
-    },
-    "clause2": {
-     "ref_date": "2026-11-04",
-     "ref_close": 56.8,
-     "cum_pct": 15.845070422535212,
-     "pct": 100.0,
-     "threshold": 113.6,
-     "diff_pct": 72.64437689969606,
-     "triggered": false
-    },
-    "vol_avg": 1451.4193548387098,
-    "vol_days": 31
-   }
+   "raw_criteria": "115年12月14日至115年12月15日連續二次"
   },
   {
    "code": "4198",
@@ -1462,7 +1437,7 @@
    "change": -0.55,
    "change_pct": -1.8612521150592218,
    "vol_k": 1731,
-   "monthly_avg": 32.35,
+   "monthly_avg": 32.15,
    "date": "20261215"
   },
   "2313": {
@@ -1470,7 +1445,7 @@
    "change": -16.5,
    "change_pct": -8.991825613079019,
    "vol_k": 44925,
-   "monthly_avg": 212.41,
+   "monthly_avg": 209.21,
    "date": "20261215"
   },
   "2360": {
@@ -1478,7 +1453,7 @@
    "change": -50.0,
    "change_pct": -5.045408678102927,
    "vol_k": 4207,
-   "monthly_avg": 1151.55,
+   "monthly_avg": 1133.08,
    "date": "20261215"
   },
   "2455": {
@@ -1486,7 +1461,7 @@
    "change": -11.0,
    "change_pct": -3.7225042301184432,
    "vol_k": 3800,
-   "monthly_avg": 324.95,
+   "monthly_avg": 322.0,
    "date": "20261215"
   },
   "2466": {
@@ -1494,7 +1469,7 @@
    "change": 21.0,
    "change_pct": 5.483028720626632,
    "vol_k": 4645,
-   "monthly_avg": 402.45,
+   "monthly_avg": 401.38,
    "date": "20261215"
   },
   "2485": {
@@ -1502,7 +1477,7 @@
    "change": -3.2,
    "change_pct": -9.876543209876544,
    "vol_k": 7826,
-   "monthly_avg": 34.89,
+   "monthly_avg": 34.5,
    "date": "20261215"
   },
   "3051": {
@@ -1510,7 +1485,7 @@
    "change": 0.3,
    "change_pct": 1.1952191235059761,
    "vol_k": 3637,
-   "monthly_avg": 21.53,
+   "monthly_avg": 21.79,
    "date": "20261215"
   },
   "3081": {
@@ -1532,7 +1507,7 @@
    "change": -29.0,
    "change_pct": -6.937799043062201,
    "vol_k": 39961,
-   "monthly_avg": 508.77,
+   "monthly_avg": 500.21,
    "date": "20261215"
   },
   "3259": {
@@ -1582,7 +1557,7 @@
    "change": 20.0,
    "change_pct": 0.3341687552213868,
    "vol_k": 2584,
-   "monthly_avg": 6354.55,
+   "monthly_avg": 6375.42,
    "date": "20261215"
   },
   "3491": {
@@ -1604,7 +1579,7 @@
    "change": -1.5,
    "change_pct": -0.9090909090909091,
    "vol_k": 3109,
-   "monthly_avg": 191.5,
+   "monthly_avg": 189.88,
    "date": "20261215"
   },
   "3564": {
@@ -1619,7 +1594,7 @@
    "change": -0.09,
    "change_pct": -1.5025041736227045,
    "vol_k": 8,
-   "monthly_avg": 5.41,
+   "monthly_avg": 5.46,
    "date": "20261215"
   },
   "3653": {
@@ -1627,7 +1602,7 @@
    "change": -225.0,
    "change_pct": -4.477611940298507,
    "vol_k": 1517,
-   "monthly_avg": 4975.45,
+   "monthly_avg": 4977.92,
    "date": "20261215"
   },
   "3691": {
@@ -1663,7 +1638,7 @@
    "change": -0.85,
    "change_pct": -2.4745269286754,
    "vol_k": 5602,
-   "monthly_avg": 38.05,
+   "monthly_avg": 37.65,
    "date": "20261215"
   },
   "4534": {
@@ -1699,7 +1674,7 @@
    "change": -2.2,
    "change_pct": -6.44216691068814,
    "vol_k": 6088,
-   "monthly_avg": 41.99,
+   "monthly_avg": 41.22,
    "date": "20261215"
   },
   "4958": {
@@ -1707,7 +1682,7 @@
    "change": -17.0,
    "change_pct": -5.93368237347295,
    "vol_k": 27337,
-   "monthly_avg": 358.5,
+   "monthly_avg": 352.33,
    "date": "20261215"
   },
   "5013": {
@@ -1736,7 +1711,7 @@
    "change": -2.0,
    "change_pct": -0.46511627906976744,
    "vol_k": 3402,
-   "monthly_avg": 504.45,
+   "monthly_avg": 501.62,
    "date": "20261215"
   },
   "6225": {
@@ -1744,7 +1719,7 @@
    "change": -1.5,
    "change_pct": -1.513622603430878,
    "vol_k": 73,
-   "monthly_avg": 100.17,
+   "monthly_avg": 100.06,
    "date": "20261215"
   },
   "6245": {
@@ -1759,7 +1734,7 @@
    "change": 0.45,
    "change_pct": 1.956521739130435,
    "vol_k": 368,
-   "monthly_avg": 23.64,
+   "monthly_avg": 23.54,
    "date": "20261215"
   },
   "6274": {
@@ -1781,7 +1756,7 @@
    "change": -10.0,
    "change_pct": -5.128205128205128,
    "vol_k": 1334,
-   "monthly_avg": 221.23,
+   "monthly_avg": 218.75,
    "date": "20261215"
   },
   "6456": {
@@ -1789,7 +1764,7 @@
    "change": -0.9,
    "change_pct": -1.5817223198594026,
    "vol_k": 4306,
-   "monthly_avg": 63.64,
+   "monthly_avg": 63.16,
    "date": "20261215"
   },
   "6538": {
@@ -1825,7 +1800,7 @@
    "change": -12.0,
    "change_pct": -5.206073752711497,
    "vol_k": 861,
-   "monthly_avg": 273.77,
+   "monthly_avg": 268.96,
    "date": "20261215"
   },
   "6751": {
@@ -1854,7 +1829,7 @@
    "change": -0.6,
    "change_pct": -2.2598870056497176,
    "vol_k": 34,
-   "monthly_avg": 28.58,
+   "monthly_avg": 28.35,
    "date": "20261215"
   },
   "7584": {
@@ -1869,7 +1844,7 @@
    "change": 7.0,
    "change_pct": 1.040118870728083,
    "vol_k": 735,
-   "monthly_avg": 781.73,
+   "monthly_avg": 776.17,
    "date": "20261215"
   },
   "7717": {
@@ -1884,7 +1859,7 @@
    "change": -1.0,
    "change_pct": -1.1641443538998835,
    "vol_k": 233,
-   "monthly_avg": 79.45,
+   "monthly_avg": 79.5,
    "date": "20261215"
   },
   "7856": {
@@ -1899,7 +1874,7 @@
    "change": -12.0,
    "change_pct": -5.381165919282512,
    "vol_k": 3290,
-   "monthly_avg": 270.73,
+   "monthly_avg": 265.88,
    "date": "20261215"
   },
   "8042": {
@@ -1914,7 +1889,7 @@
    "change": -32.5,
    "change_pct": -6.2984496124031,
    "vol_k": 20769,
-   "monthly_avg": 655.95,
+   "monthly_avg": 643.21,
    "date": "20261215"
   },
   "8099": {
@@ -1950,7 +1925,7 @@
    "change": -0.6,
    "change_pct": -3.1746031746031744,
    "vol_k": 112,
-   "monthly_avg": 18.25,
+   "monthly_avg": 18.28,
    "date": "20261215"
   },
   "8996": {
@@ -1958,7 +1933,7 @@
    "change": -65.0,
    "change_pct": -5.579399141630901,
    "vol_k": 3090,
-   "monthly_avg": 1214.55,
+   "monthly_avg": 1207.92,
    "date": "20261215"
   },
   "9103": {
@@ -2033,10 +2008,10 @@
    "win": 48.07692307692308
   },
   "after5": {
-   "n": 163,
-   "avg": -2.604192779348809,
-   "med": -4.612546125461259,
-   "win": 36.19631901840491
+   "n": 165,
+   "avg": -2.5077491865206825,
+   "med": -4.506065857885622,
+   "win": 36.96969696969697
   }
  },
  "trading_days": [

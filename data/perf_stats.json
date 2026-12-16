@@ -1123,16 +1123,14 @@
   "period_start": "2026-11-24"
  },
  "3653:2026-12-03:2026-12-09": {
+  "after5_date": "2026-12-16",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 7.866379310344818,
   "code": "3653",
   "during_pct": -9.990300678952469,
   "entry_close": 5155.0,
   "exchange": "TWSE",
   "exit_close": 4640.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "健策",
   "period_end": "2026-12-09",
   "period_start": "2026-12-03"
@@ -3061,16 +3059,14 @@
   "period_start": "2026-10-14"
  },
  "9103:2026-12-03:2026-12-09": {
+  "after5_date": "2026-12-16",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 2.8384279475982543,
   "code": "9103",
   "during_pct": -1.505376344086029,
   "entry_close": 4.65,
   "exchange": "TWSE",
   "exit_close": 4.58,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "美德醫療-DR",
   "period_end": "2026-12-09",
   "period_start": "2026-12-03"
