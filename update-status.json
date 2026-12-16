@@ -1,16 +1,14 @@
 {
   "data_date": "2026-12-15",
-  "degraded_sources": [
-    "tpex_quotes"
-  ],
+  "degraded_sources": [],
   "last_attempt": {
-    "at": "2026-12-15T10:08:50Z",
-    "outcome": "partial",
-    "run_id": "49514987179"
+    "at": "2026-12-16T04:31:58Z",
+    "outcome": "success",
+    "run_id": "49718684420"
   },
-  "last_market_change_at": "2026-12-15T10:08:50Z",
-  "last_successful_check_at": "2026-12-15T10:08:50Z",
-  "market_hash": "c4c6b8dd807bd1eb34af2686fbede8b8e9594122cc924fb1a05ba94a33e7ee30",
+  "last_market_change_at": "2026-12-16T04:31:58Z",
+  "last_successful_check_at": "2026-12-16T04:31:58Z",
+  "market_hash": "62854351970f971ed4a6f836d19aacd5b2ed50b30648bed42b757a5fca040906",
   "pipeline_since_run_id": "37106777249",
   "pipeline_version": 2,
   "schema": 1,
@@ -29,10 +27,10 @@
       "rows": 81
     },
     "tpex_quotes": {
-      "as_of": null,
-      "error": "HTTPError: HTTP Error 525: <none>",
-      "ok": false,
-      "rows": null
+      "as_of": "20261215",
+      "error": null,
+      "ok": true,
+      "rows": 983
     },
     "tpex_warning": {
       "as_of": null,
