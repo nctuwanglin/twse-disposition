@@ -1537,12 +1537,11 @@
   "after5_overlap": false,
   "after5_pct": null,
   "code": "4577",
-  "during_pct": null,
-  "entry_close": null,
+  "during_pct": 2.3404255319148914,
+  "entry_close": 94.0,
   "exchange": "TPEx",
-  "exit_close": null,
+  "exit_close": 96.2,
   "missing": [
-   "during_pct",
    "after5_pct"
   ],
   "name": "達航科技",
