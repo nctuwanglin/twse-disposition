@@ -1788,5 +1788,23 @@
     "exchange": "TWSE",
     "tags": "",
     "sector": "光電"
+  },
+  "4198": {
+    "name": "欣大健康",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "生技醫療"
+  },
+  "4958": {
+    "name": "臻鼎-KY",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "電子零組件"
+  },
+  "6423": {
+    "name": "億而得",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "半導體"
   }
 }
