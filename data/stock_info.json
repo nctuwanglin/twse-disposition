@@ -1806,5 +1806,23 @@
     "exchange": "TPEx",
     "tags": "",
     "sector": "半導體"
+  },
+  "1795": {
+    "name": "美時",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "生技醫療"
+  },
+  "7767": {
+    "name": "仁大資訊",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "資訊服務"
+  },
+  "8932": {
+    "name": "智通*",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "數位雲端"
   }
 }
