@@ -320,7 +320,7 @@
    "thresholds": {
     "current_close": 100.0,
     "latest_date": "2026-12-17",
-    "history_days": 34,
+    "history_days": 13,
     "clause1": {
      "ref_date": "2026-12-09",
      "ref_close": 62.8,
@@ -330,17 +330,8 @@
      "diff_pct": -18.36,
      "triggered": true
     },
-    "clause2": {
-     "ref_date": "2026-11-06",
-     "ref_close": 47.35,
-     "cum_pct": 111.19324181626186,
-     "pct": 100.0,
-     "threshold": 94.7,
-     "diff_pct": -5.299999999999997,
-     "triggered": true
-    },
-    "vol_avg": 3372.0,
-    "vol_days": 33
+    "vol_avg": 6069.25,
+    "vol_days": 12
    }
   },
   {
