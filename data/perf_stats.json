@@ -2965,6 +2965,21 @@
   "period_end": "2026-10-22",
   "period_start": "2026-10-16"
  },
+ "8155:2026-12-11:2026-12-17": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "8155",
+  "during_pct": 0.8645533141210304,
+  "entry_close": 173.5,
+  "exchange": "TPEx",
+  "exit_close": 175.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "博智",
+  "period_end": "2026-12-17",
+  "period_start": "2026-12-11"
+ },
  "8201:2026-10-06:2026-10-13": {
   "after5_date": "2026-10-20",
   "after5_overlap": false,
@@ -3156,16 +3171,14 @@
   "period_start": "2026-11-24"
  },
  "8996:2026-12-07:2026-12-11": {
+  "after5_date": "2026-12-18",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 11.934156378600825,
   "code": "8996",
   "during_pct": -6.896551724137934,
   "entry_close": 1305.0,
   "exchange": "TWSE",
   "exit_close": 1215.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "高力",
   "period_end": "2026-12-11",
   "period_start": "2026-12-07"
