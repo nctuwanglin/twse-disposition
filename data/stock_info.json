@@ -1830,5 +1830,11 @@
     "exchange": "TWSE",
     "tags": "",
     "sector": "數位雲端"
+  },
+  "7819": {
+    "name": "精誠金融",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "資訊服務"
   }
 }

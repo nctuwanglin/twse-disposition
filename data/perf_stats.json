@@ -37,6 +37,21 @@
   "period_end": "2026-10-15",
   "period_start": "2026-10-08"
  },
+ "1799:2026-12-15:2026-12-21": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "1799",
+  "during_pct": -6.309148264984232,
+  "entry_close": 31.7,
+  "exchange": "TPEx",
+  "exit_close": 29.7,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "易威",
+  "period_end": "2026-12-21",
+  "period_start": "2026-12-15"
+ },
  "2030:2026-10-02:2026-10-08": {
   "after5_date": "2026-10-16",
   "after5_overlap": false,
@@ -881,16 +896,14 @@
   "period_start": "2026-11-17"
  },
  "3441:2026-12-07:2026-12-15": {
+  "after5_date": "2026-12-22",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -4.682274247491636,
   "code": "3441",
   "during_pct": -7.430340557275539,
   "entry_close": 161.5,
   "exchange": "TPEx",
   "exit_close": 149.5,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "聯一光",
   "period_end": "2026-12-15",
   "period_start": "2026-12-07"
@@ -961,6 +974,7 @@
   "period_start": "2026-10-07"
  },
  "3529:2026-12-09:2026-12-15": {
+  "after5_date": "2026-12-22",
   "after5_overlap": true,
   "after5_overlap_events": [
    {
@@ -969,15 +983,12 @@
     "period_start": "2026-12-14"
    }
   ],
-  "after5_pct": null,
+  "after5_pct": 25.194401244167963,
   "code": "3529",
   "during_pct": 8.98305084745763,
   "entry_close": 2950.0,
   "exchange": "TPEx",
   "exit_close": 3215.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "力旺",
   "period_end": "2026-12-15",
   "period_start": "2026-12-09"
@@ -1351,6 +1362,21 @@
   "name": "浩鼎",
   "period_end": "2026-11-24",
   "period_start": "2026-11-18"
+ },
+ "4174:2026-12-15:2026-12-21": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "4174",
+  "during_pct": 3.433476394849788,
+  "entry_close": 116.5,
+  "exchange": "TPEx",
+  "exit_close": 120.5,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "浩鼎",
+  "period_end": "2026-12-21",
+  "period_start": "2026-12-15"
  },
  "4526:2026-10-30:2026-11-09": {
   "after5_date": "2026-11-16",
@@ -2239,6 +2265,28 @@
   "period_end": "2026-12-16",
   "period_start": "2026-12-10"
  },
+ "6590:2026-12-15:2026-12-21": {
+  "after5_overlap": true,
+  "after5_overlap_events": [
+   {
+    "code": "6590",
+    "period_end": "2026-12-29",
+    "period_start": "2026-12-22"
+   }
+  ],
+  "after5_pct": null,
+  "code": "6590",
+  "during_pct": 20.430107526881724,
+  "entry_close": 186.0,
+  "exchange": "TPEx",
+  "exit_close": 224.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "普鴻",
+  "period_end": "2026-12-21",
+  "period_start": "2026-12-15"
+ },
  "6617:2026-07-08:2026-07-21": {
   "after5_overlap": false,
   "after5_pct": -20.873786407766993,
@@ -2329,16 +2377,14 @@
   "period_start": "2026-07-22"
  },
  "6690:2026-12-09:2026-12-15": {
+  "after5_date": "2026-12-22",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 8.695652173913038,
   "code": "6690",
   "during_pct": 16.94915254237288,
   "entry_close": 295.0,
   "exchange": "TPEx",
   "exit_close": 345.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "安碁資訊",
   "period_end": "2026-12-15",
   "period_start": "2026-12-09"
@@ -2526,6 +2572,21 @@
   "name": "偉康科技",
   "period_end": "2026-12-16",
   "period_start": "2026-12-10"
+ },
+ "6865:2026-12-15:2026-12-21": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "6865",
+  "during_pct": 8.747514910536802,
+  "entry_close": 50.3,
+  "exchange": "TPEx",
+  "exit_close": 54.7,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "偉康科技",
+  "period_end": "2026-12-21",
+  "period_start": "2026-12-15"
  },
  "6870:2026-12-07:2026-12-11": {
   "after5_overlap": false,
