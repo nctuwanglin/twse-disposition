@@ -1586,16 +1586,14 @@
   "period_start": "2026-11-26"
  },
  "4577:2026-12-09:2026-12-15": {
+  "after5_date": "2026-12-22",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -3.6382536382536412,
   "code": "4577",
   "during_pct": 2.3404255319148914,
   "entry_close": 94.0,
   "exchange": "TPEx",
   "exit_close": 96.2,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "達航科技",
   "period_end": "2026-12-15",
   "period_start": "2026-12-09"
