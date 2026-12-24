@@ -268,12 +268,13 @@ def clean_name(raw):
     s = re.sub(r"<[^>]+>", "", str(raw))
     # TPEx 名稱格式：股名(相對URL)
     s = re.sub(r"\([^)]*(?:\.\./|https?://)[^)]*\)", "", s)
-    return s.strip()
+    # 股名會直接進到頁面文字與 data-* 屬性：殘缺標籤或引號在入口就拿掉
+    return re.sub(r"[<>\"'`]", "", s).strip()
 
 
 def is_regular_stock(code):
-    """只保留 4 位數股票代號（跳過可轉債、權證等 5+ 位）。"""
-    return len(code) == 4
+    """只保留 4 位股票代號（跳過可轉債、權證等 5+ 位，以及任何非英數字元）。"""
+    return re.fullmatch(r"[0-9A-Z]{4}", code) is not None
 
 
 def _biz_days_between(start, end):

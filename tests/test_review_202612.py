@@ -144,6 +144,15 @@ class IndustryChipTests(unittest.TestCase):
                                         'sector': '手動', 'industry': '半導體'})
 
 
+class ExternalTextTests(unittest.TestCase):
+    def test_markup_cannot_enter_through_name_or_code(self):
+        self.assertEqual(u.clean_name('<b>台積電</b>'), '台積電')
+        self.assertNotRegex(u.clean_name('甲" onmouseover="x <img src=x'), r'[<>"]')
+        self.assertTrue(u.is_regular_stock('2330'))
+        for bad in ('23"0', '<b>1', '233', '23301', ''):
+            self.assertFalse(u.is_regular_stock(bad), bad)
+
+
 class StylesheetTests(unittest.TestCase):
     """樣式是手寫的 Tailwind 子集：用了沒定義的 class 不會報錯，只會靜默失效
     （例如漲幅沒有綠色、統計列擠成一團）。這裡逐一比對。"""
