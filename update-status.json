@@ -2,12 +2,12 @@
   "data_date": "2026-12-24",
   "degraded_sources": [],
   "last_attempt": {
-    "at": "2026-12-24T08:31:47Z",
+    "at": "2026-12-24T08:35:27Z",
     "outcome": "success",
-    "run_id": "51545829311"
+    "run_id": "51546557967"
   },
   "last_market_change_at": "2026-12-24T08:31:47Z",
-  "last_successful_check_at": "2026-12-24T08:31:47Z",
+  "last_successful_check_at": "2026-12-24T08:35:27Z",
   "market_hash": "80780eccfac12a7bfe7ae83515ea5799cc5d598e513e13885a24c5e48998cd50",
   "pipeline_since_run_id": "37106777249",
   "pipeline_version": 2,
