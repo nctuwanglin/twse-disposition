@@ -70,7 +70,7 @@ class PipelineTests(unittest.TestCase):
         tab3 = html.split('<!-- AUTO:TAB3_CONTENT_START -->')[1].split('<!-- AUTO:TAB3_CONTENT_END -->')[0]
         self.assertNotIn('data-code="2330"', tab3)
         self.assertIn('data-code="2317"', tab3)
-        self.assertRegex(html, r'今日出關</span>\s*<span[^>]*>1 檔')
+        self.assertRegex(html, r'恢復交易</span>\s*<span[^>]*>1 檔')
         self.assertEqual(snap['counts']['active'], 1)
         self.assertEqual(snap['prev_trading'], '2026-10-01')
         self.assertIn('比較 2026-09-25', html)
@@ -78,7 +78,7 @@ class PipelineTests(unittest.TestCase):
 
     def test_unknown_calendar_does_not_claim_zero_released(self):
         html, snap = self.render(calendar=False)
-        self.assertRegex(html, r'今日出關</span>\s*<span[^>]*>未確認')
+        self.assertRegex(html, r'恢復交易</span>\s*<span[^>]*>未確認')
         self.assertIsNone(snap['prev_trading'])
         self.assertIn('交易日曆未確認', html)
 

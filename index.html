@@ -13,7 +13,7 @@
   body { margin: 0; }
   button { font: inherit; cursor: pointer; }
   a { color: inherit; }
-  details, summary { outline: none; }
+  :focus-visible { outline: 2px solid #60a5fa; outline-offset: 2px; }
 
   /* === Utility classes (Tailwind-equivalent, only what's used) === */
   .min-h-screen { min-height: 100vh; }
@@ -21,6 +21,16 @@
   .mx-auto { margin-left: auto; margin-right: auto; }
 
   .p-3 { padding: 0.75rem; }
+  .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+  .pt-1 { padding-top: 0.25rem; }
+  .pt-2 { padding-top: 0.5rem; }
+  .pl-2 { padding-left: 0.5rem; }
+  .mb-0\.5 { margin-bottom: 0.125rem; }
+  .mb-1\.5 { margin-bottom: 0.375rem; }
+  .mt-0\.5 { margin-top: 0.125rem; }
+  .mt-2 { margin-top: 0.5rem; }
+  .mt-2\.5 { margin-top: 0.625rem; }
+  .ml-2 { margin-left: 0.5rem; }
   .p-4 { padding: 1rem; }
   .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
   .px-4 { padding-left: 1rem; padding-right: 1rem; }
@@ -30,6 +40,7 @@
   .pt-4 { padding-top: 1rem; }
   .pb-1 { padding-bottom: 0.25rem; }
 
+  .mb-0 { margin-bottom: 0; }
   .mb-1 { margin-bottom: 0.25rem; }
   .mb-2 { margin-bottom: 0.5rem; }
   .mb-3 { margin-bottom: 0.75rem; }
@@ -44,6 +55,7 @@
   .grid { display: grid; }
   .block { display: block; }
   .inline-flex { display: inline-flex; }
+  .inline-block { display: inline-block; }
 
   .items-center { align-items: center; }
   .items-start { align-items: flex-start; }
@@ -51,9 +63,16 @@
   .justify-between { justify-content: space-between; }
   .flex-col { flex-direction: column; }
   .flex-wrap { flex-wrap: wrap; }
-  .flex-1 { flex: 1 1 0%; }
+  .flex-1 { flex: 1 1 0%; min-width: 0; }
+  .shrink-0 { flex-shrink: 0; }
 
+  .gap-1 { gap: 0.25rem; }
   .gap-1\.5 { gap: 0.375rem; }
+  .gap-x-3 { column-gap: 0.75rem; }
+  .gap-x-4 { column-gap: 1rem; }
+  .gap-x-6 { column-gap: 1.5rem; }
+  .gap-y-0\.5 { row-gap: 0.125rem; }
+  .gap-y-1 { row-gap: 0.25rem; }
   .gap-2 { gap: 0.5rem; }
   .gap-3 { gap: 0.75rem; }
 
@@ -63,8 +82,10 @@
   .text-center { text-align: center; }
   .text-right { text-align: right; }
 
-  .text-\[10px\] { font-size: 10px; }
-  .text-\[11px\] { font-size: 11px; }
+  /* 名稱沿用 10/11px，實際放大一級：中文小於 11px 在手機上難以辨識 */
+  .text-\[10px\] { font-size: 11px; }
+  .text-\[11px\] { font-size: 12px; line-height: 1.6; }
+  .text-\[12px\] { font-size: 12.5px; }
   .text-xs { font-size: 0.75rem; line-height: 1rem; }
   .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
   .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
@@ -78,18 +99,33 @@
 
   .tracking-tight { letter-spacing: -0.025em; }
   .tracking-widest { letter-spacing: 0.1em; }
+  .tracking-wider { letter-spacing: 0.05em; }
+  .leading-4 { line-height: 1.5; }
+  .leading-5 { line-height: 1.6; }
+  .cursor-pointer { cursor: pointer; }
   .leading-relaxed { line-height: 1.625; }
   .uppercase { text-transform: uppercase; }
   .underline { text-decoration: underline; }
 
   /* Slate */
-  .text-slate-300 { color: #cbd5e1; }
+  .text-white { color: #fff; }
+  .text-slate-200 { color: #e2e8f0; }
+  .text-slate-300, .hover\:text-slate-300:hover { color: #cbd5e1; }
   .text-slate-400 { color: #94a3b8; }
-  .text-slate-500 { color: #64748b; }
+  /* 500/600 比 Tailwind 原色亮：原色在卡片底色上對比不到 4.5:1 */
+  .text-slate-500 { color: #8a99ae; }
+  .text-slate-600 { color: #8290a6; }
+  .border-slate-700 { border-color: #334155; }
+  .border-slate-700\/50 { border-color: rgba(51, 65, 85, 0.5); }
   .border-slate-800 { border-color: #1e293b; }
+  .border-slate-800\/50 { border-color: rgba(30, 41, 59, 0.5); }
   .bg-slate-900\/40 { background-color: rgba(15, 23, 42, 0.4); }
 
+  /* Green（綠漲紅跌） */
+  .text-green-400, .text-green-600 { color: #4ade80; }
+
   /* Red */
+  .text-red-300 { color: #fca5a5; }
   .text-red-400 { color: #f87171; }
   .text-red-500 { color: #ef4444; }
   .bg-red-500 { background-color: #ef4444; }
@@ -104,6 +140,7 @@
   .border-amber-900\/40 { border-color: rgba(120, 53, 15, 0.4); }
 
   /* Yellow */
+  .text-yellow-200 { color: #fef08a; }
   .text-yellow-300 { color: #fde047; }
   .text-yellow-400 { color: #facc15; }
   .text-yellow-500 { color: #eab308; }
@@ -117,15 +154,18 @@
   .border { border-width: 1px; border-style: solid; }
   .border-t { border-top-width: 1px; border-top-style: solid; }
   .border-b { border-bottom-width: 1px; border-bottom-style: solid; }
+  .border-l-2 { border-left-width: 2px; border-left-style: solid; }
   .border-l-4 { border-left-width: 4px; border-left-style: solid; }
   .rounded-full { border-radius: 9999px; }
 
   .w-1 { width: 0.25rem; }
   .w-2 { width: 0.5rem; }
   .w-4 { width: 1rem; }
+  .w-10 { width: 3rem; white-space: nowrap; }
+  .w-24 { width: 6rem; }
   .h-2 { height: 0.5rem; }
   .h-4 { height: 1rem; }
-  .h-8 { height: 2rem; }
+  .h-6 { height: 1.5rem; }
 
   .sticky { position: sticky; }
   .top-0 { top: 0; }
@@ -155,7 +195,7 @@
     --line: #1f2937;
     --ink: #e5e7eb;
     --ink-dim: #94a3b8;
-    --ink-mute: #64748b;
+    --ink-mute: #8a99ae;
     --red: #ef4444;
     --red-soft: #7f1d1d;
     --amber: #f59e0b;
@@ -188,9 +228,10 @@
     align-items: center;
     gap: 4px;
     padding: 2px 8px;
-    font-size: 10.5px;
+    font-size: 11.5px;
     font-weight: 600;
     border-radius: 3px;
+    white-space: nowrap;
     letter-spacing: 0.04em;
   }
   .pill-red { background: rgba(239, 68, 68, 0.15); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.3); }
@@ -206,8 +247,8 @@
     border-radius: 6px;
     transition: all 0.15s ease;
   }
-  .card:hover { border-color: rgba(148, 163, 184, 0.3); background: var(--panel-2); }
 
+  .stat-block { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 16px; }
   .severity-bar { width: 3px; border-radius: 3px 0 0 3px; }
 
   .table-row { display: grid; grid-template-columns: 80px minmax(0, 1fr) 160px; gap: 12px; padding: 14px 12px; border-bottom: 1px solid var(--line); }
@@ -225,20 +266,33 @@
   }
 
   @media (max-width: 640px) {
-    .table-row { grid-template-columns: 70px minmax(0, 1fr); }
-    /* R14 review：舊版在此把 .end-date-desktop 整欄 display:none，撮合方式、
-       處置迄日、注意股狀態/進度條/明日觸發價這些關鍵管制資訊在手機版完全
-       消失（對應的 .end-date-mobile 替代節點從未被 renderer 產生，是死
-       CSS）。改成讓同一個節點換行展開占滿寬度，不新增手機專屬 DOM，
-       避免手機/桌機兩份文案漂移。 */
-    .end-date-desktop {
+    .table-row { grid-template-columns: 62px minmax(0, 1fr) auto; gap: 8px; padding: 10px 12px; }
+    .end-date-desktop { max-width: 118px; }
+    .stat-block { padding: 12px 10px; }
+    .stat-block .flex { flex-wrap: wrap; column-gap: 6px; row-gap: 0; }
+    .site-kicker { display: none; }
+    /* 注意累計列的右欄有進度條與試算價，放不進窄欄，改成整列寬。
+       用同一個節點換行，不另做手機專屬 DOM，避免兩份文案漂移（R14）。 */
+    .row-wide { grid-template-columns: 62px minmax(0, 1fr); }
+    .row-wide .end-date-desktop {
       grid-column: 1 / -1;
+      max-width: none;
       text-align: left;
-      margin-top: 4px;
       padding-top: 6px;
       border-top: 1px dashed rgba(148, 163, 184, 0.15);
     }
   }
+
+  /* 下一交易日摘要 */
+  .next-session {
+    margin: 4px 0 8px; padding: 8px 10px; border-radius: 6px;
+    background: rgba(148, 163, 184, 0.07);
+    font-size: 13px; line-height: 1.8;
+  }
+  .next-session-date { font-weight: 700; }
+  .next-session .pill { margin-right: 4px; }
+
+  .health-line { margin: -12px 0 20px; font-size: 11.5px; line-height: 1.7; color: var(--ink-mute); }
 
   /* 出關排程（Tab1 時間軸）：桌機單行四欄，手機拆成兩行避免欄位互相擠壓換行錯位 */
   .sched-row {
@@ -255,6 +309,7 @@
   .sched-date  { grid-area: date;  font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--ink); white-space: nowrap; }
   .sched-tag   { grid-area: tag; }
   .sched-count { grid-area: count; font-family: 'JetBrains Mono', monospace; color: var(--amber); white-space: nowrap; }
+  .sched-resume { color: var(--ink); margin-right: 6px; white-space: nowrap; }
   .sched-names { grid-area: names; color: var(--ink-dim); min-width: 0; overflow-wrap: anywhere; }
   @media (max-width: 480px) {
     .sched-row {
@@ -267,13 +322,7 @@
     .sched-names { margin-top: 1px; }
   }
 
-  .section-head {
-    position: sticky;
-    top: 0;
-    backdrop-filter: blur(10px);
-    background: rgba(10, 14, 23, 0.85);
-    z-index: 10;
-  }
+  .section-head h2 { margin: 0; }
 
   details summary { list-style: none; cursor: pointer; }
   details summary::-webkit-details-marker { display: none; }
@@ -283,73 +332,33 @@
   /* R15：注意累計列的門檻明細改成預設收合的 <details>（舊版是一般 div，
      「可展開」其實永遠展開）。summary 要有夠大的點擊／觸控範圍，展開後
      內容縮排一點與列本身區隔。鍵盤操作由原生 <summary> 提供，不需 JS。 */
+  .risk-detail { font-size: 12.5px; line-height: 1.7; }
   .risk-detail > summary { padding: 4px 0; }
   .risk-detail > summary:hover { color: var(--ink-dim); }
   .risk-detail > summary .chev { width: 12px; height: 12px; }
   .risk-detail[open] > summary { color: var(--ink-dim); }
 
   /* Tag chips for sector */
-  .sector { font-size: 10px; color: var(--ink-mute); font-weight: 500; }
-
-  .stat-block { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 16px; }
+  .sector { font-size: 11.5px; line-height: 1.6; color: var(--ink-mute); font-weight: 500; }
 
   .marquee-dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
 
   /* === Tab Navigation === */
-  .tab-section {
-    position: sticky;
-    top: 56px;
-    z-index: 15;
-    background: var(--bg);
-    padding: 14px 0 18px;
-    margin-bottom: 8px;
-  }
-  .tab-hint {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    margin-bottom: 10px;
-  }
-  .tab-hint-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 11px;
-    color: var(--ink-dim);
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    font-weight: 700;
-    font-family: 'JetBrains Mono', monospace;
-  }
-  .tab-hint-dot {
-    width: 6px;
-    height: 6px;
-    background: var(--amber);
-    border-radius: 50%;
-    box-shadow: 0 0 8px var(--amber);
-    animation: pulse-dot 1.6s ease-in-out infinite;
-  }
-  @keyframes pulse-dot {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.4; }
-  }
-  .tab-hint-arrow {
-    font-size: 11px;
-    color: var(--amber);
-    font-weight: 700;
-    letter-spacing: 0.05em;
-  }
-
+  /* 只有頁籤列固定在頂端；頁首與篩選區隨頁面捲走，手機才有空間看清單 */
   .tabs {
+    position: sticky;
+    top: 0;
+    z-index: 15;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 8px;
+    padding: 8px 0;
+    background: var(--bg);
   }
   .tab {
     position: relative;
-    padding: 14px 10px 12px;
-    border-radius: 10px;
+    padding: 10px 8px 9px;
+    border-radius: 8px;
     cursor: pointer;
     transition: all 0.2s ease;
     text-align: center;
@@ -375,31 +384,20 @@
     background: var(--panel-2);
     border-color: rgba(148, 163, 184, 0.35);
     color: var(--ink);
-    transform: translateY(-1px);
   }
-  .tab:active { transform: translateY(0); }
 
-  .tab-num {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 0.15em;
-    opacity: 0.55;
-    display: block;
-  }
   .tab-label {
     font-size: 15px;
     font-weight: 800;
-    margin-top: 3px;
     display: block;
     letter-spacing: 0.02em;
   }
   .tab-count {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
-    margin-top: 4px;
-    opacity: 0.75;
+    margin-top: 2px;
+    opacity: 0.85;
     display: block;
   }
 
@@ -407,10 +405,8 @@
     background: var(--bg-active);
     border-color: var(--border-active);
     color: var(--ink);
-    box-shadow: 0 8px 24px var(--shadow-active), inset 0 0 0 1px var(--border-active);
   }
   .tab[data-active="true"]::before { opacity: 1; }
-  .tab[data-active="true"] .tab-num { opacity: 1; color: var(--accent-active); }
   .tab[data-active="true"] .tab-label { color: var(--accent-active); }
   .tab[data-active="true"] .tab-count { opacity: 1; color: var(--accent-active); }
 
@@ -443,17 +439,23 @@
   }
 
   @media (max-width: 480px) {
-    .tab { padding: 12px 6px 10px; border-radius: 8px; }
-    .tab-label { font-size: 13px; }
-    .tab-num { font-size: 8px; }
-    .tab-count { font-size: 10px; }
+    .tabs { gap: 6px; }
+    .tab { padding: 8px 4px 7px; }
+    .tab-label { font-size: 13px; letter-spacing: 0; }
+    .tab-count { font-size: 11px; margin-top: 1px; }
   }
 
   /* === Filter Chips === */
-  .filter-section {
-    margin-top: 12px;
-    padding-top: 12px;
-    border-top: 1px dashed rgba(148, 163, 184, 0.15);
+  .filter-section { margin: 4px 0 16px; }
+  .search-input {
+    width: 100%; max-width: 340px; margin: 0 0 8px; padding: 9px 12px;
+    font: inherit; font-size: 16px; color: #e2e8f0;   /* 16px：避免 iOS 聚焦時自動放大 */
+    background: rgba(15, 23, 42, 0.6); border: 1px solid #334155; border-radius: 8px;
+  }
+  .chip[hidden] { display: none; }
+  .chip-n { margin-left: 3px; opacity: 0.75; font-variant-numeric: tabular-nums; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
   }
   .filter-label {
     display: flex;
@@ -466,7 +468,7 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    font-size: 10px;
+    font-size: 12px;
     color: var(--ink-mute);
     text-transform: uppercase;
     letter-spacing: 0.12em;
@@ -474,7 +476,7 @@
     font-family: 'JetBrains Mono', monospace;
   }
   .filter-status {
-    font-size: 10px;
+    font-size: 12px;
     color: var(--ink-mute);
     font-family: 'JetBrains Mono', monospace;
   }
@@ -523,7 +525,6 @@
     color: #e2e8f0;
     box-shadow: none;
   }
-  .chip-icon { margin-right: 3px; }
 
   /* === Empty State === */
   .empty-state {
@@ -550,16 +551,16 @@
 <body class="grid-bg min-h-screen">
 
 <!-- HEADER -->
-<header class="border-b border-slate-800 bg-black/40 backdrop-blur sticky top-0 z-20">
+<header class="border-b border-slate-800 bg-black/40 backdrop-blur">
   <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
     <div class="flex items-center gap-3">
       <div class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></div>
       <div>
-        <div class="text-[11px] tracking-widest text-slate-400 uppercase mono">TWSE / TPEx · Disposition Monitor</div>
+        <div class="site-kicker text-[11px] tracking-widest text-slate-400 uppercase mono">TWSE / TPEx · Disposition Monitor</div>
         <h1 class="text-lg font-bold tracking-tight">台股-處置股</h1>
       </div>
     </div>
-    <div class="text-right">
+    <div class="text-right shrink-0">
       <div class="text-[10px] tracking-widest text-amber-400 uppercase mono">Updated</div>
       <!-- AUTO:DATE_START -->
       <div class="mono text-sm font-bold text-slate-200">2026.12.23</div>
@@ -581,17 +582,16 @@
         <div class="flex flex-wrap gap-x-6 gap-y-1 text-xs mb-2">
           <div><span class="text-slate-400">大盤 12/23</span> <span class="text-red-400 font-bold mono">37,271</span> <span class="text-red-400">-1,396.36 (-3.61%)</span></div>
           <div><span class="text-slate-400">處置中</span> <span class="text-red-400 font-bold mono">10 檔</span></div>
-          <div><span class="text-slate-400">今日出關</span> <span class="text-yellow-400 font-bold mono">2 檔</span></div>
+          <div><span class="text-slate-400">12/23 恢復交易</span> <span class="text-yellow-400 font-bold mono">2 檔</span></div>
           <div><span class="text-slate-400">即將加入</span> <span class="text-amber-400 font-bold mono">2 檔</span><span class="text-slate-500 ml-1">(12/24 起)</span></div>
         </div>
-        <div class="text-[11px] text-slate-500">
-          注意累計 TWSE 0 檔：<span class="text-slate-400"></span>
-        </div>
+        <div class="next-session"><div class="next-session-date">下一交易日 12/24（四）</div><div><span class="pill pill-green">恢復交易 1</span> 億而得(6423)</div><div><span class="pill pill-red">新處置生效 2</span> 鑫創(3259)、精誠金融(7819)</div></div>
+        <div class="text-[11px] text-slate-500">注意累計 上市 0 檔・上櫃 0 檔</div>
         <div class="text-[11px] text-slate-500 mt-1">資料日｜<span class="text-slate-400">報價</span> <span class="mono text-slate-300">12/23</span>　<span class="text-slate-400">最新公告</span> <span class="mono text-slate-300">12/23</span></div>
       </div>
     </div>
   </div>
-<div id="update-health" data-market-hash="878d6a544d3dffc651f4385f2f2dd90b2ae09d8520197510e6edc83294bf3e1c" data-preview="false" role="status" style="margin:12px auto;padding:12px;max-width:1200px;font-size:12px;line-height:1.8"><span data-health-output>正在查詢更新健康狀態…</span> <a href="https://github.com/nctuwanglin/twse-disposition/actions/workflows/update.yml" target="_blank" rel="noopener">更新執行紀錄</a></div>
+<div id="update-health" data-market-hash="878d6a544d3dffc651f4385f2f2dd90b2ae09d8520197510e6edc83294bf3e1c" data-preview="false" role="status" class="health-line"><span data-health-output>正在查詢更新健康狀態…</span> <a href="https://github.com/nctuwanglin/twse-disposition/actions/workflows/update.yml" target="_blank" rel="noopener">更新執行紀錄</a></div>
 <!-- AUTO:CONTEXT_END -->
 
   <!-- SUMMARY STATS -->
@@ -625,84 +625,71 @@
 <!-- AUTO:STATS_END -->
 
   <!-- TAB NAVIGATION -->
-  <div class="tab-section">
-    <div class="tab-hint">
-      <span class="tab-hint-label">
-        <span class="tab-hint-dot"></span>
-        切換檢視類別
-      </span>
-      <span class="tab-hint-arrow">↓ 點擊切換</span>
-    </div>
-    <nav class="tabs" role="tablist">
-      <button class="tab" data-tab="1" data-active="true" onclick="switchTab(1)" role="tab">
-        <span class="tab-num">01 / ENFORCING</span>
-        <span class="tab-label">處置中</span>
-        <span class="tab-count" data-count="1">10 檔</span>
-      </button>
-      <button class="tab" data-tab="2" onclick="switchTab(2)" role="tab">
-        <span class="tab-num">02 / NEW</span>
-        <span class="tab-label">即將被處置</span>
-        <span class="tab-count" data-count="2">2 檔</span>
-      </button>
-      <button class="tab" data-tab="3" onclick="switchTab(3)" role="tab">
-        <span class="tab-num">03 / WATCHLIST</span>
-        <span class="tab-label">注意與出關觀察</span>
-        <span class="tab-count" data-count="3">0 注意累計</span>
-      </button>
-    </nav>
+  <div class="tabs" role="tablist" aria-label="檢視類別">
+    <button type="button" class="tab" id="tab-1" data-tab="1" data-active="true" onclick="switchTab(1)" role="tab" aria-selected="true" aria-controls="panel-1">
+      <span class="tab-label">處置中</span>
+      <span class="tab-count" data-count="1">10 檔</span>
+    </button>
+    <button type="button" class="tab" id="tab-2" data-tab="2" data-active="false" onclick="switchTab(2)" role="tab" aria-selected="false" aria-controls="panel-2" tabindex="-1">
+      <span class="tab-label">即將被處置</span>
+      <span class="tab-count" data-count="2">2 檔</span>
+    </button>
+    <button type="button" class="tab" id="tab-3" data-tab="3" data-active="false" onclick="switchTab(3)" role="tab" aria-selected="false" aria-controls="panel-3" tabindex="-1">
+      <span class="tab-label">注意與出關觀察</span>
+      <span class="tab-count" data-count="3">0 注意累計</span>
+    </button>
+  </div>
 
-    <!-- INDUSTRY FILTER -->
-    <div class="filter-section">
-      <div class="filter-label">
-        <span class="filter-label-text">
-          <span style="color: #60a5fa;">⊕</span>
-          篩選關注產業
-        </span>
-        <span class="filter-status" id="filterStatus">顯示全部</span>
-      </div>
-      <div style="margin:6px 0 8px">
-        <input id="stockSearch" type="search" placeholder="🔍 搜尋代碼或股名（如 2317、鴻海）"
-               oninput="applyFilter()" autocomplete="off"
-               style="width:100%;max-width:340px;background:rgba(15,23,42,.6);
-                      border:1px solid #1e293b;border-radius:8px;color:#e2e8f0;
-                      padding:7px 12px;font-size:13px;outline:none"
-               onfocus="this.style.borderColor='#475569'"
-               onblur="this.style.borderColor='#1e293b'">
-      </div>
-      <div class="chips" role="group">
-        <button class="chip" data-tag="" data-active="true" onclick="toggleChip(this)">全部</button>
-        <button class="chip" data-tag="t50" onclick="toggleChip(this)">台股50</button>
-        <button class="chip" data-tag="memory" onclick="toggleChip(this)">記憶體</button>
-        <button class="chip" data-tag="icdesign" onclick="toggleChip(this)">IC設計</button>
-        <button class="chip" data-tag="icmanufacturing" onclick="toggleChip(this)">IC製造</button>
-        <button class="chip" data-tag="packaging" onclick="toggleChip(this)">封測</button>
-        <button class="chip" data-tag="pcb" onclick="toggleChip(this)">PCB/ABF</button>
-        <button class="chip" data-tag="passive" onclick="toggleChip(this)">被動元件</button>
-        <button class="chip" data-tag="power" onclick="toggleChip(this)">電源/散熱</button>
-        <button class="chip" data-tag="optical" onclick="toggleChip(this)">光通訊</button>
-        <button class="chip" data-tag="satellite" onclick="toggleChip(this)">衛星</button>
-        <button class="chip" data-tag="shipping" onclick="toggleChip(this)">航運</button>
-        <button class="chip" data-tag="finance" onclick="toggleChip(this)">金融</button>
-        <button class="chip" data-tag="telecom" onclick="toggleChip(this)">電信</button>
-      </div>
+  <!-- INDUSTRY FILTER -->
+  <div class="filter-section">
+    <div class="filter-label">
+      <label class="filter-label-text" for="stockSearch">搜尋與產業篩選</label>
+      <span class="filter-status" id="filterStatus" role="status">顯示全部</span>
+    </div>
+    <input id="stockSearch" class="search-input" type="search" placeholder="代碼或股名，如 2317、鴻海"
+           oninput="applyFilter()" autocomplete="off">
+    <div class="chips" role="group" aria-label="產業篩選">
+<!-- AUTO:CHIPS_START -->
+        <button type="button" class="chip" data-tag="" data-label="全部" aria-pressed="true" data-active="true" onclick="toggleChip(this)">全部 <span class="chip-n">74</span></button>
+        <button type="button" class="chip" data-tag="ind:電子零組件" data-label="電子零組件" aria-pressed="false" data-active="false" onclick="toggleChip(this)">電子零組件 <span class="chip-n">15</span></button>
+        <button type="button" class="chip" data-tag="ind:通信網路" data-label="通信網路" aria-pressed="false" data-active="false" onclick="toggleChip(this)">通信網路 <span class="chip-n">9</span></button>
+        <button type="button" class="chip" data-tag="ind:半導體" data-label="半導體" aria-pressed="false" data-active="false" onclick="toggleChip(this)">半導體 <span class="chip-n">8</span></button>
+        <button type="button" class="chip" data-tag="ind:光電" data-label="光電" aria-pressed="false" data-active="false" onclick="toggleChip(this)">光電 <span class="chip-n">6</span></button>
+        <button type="button" class="chip" data-tag="ind:資訊服務" data-label="資訊服務" aria-pressed="false" data-active="false" onclick="toggleChip(this)">資訊服務 <span class="chip-n">6</span></button>
+        <button type="button" class="chip" data-tag="ind:數位雲端" data-label="數位雲端" aria-pressed="false" data-active="false" onclick="toggleChip(this)">數位雲端 <span class="chip-n">5</span></button>
+        <button type="button" class="chip" data-tag="ind:生技醫療" data-label="生技醫療" aria-pressed="false" data-active="false" onclick="toggleChip(this)">生技醫療 <span class="chip-n">5</span></button>
+        <button type="button" class="chip" data-tag="ind:電腦及週邊設備" data-label="電腦及週邊設備" aria-pressed="false" data-active="false" onclick="toggleChip(this)">電腦及週邊設備 <span class="chip-n">5</span></button>
+        <button type="button" class="chip" data-tag="ind:電機機械" data-label="電機機械" aria-pressed="false" data-active="false" onclick="toggleChip(this)">電機機械 <span class="chip-n">4</span></button>
+        <button type="button" class="chip" data-tag="ind:其他電子" data-label="其他電子" aria-pressed="false" data-active="false" onclick="toggleChip(this)">其他電子 <span class="chip-n">3</span></button>
+        <button type="button" class="chip" data-tag="ind:電子通路" data-label="電子通路" aria-pressed="false" data-active="false" onclick="toggleChip(this)">電子通路 <span class="chip-n">2</span></button>
+        <button type="button" class="chip" data-tag="ind:其他" data-label="其他" aria-pressed="false" data-active="false" onclick="toggleChip(this)">其他 <span class="chip-n">1</span></button>
+        <button type="button" class="chip" data-tag="ind:化學工業" data-label="化學工業" aria-pressed="false" data-active="false" onclick="toggleChip(this)">化學工業 <span class="chip-n">1</span></button>
+        <button type="button" class="chip" data-tag="ind:存託憑證" data-label="存託憑證" aria-pressed="false" data-active="false" onclick="toggleChip(this)">存託憑證 <span class="chip-n">1</span></button>
+        <button type="button" class="chip" data-tag="ind:文化創意" data-label="文化創意" aria-pressed="false" data-active="false" onclick="toggleChip(this)">文化創意 <span class="chip-n">1</span></button>
+        <button type="button" class="chip" data-tag="ind:綠能環保" data-label="綠能環保" aria-pressed="false" data-active="false" onclick="toggleChip(this)">綠能環保 <span class="chip-n">1</span></button>
+        <button type="button" class="chip" data-tag="ind:鋼鐵工業" data-label="鋼鐵工業" aria-pressed="false" data-active="false" onclick="toggleChip(this)">鋼鐵工業 <span class="chip-n">1</span></button>
+        <button type="button" class="chip" data-tag="icmanufacturing" data-label="IC製造" aria-pressed="false" data-active="false" onclick="toggleChip(this)">IC製造 <span class="chip-n">2</span></button>
+        <button type="button" class="chip" data-tag="optical" data-label="光通訊" aria-pressed="false" data-active="false" onclick="toggleChip(this)">光通訊 <span class="chip-n">1</span></button>
+        <button type="button" class="chip" data-tag="passive" data-label="被動元件" aria-pressed="false" data-active="false" onclick="toggleChip(this)">被動元件 <span class="chip-n">1</span></button>
+        <button type="button" class="chip" data-tag="pcb" data-label="PCB/ABF" aria-pressed="false" data-active="false" onclick="toggleChip(this)">PCB/ABF <span class="chip-n">1</span></button>
+<!-- AUTO:CHIPS_END -->
     </div>
   </div>
 
   <!-- ========================================== -->
   <!-- 1️⃣ 處置中 (CURRENTLY UNDER DISPOSITION)   -->
   <!-- ========================================== -->
-  <section class="tab-panel mb-8" data-panel="1" data-active="true">
+  <section class="tab-panel mb-8" id="panel-1" role="tabpanel" aria-labelledby="tab-1" data-panel="1" data-active="true">
     <div class="section-head py-3 mb-3 flex items-center justify-between border-b border-red-900/40">
       <div class="flex items-center gap-3">
-        <div class="w-1 h-8 bg-red-500 rounded-full"></div>
+        <div class="w-1 h-6 bg-red-500 rounded-full"></div>
         <div>
-          <div class="text-[10px] text-red-400 mono uppercase tracking-widest">01 / IN ENFORCEMENT</div>
           <h2 class="text-xl font-bold">處置中</h2>
         </div>
       </div>
       <div class="text-right">
         <div class="mono text-2xl font-bold text-red-400">10</div>
-        <div class="text-[10px] text-slate-500">unique stocks</div>
+        <div class="text-[10px] text-slate-500">檔（不重複）</div>
       </div>
     </div>
 
@@ -710,26 +697,26 @@
     <div class="card mb-3">
       <div class="p-3 border-b border-slate-800">
         <div class="text-sm font-semibold">📅 出關排程</div>
-        <div class="text-[11px] text-slate-400 mt-1">日期為處置<span class="text-slate-300">最後一日</span>，次一交易日解除本次處置 · 依現行有效管制（重疊處置取較長者）· 再處置以官方公告為準</div>
-        <div class="text-[10px] text-slate-500 mt-0.5">※ 本時間軸為全市場總覽，不受下方搜尋/產業篩選影響</div>
+        <div class="text-[11px] text-slate-400 mt-1">左側為處置<span class="text-slate-300">最後一日</span>；「剩 N 日」是交易日（已扣休市日，不含資料日當天）。重疊處置取較長者，再處置以官方公告為準。</div>
+        <div class="text-[10px] text-slate-500 mt-0.5">本表為全市場總覽，不受下方搜尋/產業篩選影響</div>
       </div>
-      <div><div class="sched-row"><span class="sched-date">12/23（三）</span><span class="sched-tag"><span class="pill pill-red">最後一天</span></span><span class="sched-count">1檔</span><span class="sched-names">億而得(6423)</span></div><div class="sched-row"><span class="sched-date">12/24（四）</span><span class="sched-tag"><span class="mono text-slate-500">D+1</span></span><span class="sched-count">1檔</span><span class="sched-names">美時(1795)</span></div><div class="sched-row"><span class="sched-date">12/28（一）</span><span class="sched-tag"><span class="mono text-slate-500">D+5</span></span><span class="sched-count">3檔</span><span class="sched-names">其陽(3564)、全景軟體(8272)、智通*(8932)</span></div><div class="sched-row"><span class="sched-date">12/29（二）</span><span class="sched-tag"><span class="mono text-slate-500">D+6</span></span><span class="sched-count">2檔</span><span class="sched-names">普鴻(6590)、萊德光電-KY(7717)</span></div><div class="sched-row"><span class="sched-date">12/30（三）</span><span class="sched-tag"><span class="mono text-slate-500">D+7</span></span><span class="sched-count">3檔</span><span class="sched-names">欣大健康(4198)、鑫永洋(6241)、資拓宏宇(6614)</span></div></div>
+      <div><div class="sched-row"><span class="sched-date">12/23（三）</span><span class="sched-tag"><span class="pill pill-red">最後一天</span></span><span class="sched-count">1檔</span><span class="sched-names"><span class="sched-resume">12/24（四） 恢復</span> 億而得(6423)</span></div><div class="sched-row"><span class="sched-date">12/24（四）</span><span class="sched-tag"><span class="text-slate-400">剩 1 日</span></span><span class="sched-count">1檔</span><span class="sched-names"><span class="sched-resume">12/28（一） 恢復</span> 美時(1795)</span></div><div class="sched-row"><span class="sched-date">12/28（一）</span><span class="sched-tag"><span class="text-slate-400">剩 2 日</span></span><span class="sched-count">3檔</span><span class="sched-names"><span class="sched-resume">12/29（二） 恢復</span> 其陽(3564)、全景軟體(8272)、智通*(8932)</span></div><div class="sched-row"><span class="sched-date">12/29（二）</span><span class="sched-tag"><span class="text-slate-400">剩 3 日</span></span><span class="sched-count">2檔</span><span class="sched-names"><span class="sched-resume">12/30（三） 恢復</span> 普鴻(6590)、萊德光電-KY(7717)</span></div><div class="sched-row"><span class="sched-date">12/30（三）</span><span class="sched-tag"><span class="text-slate-400">剩 4 日</span></span><span class="sched-count">3檔</span><span class="sched-names"><span class="sched-resume">12/31（四） 恢復</span> 欣大健康(4198)、鑫永洋(6241)、資拓宏宇(6614)</span></div></div>
     </div>
     <details class="card mb-3" open>
       <summary class="p-3 flex items-center justify-between border-b border-slate-800">
-        <div class="flex items-center gap-2">
-          <span class="pill pill-amber">最新公告 🆕</span>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="pill pill-amber">最近生效</span>
           <span class="text-sm font-semibold">處置期 12/23 – 12/30</span>
           <span class="text-[10px] text-slate-500 mono">2 檔</span>
           <span class="text-[10px] text-slate-500 mono">公告 12/22</span>
         </div>
         <svg class="chev w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
       </summary>
-      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="4198" data-name="欣大健康"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">4198</span></div><div><div class="text-sm font-semibold">欣大健康</div><div class="sector">生技醫療 <span class="mono text-green-400" style="font-size:11px">107.5 ▲5.9%</span> <span class="text-slate-600">322張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/30</div></div></div><div class="table-row" data-code="6241" data-name="鑫永洋"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6241</span></div><div><div class="text-sm font-semibold">鑫永洋 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">網通 <span class="mono text-green-400" style="font-size:11px">28.5 ▲0.7%</span> <span class="text-slate-600">437張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/30</div></div></div></div></div>
+      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="4198" data-name="欣大健康" data-tags="ind:生技醫療"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">4198</span></div><div><div class="text-sm font-semibold">欣大健康</div><div class="sector">生技醫療 <span class="mono text-green-400" style="font-size:11px">107.5 ▲5.9%</span> <span class="text-slate-600" style="white-space:nowrap">322張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/30</div></div></div><div class="table-row" data-code="6241" data-name="鑫永洋" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6241</span></div><div><div class="text-sm font-semibold">鑫永洋 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">通信網路 <span class="mono text-green-400" style="font-size:11px">28.5 ▲0.7%</span> <span class="text-slate-600" style="white-space:nowrap">437張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/30</div></div></div></div></div>
     </details>
     <details class="card mb-3" open>
       <summary class="p-3 flex items-center justify-between border-b border-slate-800">
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <span class="pill pill-gray">處置中</span>
           <span class="text-sm font-semibold">處置期 12/22 – 12/29</span>
           <span class="text-[10px] text-slate-500 mono">1 檔</span>
@@ -737,43 +724,43 @@
         </div>
         <svg class="chev w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
       </summary>
-      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="6590" data-name="普鴻"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6590</span></div><div><div class="text-sm font-semibold">普鴻 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">資訊服務 <span class="mono text-red-400" style="font-size:11px">228 ▼0.4%</span> <span class="text-slate-600">465張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/29</div></div></div></div></div>
+      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="6590" data-name="普鴻" data-tags="ind:資訊服務"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6590</span></div><div><div class="text-sm font-semibold">普鴻 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">資訊服務 <span class="mono text-red-400" style="font-size:11px">228 ▼0.4%</span> <span class="text-slate-600" style="white-space:nowrap">465張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/29</div></div></div></div></div>
     </details>
     <details class="card mb-3" open>
       <summary class="p-3 flex items-center justify-between border-b border-slate-800">
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <span class="pill pill-gray">處置中</span>
-          <span class="text-sm font-semibold">處置期 12/21 – 12/30</span>
+          <span class="text-sm font-semibold">處置期 12/21 – 12/28／12/30</span>
           <span class="text-[10px] text-slate-500 mono">3 檔</span>
           <span class="text-[10px] text-slate-500 mono">公告 12/18</span>
         </div>
         <svg class="chev w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
       </summary>
-      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="6614" data-name="資拓宏宇"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6614</span></div><div><div class="text-sm font-semibold">資拓宏宇</div><div class="sector">數位雲端 <span class="mono text-green-400" style="font-size:11px">85.4 ▲2.3%</span> <span class="text-slate-600">2,898張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/30</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="8272" data-name="全景軟體"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">8272</span></div><div><div class="text-sm font-semibold">全景軟體 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">資訊服務 <span class="mono text-green-400" style="font-size:11px">220.5 ▲10.0%</span> <span class="text-slate-600">972張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/28</div></div></div><div class="table-row" data-code="8932" data-name="智通*"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">8932</span></div><div><div class="text-sm font-semibold">智通*</div><div class="sector">數位雲端 <span class="mono text-red-400" style="font-size:11px">27.1 ▼10.0%</span> <span class="text-slate-600">2,621張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/28</div></div></div></div></div>
+      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="6614" data-name="資拓宏宇" data-tags="ind:數位雲端"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6614</span></div><div><div class="text-sm font-semibold">資拓宏宇</div><div class="sector">數位雲端 <span class="mono text-green-400" style="font-size:11px">85.4 ▲2.3%</span> <span class="text-slate-600" style="white-space:nowrap">2,898張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/30</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="8272" data-name="全景軟體" data-tags="ind:資訊服務"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">8272</span></div><div><div class="text-sm font-semibold">全景軟體 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">資訊服務 <span class="mono text-green-400" style="font-size:11px">220.5 ▲10.0%</span> <span class="text-slate-600" style="white-space:nowrap">972張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/28</div></div></div><div class="table-row" data-code="8932" data-name="智通*" data-tags="ind:數位雲端"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">8932</span></div><div><div class="text-sm font-semibold">智通*</div><div class="sector">數位雲端 <span class="mono text-red-400" style="font-size:11px">27.1 ▼10.0%</span> <span class="text-slate-600" style="white-space:nowrap">2,621張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/28</div></div></div></div></div>
     </details>
     <details class="card mb-3">
       <summary class="p-3 flex items-center justify-between border-b border-slate-800">
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <span class="pill pill-gray">處置中</span>
-          <span class="text-sm font-semibold">處置期 12/18 – 12/29</span>
+          <span class="text-sm font-semibold">處置期 12/18 – 12/24／12/29</span>
           <span class="text-[10px] text-slate-500 mono">3 檔</span>
           <span class="text-[10px] text-slate-500 mono">公告 12/17</span>
         </div>
         <svg class="chev w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
       </summary>
-      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="1795" data-name="美時"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">1795</span></div><div><div class="text-sm font-semibold">美時</div><div class="sector">生技醫療 <span class="mono text-green-400" style="font-size:11px">183 ▲1.4%</span> <span class="text-slate-600">1,997張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/24</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6241" data-name="鑫永洋"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6241</span></div><div><div class="text-sm font-semibold">鑫永洋 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">網通 <span class="mono text-green-400" style="font-size:11px">28.5 ▲0.7%</span> <span class="text-slate-600">437張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/24</div></div></div><div class="table-row" data-code="7717" data-name="萊德光電-KY"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">7717</span></div><div><div class="text-sm font-semibold">萊德光電-KY <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">712 ▼6.4%</span> <span class="text-slate-600">266張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/29</div></div></div></div></div>
+      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="1795" data-name="美時" data-tags="ind:生技醫療"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">1795</span></div><div><div class="text-sm font-semibold">美時</div><div class="sector">生技醫療 <span class="mono text-green-400" style="font-size:11px">183 ▲1.4%</span> <span class="text-slate-600" style="white-space:nowrap">1,997張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/24</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6241" data-name="鑫永洋" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6241</span></div><div><div class="text-sm font-semibold">鑫永洋 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">通信網路 <span class="mono text-green-400" style="font-size:11px">28.5 ▲0.7%</span> <span class="text-slate-600" style="white-space:nowrap">437張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/24</div></div></div><div class="table-row" data-code="7717" data-name="萊德光電-KY" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">7717</span></div><div><div class="text-sm font-semibold">萊德光電-KY <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">712 ▼6.4%</span> <span class="text-slate-600" style="white-space:nowrap">266張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/29</div></div></div></div></div>
     </details>
     <details class="card mb-3">
       <summary class="p-3 flex items-center justify-between border-b border-slate-800">
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <span class="pill pill-gray">處置中</span>
-          <span class="text-sm font-semibold">處置期 12/17 – 12/28</span>
+          <span class="text-sm font-semibold">處置期 12/17 – 12/23／12/28</span>
           <span class="text-[10px] text-slate-500 mono">2 檔</span>
           <span class="text-[10px] text-slate-500 mono">公告 12/16</span>
         </div>
         <svg class="chev w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
       </summary>
-      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="3564" data-name="其陽"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">3564</span></div><div><div class="text-sm font-semibold">其陽</div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">65.3 ▼6.4%</span> <span class="text-slate-600">660張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/28</div></div></div><div class="table-row" data-code="6423" data-name="億而得"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6423</span></div><div><div class="text-sm font-semibold">億而得</div><div class="sector">半導體 <span class="mono text-green-400" style="font-size:11px">120 ▲7.1%</span> <span class="text-slate-600">1,039張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/23</div></div></div></div></div>
+      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="3564" data-name="其陽" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">3564</span></div><div><div class="text-sm font-semibold">其陽</div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">65.3 ▼6.4%</span> <span class="text-slate-600" style="white-space:nowrap">660張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/28</div></div></div><div class="table-row" data-code="6423" data-name="億而得" data-tags="ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">6423</span></div><div><div class="text-sm font-semibold">億而得</div><div class="sector">半導體 <span class="mono text-green-400" style="font-size:11px">120 ▲7.1%</span> <span class="text-slate-600" style="white-space:nowrap">1,039張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/23</div></div></div></div></div>
     </details>
 <!-- AUTO:TAB1_BATCHES_END -->
     <!-- Empty state -->
@@ -782,25 +769,24 @@
       <div class="empty-state-title">沒有符合搜尋與產業條件的處置中股票</div>
       <div class="empty-state-hint">清除搜尋文字，或將產業改為「全部」</div>
     </div>
-  </section>  <section class="tab-panel mb-8" data-panel="2">
+  </section>  <section class="tab-panel mb-8" id="panel-2" role="tabpanel" aria-labelledby="tab-2" data-panel="2">
     <div class="section-head py-3 mb-3 flex items-center justify-between border-b border-amber-900/40">
       <div class="flex items-center gap-3">
-        <div class="w-1 h-8 bg-amber-500 rounded-full"></div>
+        <div class="w-1 h-6 bg-amber-500 rounded-full"></div>
         <div>
-          <div class="text-[10px] text-amber-400 mono uppercase tracking-widest">02 / UPCOMING</div>
           <h2 class="text-xl font-bold">即將被處置</h2>
         </div>
       </div>
       <div class="text-right">
         <div class="mono text-2xl font-bold text-amber-400">2</div>
-        <div class="text-[10px] text-slate-500">not yet effective</div>
+        <div class="text-[10px] text-slate-500">檔尚未生效</div>
       </div>
     </div>
 
     <!-- AUTO:TAB2_CONTENT_START -->
 <p class="scope-note">正式公告：僅列已公告、尚未生效的處置批次，不含雷達推估。生效日與措施以官方公告為準。</p>    <details class="card mb-3" open>
       <summary class="p-3 flex items-center justify-between border-b border-slate-800">
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           <span class="pill pill-blue">即將生效</span>
           <span class="text-sm font-semibold">處置期 12/24 – 12/31</span>
           <span class="text-[10px] text-slate-500 mono">2 檔</span>
@@ -808,7 +794,7 @@
         </div>
         <svg class="chev w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
       </summary>
-      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="3259" data-name="鑫創"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">3259</span></div><div><div class="text-sm font-semibold">鑫創</div><div class="sector">半導體 <span class="mono text-green-400" style="font-size:11px">11.05 ▲10.0%</span> <span class="text-slate-600">87張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/31</div></div></div><div class="table-row" data-code="7819" data-name="精誠金融"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">7819</span></div><div><div class="text-sm font-semibold">精誠金融</div><div class="sector">資訊服務 <span class="mono text-green-400" style="font-size:11px">58.9 ▲9.9%</span> <span class="text-slate-600">905張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">~ 12/31</div></div></div></div></div>
+      <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="3259" data-name="鑫創" data-tags="ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">3259</span></div><div><div class="text-sm font-semibold">鑫創</div><div class="sector">半導體 <span class="mono text-green-400" style="font-size:11px">11.05 ▲10.0%</span> <span class="text-slate-600" style="white-space:nowrap">87張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/31</div></div></div><div class="table-row" data-code="7819" data-name="精誠金融" data-tags="ind:資訊服務"><div class="flex items-center gap-2"><span class="severity-bar bg-amber-500" style="height:32px;"></span><span class="ticker text-amber-300 font-bold">7819</span></div><div><div class="text-sm font-semibold">精誠金融</div><div class="sector">資訊服務 <span class="mono text-green-400" style="font-size:11px">58.9 ▲9.9%</span> <span class="text-slate-600" style="white-space:nowrap">905張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-amber">2分撮合</span><div class="text-[10px] text-slate-500 mt-1 mono">至 12/31</div></div></div></div></div>
     </details>
 <!-- AUTO:TAB2_CONTENT_END -->
 
@@ -822,18 +808,17 @@
   <!-- ========================================== -->
   <!-- 3️⃣ 注意與出關觀察 (WATCHLIST)-->
   <!-- ========================================== -->
-  <section class="tab-panel mb-8" data-panel="3">
+  <section class="tab-panel mb-8" id="panel-3" role="tabpanel" aria-labelledby="tab-3" data-panel="3">
     <div class="section-head py-3 mb-3 flex items-center justify-between border-b border-yellow-900/40">
       <div class="flex items-center gap-3">
-        <div class="w-1 h-8 bg-yellow-500 rounded-full"></div>
+        <div class="w-1 h-6 bg-yellow-500 rounded-full"></div>
         <div>
-          <div class="text-[10px] text-yellow-400 mono uppercase tracking-widest">03 / WATCHLIST / 交易監控名單</div>
           <h2 class="text-xl font-bold">注意與出關觀察</h2>
         </div>
       </div>
       <div class="text-right">
         <div class="mono text-2xl font-bold text-yellow-400">0</div>
-        <div class="text-[10px] text-slate-500">注意股+近期出關追蹤</div>
+        <div class="text-[10px] text-slate-500">檔注意累計</div>
       </div>
     </div>
 
@@ -851,6 +836,12 @@
     </div>
 
     <!-- AUTO:TAB3_CONTENT_START -->
+    <div class="card mb-3" data-section="radar">
+      <div class="p-3">
+        <div class="text-sm font-semibold">⚡ 注意累計中：12/23 沒有股票</div>
+        <div class="text-[11px] text-slate-400 mt-1">兩市場來源都正常，名單內沒有 4 碼股票（權證、可轉債不列入）。</div>
+      </div>
+    </div>
     <div class="card mb-3">
       <div class="p-3 border-b border-slate-800">
         <div class="text-sm font-semibold">📊 處置績效統計</div>
@@ -876,142 +867,142 @@
       </div>
       <details class="mb-0" open>
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
-          <span class="pill pill-red">今日恢復交易 ⏰</span>
-          <span class="text-[11px] text-slate-400">2 檔 · 目前無有效處置</span>
+          <span class="pill pill-red">12/23 恢復交易</span>
+          <span class="text-[11px] text-slate-400">2 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="8046" data-name="南電" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8046</span></div><div><div class="text-sm font-semibold">南電 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">445 ▼9.9%</span> <span class="text-slate-600">10,802張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">今日恢復交易 ⏰</span><div class="text-[10px] text-slate-500 mt-1 mono">12/22 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6274" data-name="台燿" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6274</span></div><div><div class="text-sm font-semibold">台燿 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">509 ▼9.9%</span> <span class="text-slate-600">6,785張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">今日恢復交易 ⏰</span><div class="text-[10px] text-slate-500 mt-1 mono">12/22 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="8046" data-name="南電" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8046</span></div><div><div class="text-sm font-semibold">南電 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">445 ▼9.9%</span> <span class="text-slate-600" style="white-space:nowrap">10,802張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/23 恢復交易</span><div class="text-[10px] text-slate-500 mt-1 mono">12/22 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6274" data-name="台燿" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6274</span></div><div><div class="text-sm font-semibold">台燿 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">509 ▼9.9%</span> <span class="text-slate-600" style="white-space:nowrap">6,785張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/23 恢復交易</span><div class="text-[10px] text-slate-500 mt-1 mono">12/22 期滿</div></div></div></div></div>
       </details>      <details class="mb-0" open>
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/21 期滿</span>
-          <span class="text-[11px] text-slate-400">3 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">3 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="6865" data-name="偉康科技" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6865</span></div><div><div class="text-sm font-semibold">偉康科技 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">數位雲端 <span class="mono text-green-400" style="font-size:11px">66.1 ▲10.0%</span> <span class="text-slate-600">535張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/21 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/21 期滿</div></div></div><div class="table-row" data-code="1799" data-name="易威" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">1799</span></div><div><div class="text-sm font-semibold">易威</div><div class="sector">生技醫療 <span class="mono text-green-400" style="font-size:11px">30.05 ▲9.9%</span> <span class="text-slate-600">1,743張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/21 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/21 期滿</div></div></div><div class="table-row" data-code="4174" data-name="浩鼎" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4174</span></div><div><div class="text-sm font-semibold">浩鼎 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">生技醫療 <span class="mono text-green-400" style="font-size:11px">145.5 ▲9.8%</span> <span class="text-slate-600">781張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/21 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/21 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="1799" data-name="易威" data-group="released" data-tags="ind:生技醫療"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">1799</span></div><div><div class="text-sm font-semibold">易威</div><div class="sector">生技醫療 <span class="mono text-green-400" style="font-size:11px">30.05 ▲9.9%</span> <span class="text-slate-600" style="white-space:nowrap">1,743張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/21 期滿</span></div></div><div class="table-row" data-code="4174" data-name="浩鼎" data-group="released" data-tags="ind:生技醫療"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4174</span></div><div><div class="text-sm font-semibold">浩鼎 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">生技醫療 <span class="mono text-green-400" style="font-size:11px">145.5 ▲9.8%</span> <span class="text-slate-600" style="white-space:nowrap">781張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/21 期滿</span></div></div><div class="table-row" data-code="6865" data-name="偉康科技" data-group="released" data-tags="ind:數位雲端"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6865</span></div><div><div class="text-sm font-semibold">偉康科技 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">數位雲端 <span class="mono text-green-400" style="font-size:11px">66.1 ▲10.0%</span> <span class="text-slate-600" style="white-space:nowrap">535張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/21 期滿</span></div></div></div></div>
       </details>      <details class="mb-0" open>
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/18 期滿</span>
-          <span class="text-[11px] text-slate-400">4 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">4 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3051" data-name="力特" data-group="released" data-tags="optical"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3051</span></div><div><div class="text-sm font-semibold">力特</div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">28 ▼5.1%</span> <span class="text-slate-600">12,859張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/18 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/18 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="3529" data-name="力旺" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3529</span></div><div><div class="text-sm font-semibold">力旺 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">3,785 ▼6.0%</span> <span class="text-slate-600">3,232張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/18 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/18 期滿</div></div></div><div class="table-row" data-code="5490" data-name="同亨" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">5490</span></div><div><div class="text-sm font-semibold">同亨</div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">52.7 ▼7.9%</span> <span class="text-slate-600">18,542張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/18 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/18 期滿</div></div></div><div class="table-row" data-code="6245" data-name="立端" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6245</span></div><div><div class="text-sm font-semibold">立端</div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">155 ▼3.1%</span> <span class="text-slate-600">31,882張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/18 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/18 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3051" data-name="力特" data-group="released" data-tags="ind:光電"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3051</span></div><div><div class="text-sm font-semibold">力特</div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">28 ▼5.1%</span> <span class="text-slate-600" style="white-space:nowrap">12,859張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/18 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="3529" data-name="力旺" data-group="released" data-tags="ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3529</span></div><div><div class="text-sm font-semibold">力旺 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">3,785 ▼6.0%</span> <span class="text-slate-600" style="white-space:nowrap">3,232張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/18 期滿</span></div></div><div class="table-row" data-code="5490" data-name="同亨" data-group="released" data-tags="ind:電腦及週邊設備"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">5490</span></div><div><div class="text-sm font-semibold">同亨</div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">52.7 ▼7.9%</span> <span class="text-slate-600" style="white-space:nowrap">18,542張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/18 期滿</span></div></div><div class="table-row" data-code="6245" data-name="立端" data-group="released" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6245</span></div><div><div class="text-sm font-semibold">立端</div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">155 ▼3.1%</span> <span class="text-slate-600" style="white-space:nowrap">31,882張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/18 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/17 期滿</span>
-          <span class="text-[11px] text-slate-400">1 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">1 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="8155" data-name="博智" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8155</span></div><div><div class="text-sm font-semibold">博智</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">151 ▼7.4%</span> <span class="text-slate-600">671張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/17 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/17 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="8155" data-name="博智" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8155</span></div><div><div class="text-sm font-semibold">博智</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">151 ▼7.4%</span> <span class="text-slate-600" style="white-space:nowrap">671張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/17 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/16 期滿</span>
-          <span class="text-[11px] text-slate-400">1 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">1 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="6213" data-name="聯茂" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6213</span></div><div><div class="text-sm font-semibold">聯茂 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">392 ▼10.0%</span> <span class="text-slate-600">17,523張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/16 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/16 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="6213" data-name="聯茂" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6213</span></div><div><div class="text-sm font-semibold">聯茂 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">392 ▼10.0%</span> <span class="text-slate-600" style="white-space:nowrap">17,523張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/16 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/15 期滿</span>
-          <span class="text-[11px] text-slate-400">3 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">3 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="4577" data-name="達航科技" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4577</span></div><div><div class="text-sm font-semibold">達航科技 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">其他電子 <span class="mono text-red-400" style="font-size:11px">83.5 ▼9.9%</span> <span class="text-slate-600">1,108張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/15 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/15 期滿</div></div></div><div class="table-row" data-code="3441" data-name="聯一光" data-group="released" data-tags="optical"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3441</span></div><div><div class="text-sm font-semibold">聯一光 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 7 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄7段</span></div><div class="sector">光通訊 <span class="mono text-red-400" style="font-size:11px">128.5 ▼9.8%</span> <span class="text-slate-600">1,601張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/15 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/15 期滿</div></div></div><div class="table-row" data-code="6690" data-name="安碁資訊" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6690</span></div><div><div class="text-sm font-semibold">安碁資訊</div><div class="sector">數位雲端 <span class="mono text-green-400" style="font-size:11px">396 ▲5.6%</span> <span class="text-slate-600">12,252張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/15 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/15 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="3441" data-name="聯一光" data-group="released" data-tags="ind:光電 optical"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3441</span></div><div><div class="text-sm font-semibold">聯一光 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 7 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄7段</span></div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">128.5 ▼9.8%</span> <span class="text-slate-600" style="white-space:nowrap">1,601張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/15 期滿</span></div></div><div class="table-row" data-code="4577" data-name="達航科技" data-group="released" data-tags="ind:其他電子"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4577</span></div><div><div class="text-sm font-semibold">達航科技 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">其他電子 <span class="mono text-red-400" style="font-size:11px">83.5 ▼9.9%</span> <span class="text-slate-600" style="white-space:nowrap">1,108張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/15 期滿</span></div></div><div class="table-row" data-code="6690" data-name="安碁資訊" data-group="released" data-tags="ind:數位雲端"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6690</span></div><div><div class="text-sm font-semibold">安碁資訊</div><div class="sector">數位雲端 <span class="mono text-green-400" style="font-size:11px">396 ▲5.6%</span> <span class="text-slate-600" style="white-space:nowrap">12,252張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/15 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/14 期滿</span>
-          <span class="text-[11px] text-slate-400">3 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">3 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2485" data-name="兆赫" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2485</span></div><div><div class="text-sm font-semibold">兆赫</div><div class="sector">通信網路 <span class="mono text-green-400" style="font-size:11px">38 ▲4.4%</span> <span class="text-slate-600">44,819張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/14 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/14 期滿</div></div></div><div class="table-row" data-code="6272" data-name="驊陞" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6272</span></div><div><div class="text-sm font-semibold">驊陞</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">22.75 ▼5.0%</span> <span class="text-slate-600">162張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/14 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/14 期滿</div></div></div><div class="table-row" data-code="8466" data-name="美吉吉-KY" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8466</span></div><div><div class="text-sm font-semibold">美吉吉-KY</div><div class="sector">其他 <span class="mono text-red-400" style="font-size:11px">17.5 ▼3.6%</span> <span class="text-slate-600">54張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/14 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/14 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2485" data-name="兆赫" data-group="released" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2485</span></div><div><div class="text-sm font-semibold">兆赫</div><div class="sector">通信網路 <span class="mono text-green-400" style="font-size:11px">38 ▲4.4%</span> <span class="text-slate-600" style="white-space:nowrap">44,819張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/14 期滿</span></div></div><div class="table-row" data-code="6272" data-name="驊陞" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6272</span></div><div><div class="text-sm font-semibold">驊陞</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">22.75 ▼5.0%</span> <span class="text-slate-600" style="white-space:nowrap">162張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/14 期滿</span></div></div><div class="table-row" data-code="8466" data-name="美吉吉-KY" data-group="released" data-tags="ind:其他"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8466</span></div><div><div class="text-sm font-semibold">美吉吉-KY</div><div class="sector">其他 <span class="mono text-red-400" style="font-size:11px">17.5 ▼3.6%</span> <span class="text-slate-600" style="white-space:nowrap">54張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/14 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/11 期滿</span>
-          <span class="text-[11px] text-slate-400">2 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">2 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="8996" data-name="高力" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8996</span></div><div><div class="text-sm font-semibold">高力 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">散熱模組 <span class="mono text-red-400" style="font-size:11px">1,135 ▼9.9%</span> <span class="text-slate-600">2,210張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/11 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/11 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6870" data-name="騰雲" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6870</span></div><div><div class="text-sm font-semibold">騰雲</div><div class="sector">數位雲端 <span class="data-gap">報價未取得</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/11 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/11 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="8996" data-name="高力" data-group="released" data-tags="ind:電機機械"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8996</span></div><div><div class="text-sm font-semibold">高力 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">電機機械 <span class="mono text-red-400" style="font-size:11px">1,135 ▼9.9%</span> <span class="text-slate-600" style="white-space:nowrap">2,210張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/11 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6870" data-name="騰雲" data-group="released" data-tags="ind:數位雲端"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6870</span></div><div><div class="text-sm font-semibold">騰雲</div><div class="sector">數位雲端 <span class="data-gap">報價未取得</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/11 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/10 期滿</span>
-          <span class="text-[11px] text-slate-400">2 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">2 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2313" data-name="華通" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2313</span></div><div><div class="text-sm font-semibold">華通</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">171 ▼5.5%</span> <span class="text-slate-600">41,385張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/10 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/10 期滿</div></div></div><div class="table-row" data-code="6908" data-name="宏碁遊戲-創" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6908</span></div><div><div class="text-sm font-semibold">宏碁遊戲-創</div><div class="sector">電子通路 <span class="mono text-red-400" style="font-size:11px">24.2 ▼2.2%</span> <span class="text-slate-600">54張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/10 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/10 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2313" data-name="華通" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2313</span></div><div><div class="text-sm font-semibold">華通</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">171 ▼5.5%</span> <span class="text-slate-600" style="white-space:nowrap">41,385張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/10 期滿</span></div></div><div class="table-row" data-code="6908" data-name="宏碁遊戲-創" data-group="released" data-tags="ind:電子通路"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6908</span></div><div><div class="text-sm font-semibold">宏碁遊戲-創</div><div class="sector">電子通路 <span class="mono text-red-400" style="font-size:11px">24.2 ▼2.2%</span> <span class="text-slate-600" style="white-space:nowrap">54張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/10 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/9 期滿</span>
-          <span class="text-[11px] text-slate-400">3 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">3 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3653" data-name="健策" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3653</span></div><div><div class="text-sm font-semibold">健策 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">4,480 ▼9.4%</span> <span class="text-slate-600">1,261張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/9 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/9 期滿</div></div></div><div class="table-row" data-code="9103" data-name="美德醫療-DR" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">9103</span></div><div><div class="text-sm font-semibold">美德醫療-DR <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">TWSE <span class="mono text-green-400" style="font-size:11px">4.81 ▲0.4%</span> <span class="text-slate-600">870張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/9 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/9 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="3691" data-name="碩禾" data-group="released" data-tags="optical"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3691</span></div><div><div class="text-sm font-semibold">碩禾 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">121.5 ▼7.6%</span> <span class="text-slate-600">1,859張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/9 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/9 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3653" data-name="健策" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3653</span></div><div><div class="text-sm font-semibold">健策 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">4,480 ▼9.4%</span> <span class="text-slate-600" style="white-space:nowrap">1,261張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/9 期滿</span></div></div><div class="table-row" data-code="9103" data-name="美德醫療-DR" data-group="released" data-tags="ind:存託憑證"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">9103</span></div><div><div class="text-sm font-semibold">美德醫療-DR <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">存託憑證 <span class="mono text-green-400" style="font-size:11px">4.81 ▲0.4%</span> <span class="text-slate-600" style="white-space:nowrap">870張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/9 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="3691" data-name="碩禾" data-group="released" data-tags="ind:光電"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3691</span></div><div><div class="text-sm font-semibold">碩禾 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">121.5 ▼7.6%</span> <span class="text-slate-600" style="white-space:nowrap">1,859張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/9 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/8 期滿</span>
-          <span class="text-[11px] text-slate-400">1 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">1 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="6225" data-name="天瀚" data-group="released" data-tags="optical"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6225</span></div><div><div class="text-sm font-semibold">天瀚 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">97.9 ▼0.9%</span> <span class="text-slate-600">51張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/8 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/8 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="6225" data-name="天瀚" data-group="released" data-tags="ind:光電"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6225</span></div><div><div class="text-sm font-semibold">天瀚 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">97.9 ▼0.9%</span> <span class="text-slate-600" style="white-space:nowrap">51張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/8 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/4 期滿</span>
-          <span class="text-[11px] text-slate-400">1 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">1 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="5013" data-name="強新" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">5013</span></div><div><div class="text-sm font-semibold">強新 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">鋼鐵工業 <span class="mono text-red-400" style="font-size:11px">36.6 ▼2.0%</span> <span class="text-slate-600">343張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/4 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/4 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="5013" data-name="強新" data-group="released" data-tags="ind:鋼鐵工業"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">5013</span></div><div><div class="text-sm font-semibold">強新 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">鋼鐵工業 <span class="mono text-red-400" style="font-size:11px">36.6 ▼2.0%</span> <span class="text-slate-600" style="white-space:nowrap">343張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/4 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/3 期滿</span>
-          <span class="text-[11px] text-slate-400">3 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">3 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="7827" data-name="漢康-KY創" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">7827</span></div><div><div class="text-sm font-semibold">漢康-KY創</div><div class="sector">生技醫療 <span class="mono text-red-400" style="font-size:11px">81.6 ▼1.8%</span> <span class="text-slate-600">96張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/3 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/3 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="7856" data-name="漢測" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">7856</span></div><div><div class="text-sm font-semibold">漢測 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">1,395 ▼9.7%</span> <span class="text-slate-600">267張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/3 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/3 期滿</div></div></div><div class="table-row" data-code="3259" data-name="鑫創" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3259</span></div><div><div class="text-sm font-semibold">鑫創</div><div class="sector">半導體 <span class="mono text-green-400" style="font-size:11px">11.05 ▲10.0%</span> <span class="text-slate-600">87張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/3 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/3 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="7827" data-name="漢康-KY創" data-group="released" data-tags="ind:生技醫療"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">7827</span></div><div><div class="text-sm font-semibold">漢康-KY創</div><div class="sector">生技醫療 <span class="mono text-red-400" style="font-size:11px">81.6 ▼1.8%</span> <span class="text-slate-600" style="white-space:nowrap">96張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/3 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="7856" data-name="漢測" data-group="released" data-tags="ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">7856</span></div><div><div class="text-sm font-semibold">漢測 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">1,395 ▼9.7%</span> <span class="text-slate-600" style="white-space:nowrap">267張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/3 期滿</span></div></div><div class="table-row" data-code="3259" data-name="鑫創" data-group="released" data-tags="ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3259</span></div><div><div class="text-sm font-semibold">鑫創</div><div class="sector">半導體 <span class="mono text-green-400" style="font-size:11px">11.05 ▲10.0%</span> <span class="text-slate-600" style="white-space:nowrap">87張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/3 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/2 期滿</span>
-          <span class="text-[11px] text-slate-400">3 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">3 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3532" data-name="台勝科" data-group="released" data-tags="icmanufacturing"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3532</span></div><div><div class="text-sm font-semibold">台勝科 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">矽晶圓 <span class="mono text-red-400" style="font-size:11px">181 ▼6.7%</span> <span class="text-slate-600">2,695張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/2 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/2 期滿</div></div></div><div class="table-row" data-code="3593" data-name="力銘" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3593</span></div><div><div class="text-sm font-semibold">力銘</div><div class="sector">電子零組件 <span class="mono text-green-400" style="font-size:11px">7.85 ▲5.2%</span> <span class="text-slate-600">57張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/2 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/2 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6697" data-name="東捷資訊" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6697</span></div><div><div class="text-sm font-semibold">東捷資訊 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">資訊服務 <span class="mono text-red-400" style="font-size:11px">79 ▼3.3%</span> <span class="text-slate-600">13,882張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/2 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/2 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3532" data-name="台勝科" data-group="released" data-tags="icmanufacturing ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3532</span></div><div><div class="text-sm font-semibold">台勝科 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">181 ▼6.7%</span> <span class="text-slate-600" style="white-space:nowrap">2,695張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/2 期滿</span></div></div><div class="table-row" data-code="3593" data-name="力銘" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3593</span></div><div><div class="text-sm font-semibold">力銘</div><div class="sector">電子零組件 <span class="mono text-green-400" style="font-size:11px">7.85 ▲5.2%</span> <span class="text-slate-600" style="white-space:nowrap">57張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/2 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6697" data-name="東捷資訊" data-group="released" data-tags="ind:資訊服務"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6697</span></div><div><div class="text-sm font-semibold">東捷資訊 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">資訊服務 <span class="mono text-red-400" style="font-size:11px">79 ▼3.3%</span> <span class="text-slate-600" style="white-space:nowrap">13,882張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/2 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">12/1 期滿</span>
-          <span class="text-[11px] text-slate-400">5 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">5 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3443" data-name="創意" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3443</span></div><div><div class="text-sm font-semibold">創意 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">6,030 ▼10.0%</span> <span class="text-slate-600">2,179張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/1 期滿</div></div></div><div class="table-row" data-code="6456" data-name="GIS-KY" data-group="released" data-tags="optical"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6456</span></div><div><div class="text-sm font-semibold">GIS-KY</div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">57.2 ▼6.7%</span> <span class="text-slate-600">5,679張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/1 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="3287" data-name="廣寰科" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3287</span></div><div><div class="text-sm font-semibold">廣寰科 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">38.25 ▼6.6%</span> <span class="text-slate-600">291張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/1 期滿</div></div></div><div class="table-row" data-code="3693" data-name="營邦" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3693</span></div><div><div class="text-sm font-semibold">營邦</div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">446.5 ▼6.6%</span> <span class="text-slate-600">611張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/1 期滿</div></div></div><div class="table-row" data-code="4716" data-name="大立" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4716</span></div><div><div class="text-sm font-semibold">大立</div><div class="sector">化學工業 <span class="mono text-red-400" style="font-size:11px">12.25 ▼1.2%</span> <span class="text-slate-600">663張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">12/1 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3443" data-name="創意" data-group="released" data-tags="ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3443</span></div><div><div class="text-sm font-semibold">創意 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">6,030 ▼10.0%</span> <span class="text-slate-600" style="white-space:nowrap">2,179張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span></div></div><div class="table-row" data-code="6456" data-name="GIS-KY" data-group="released" data-tags="ind:光電"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6456</span></div><div><div class="text-sm font-semibold">GIS-KY</div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">57.2 ▼6.7%</span> <span class="text-slate-600" style="white-space:nowrap">5,679張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="3287" data-name="廣寰科" data-group="released" data-tags="ind:電腦及週邊設備"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3287</span></div><div><div class="text-sm font-semibold">廣寰科 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">38.25 ▼6.6%</span> <span class="text-slate-600" style="white-space:nowrap">291張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span></div></div><div class="table-row" data-code="3693" data-name="營邦" data-group="released" data-tags="ind:電腦及週邊設備"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3693</span></div><div><div class="text-sm font-semibold">營邦</div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">446.5 ▼6.6%</span> <span class="text-slate-600" style="white-space:nowrap">611張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span></div></div><div class="table-row" data-code="4716" data-name="大立" data-group="released" data-tags="ind:化學工業"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4716</span></div><div><div class="text-sm font-semibold">大立</div><div class="sector">化學工業 <span class="mono text-red-400" style="font-size:11px">12.25 ▼1.2%</span> <span class="text-slate-600" style="white-space:nowrap">663張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">12/1 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">11/30 期滿</span>
-          <span class="text-[11px] text-slate-400">11 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">11 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="4526" data-name="東台" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4526</span></div><div><div class="text-sm font-semibold">東台 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">電機機械 <span class="mono text-red-400" style="font-size:11px">32.2 ▼8.5%</span> <span class="text-slate-600">7,491張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="4927" data-name="泰鼎-KY" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4927</span></div><div><div class="text-sm font-semibold">泰鼎-KY</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">31.8 ▼5.6%</span> <span class="text-slate-600">3,510張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="6451" data-name="訊芯-KY" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6451</span></div><div><div class="text-sm font-semibold">訊芯-KY <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">185 ▼10.0%</span> <span class="text-slate-600">1,220張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="6715" data-name="嘉基" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6715</span></div><div><div class="text-sm font-semibold">嘉基 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">177.5 ▼9.9%</span> <span class="text-slate-600">1,001張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="8021" data-name="尖點" data-group="released" data-tags="pcb"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8021</span></div><div><div class="text-sm font-semibold">尖點 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 7 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄7段</span></div><div class="sector">PCB 鑽針 <span class="mono text-red-400" style="font-size:11px">192 ▼9.9%</span> <span class="text-slate-600">6,510張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="1569" data-name="濱川" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">1569</span></div><div><div class="text-sm font-semibold">濱川</div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">57.7 ▼8.0%</span> <span class="text-slate-600">1,935張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="3081" data-name="聯亞" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3081</span></div><div><div class="text-sm font-semibold">聯亞 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">1,345 ▼9.7%</span> <span class="text-slate-600">2,987張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="3162" data-name="精確" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3162</span></div><div><div class="text-sm font-semibold">精確</div><div class="sector">電機機械 <span class="mono text-red-400" style="font-size:11px">51.4 ▼8.4%</span> <span class="text-slate-600">2,050張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="3354" data-name="律勝" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3354</span></div><div><div class="text-sm font-semibold">律勝 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">21.3 ▼8.6%</span> <span class="text-slate-600">382張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="3363" data-name="上詮" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3363</span></div><div><div class="text-sm font-semibold">上詮</div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">215.5 ▼9.8%</span> <span class="text-slate-600">1,315張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div><div class="table-row" data-code="8042" data-name="金山電" data-group="released" data-tags="passive"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8042</span></div><div><div class="text-sm font-semibold">金山電 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">被動元件 <span class="mono text-red-400" style="font-size:11px">69.3 ▼8.1%</span> <span class="text-slate-600">1,501張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/30 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="4526" data-name="東台" data-group="released" data-tags="ind:電機機械"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4526</span></div><div><div class="text-sm font-semibold">東台 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">電機機械 <span class="mono text-red-400" style="font-size:11px">32.2 ▼8.5%</span> <span class="text-slate-600" style="white-space:nowrap">7,491張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="4927" data-name="泰鼎-KY" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4927</span></div><div><div class="text-sm font-semibold">泰鼎-KY</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">31.8 ▼5.6%</span> <span class="text-slate-600" style="white-space:nowrap">3,510張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="6451" data-name="訊芯-KY" data-group="released" data-tags="ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6451</span></div><div><div class="text-sm font-semibold">訊芯-KY <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">185 ▼10.0%</span> <span class="text-slate-600" style="white-space:nowrap">1,220張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="6715" data-name="嘉基" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6715</span></div><div><div class="text-sm font-semibold">嘉基 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">177.5 ▼9.9%</span> <span class="text-slate-600" style="white-space:nowrap">1,001張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="8021" data-name="尖點" data-group="released" data-tags="ind:其他電子 pcb"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8021</span></div><div><div class="text-sm font-semibold">尖點 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 7 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄7段</span></div><div class="sector">其他電子 <span class="mono text-red-400" style="font-size:11px">192 ▼9.9%</span> <span class="text-slate-600" style="white-space:nowrap">6,510張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="1569" data-name="濱川" data-group="released" data-tags="ind:電腦及週邊設備"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">1569</span></div><div><div class="text-sm font-semibold">濱川</div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">57.7 ▼8.0%</span> <span class="text-slate-600" style="white-space:nowrap">1,935張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="3081" data-name="聯亞" data-group="released" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3081</span></div><div><div class="text-sm font-semibold">聯亞 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">1,345 ▼9.7%</span> <span class="text-slate-600" style="white-space:nowrap">2,987張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="3162" data-name="精確" data-group="released" data-tags="ind:電機機械"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3162</span></div><div><div class="text-sm font-semibold">精確</div><div class="sector">電機機械 <span class="mono text-red-400" style="font-size:11px">51.4 ▼8.4%</span> <span class="text-slate-600" style="white-space:nowrap">2,050張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="3354" data-name="律勝" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3354</span></div><div><div class="text-sm font-semibold">律勝 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">21.3 ▼8.6%</span> <span class="text-slate-600" style="white-space:nowrap">382張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="3363" data-name="上詮" data-group="released" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3363</span></div><div><div class="text-sm font-semibold">上詮</div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">215.5 ▼9.8%</span> <span class="text-slate-600" style="white-space:nowrap">1,315張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div><div class="table-row" data-code="8042" data-name="金山電" data-group="released" data-tags="ind:電子零組件 passive"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8042</span></div><div><div class="text-sm font-semibold">金山電 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">69.3 ▼8.1%</span> <span class="text-slate-600" style="white-space:nowrap">1,501張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/30 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">11/27 期滿</span>
-          <span class="text-[11px] text-slate-400">4 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">4 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2305" data-name="全友" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2305</span></div><div><div class="text-sm font-semibold">全友 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">影像設備 <span class="mono text-red-400" style="font-size:11px">30.95 ▼6.4%</span> <span class="text-slate-600">2,385張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/27 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/27 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="3491" data-name="昇達科" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3491</span></div><div><div class="text-sm font-semibold">昇達科</div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">1,525 ▼5.9%</span> <span class="text-slate-600">4,064張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/27 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/27 期滿</div></div></div><div class="table-row" data-code="6538" data-name="倉和" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6538</span></div><div><div class="text-sm font-semibold">倉和 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">160.5 ▼9.8%</span> <span class="text-slate-600">2,148張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/27 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/27 期滿</div></div></div><div class="table-row" data-code="7584" data-name="樂意" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">7584</span></div><div><div class="text-sm font-semibold">樂意</div><div class="sector">文化創意 <span class="mono text-red-400" style="font-size:11px">33.5 ▼1.0%</span> <span class="text-slate-600">121張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/27 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/27 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2305" data-name="全友" data-group="released" data-tags="ind:電腦及週邊設備"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2305</span></div><div><div class="text-sm font-semibold">全友 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電腦及週邊設備 <span class="mono text-red-400" style="font-size:11px">30.95 ▼6.4%</span> <span class="text-slate-600" style="white-space:nowrap">2,385張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/27 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="3491" data-name="昇達科" data-group="released" data-tags="ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3491</span></div><div><div class="text-sm font-semibold">昇達科</div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">1,525 ▼5.9%</span> <span class="text-slate-600" style="white-space:nowrap">4,064張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/27 期滿</span></div></div><div class="table-row" data-code="6538" data-name="倉和" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6538</span></div><div><div class="text-sm font-semibold">倉和 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">160.5 ▼9.8%</span> <span class="text-slate-600" style="white-space:nowrap">2,148張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/27 期滿</span></div></div><div class="table-row" data-code="7584" data-name="樂意" data-group="released" data-tags="ind:文化創意"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">7584</span></div><div><div class="text-sm font-semibold">樂意</div><div class="sector">文化創意 <span class="mono text-red-400" style="font-size:11px">33.5 ▼1.0%</span> <span class="text-slate-600" style="white-space:nowrap">121張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/27 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">11/26 期滿</span>
-          <span class="text-[11px] text-slate-400">2 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">2 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="7610" data-name="聯友金屬-創" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">7610</span></div><div><div class="text-sm font-semibold">聯友金屬-創 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">創新板金屬 <span class="mono text-red-400" style="font-size:11px">766 ▼0.4%</span> <span class="text-slate-600">661張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/26 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/26 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="4534" data-name="慶騰" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4534</span></div><div><div class="text-sm font-semibold">慶騰</div><div class="sector">電機機械 <span class="mono text-red-400" style="font-size:11px">28.85 ▼4.5%</span> <span class="text-slate-600">1,344張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/26 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/26 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="7610" data-name="聯友金屬-創" data-group="released" data-tags="ind:綠能環保"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">7610</span></div><div><div class="text-sm font-semibold">聯友金屬-創 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">綠能環保 <span class="mono text-red-400" style="font-size:11px">766 ▼0.4%</span> <span class="text-slate-600" style="white-space:nowrap">661張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/26 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="4534" data-name="慶騰" data-group="released" data-tags="ind:電機機械"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4534</span></div><div><div class="text-sm font-semibold">慶騰</div><div class="sector">電機機械 <span class="mono text-red-400" style="font-size:11px">28.85 ▼4.5%</span> <span class="text-slate-600" style="white-space:nowrap">1,344張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/26 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">11/24 期滿</span>
-          <span class="text-[11px] text-slate-400">2 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">2 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="6140" data-name="訊達" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6140</span></div><div><div class="text-sm font-semibold">訊達</div><div class="sector">資訊服務 <span class="mono text-green-400" style="font-size:11px">34.95 ▲9.9%</span> <span class="text-slate-600">8,988張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/24 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/24 期滿</div></div></div><div class="table-row" data-code="8084" data-name="巨虹" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8084</span></div><div><div class="text-sm font-semibold">巨虹 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">電子通路 <span class="data-gap">報價未取得</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/24 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/24 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TPEx 上櫃</div><div><div class="table-row" data-code="6140" data-name="訊達" data-group="released" data-tags="ind:資訊服務"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6140</span></div><div><div class="text-sm font-semibold">訊達</div><div class="sector">資訊服務 <span class="mono text-green-400" style="font-size:11px">34.95 ▲9.9%</span> <span class="text-slate-600" style="white-space:nowrap">8,988張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/24 期滿</span></div></div><div class="table-row" data-code="8084" data-name="巨虹" data-group="released" data-tags="ind:電子通路"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">8084</span></div><div><div class="text-sm font-semibold">巨虹 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 4 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄4段</span></div><div class="sector">電子通路 <span class="data-gap">報價未取得</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/24 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">11/23 期滿</span>
-          <span class="text-[11px] text-slate-400">3 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">3 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2466" data-name="冠西電" data-group="released" data-tags="optical"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2466</span></div><div><div class="text-sm font-semibold">冠西電 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 6 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄6段</span></div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">346.5 ▼7.1%</span> <span class="text-slate-600">2,529張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/23 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/23 期滿</div></div></div><div class="table-row" data-code="6108" data-name="競國" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6108</span></div><div><div class="text-sm font-semibold">競國</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">44.5 ▼0.9%</span> <span class="text-slate-600">4,696張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/23 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/23 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6751" data-name="智聯服務" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6751</span></div><div><div class="text-sm font-semibold">智聯服務 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">資訊服務 <span class="mono text-green-400" style="font-size:11px">84.5 ▲9.9%</span> <span class="text-slate-600">1,505張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/23 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/23 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2466" data-name="冠西電" data-group="released" data-tags="ind:光電"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2466</span></div><div><div class="text-sm font-semibold">冠西電 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 6 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄6段</span></div><div class="sector">光電 <span class="mono text-red-400" style="font-size:11px">346.5 ▼7.1%</span> <span class="text-slate-600" style="white-space:nowrap">2,529張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/23 期滿</span></div></div><div class="table-row" data-code="6108" data-name="競國" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6108</span></div><div><div class="text-sm font-semibold">競國</div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">44.5 ▼0.9%</span> <span class="text-slate-600" style="white-space:nowrap">4,696張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/23 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="6751" data-name="智聯服務" data-group="released" data-tags="ind:資訊服務"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">6751</span></div><div><div class="text-sm font-semibold">智聯服務 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 2 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄2段</span></div><div class="sector">資訊服務 <span class="mono text-green-400" style="font-size:11px">84.5 ▲9.9%</span> <span class="text-slate-600" style="white-space:nowrap">1,505張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/23 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">11/17 期滿</span>
-          <span class="text-[11px] text-slate-400">1 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">1 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2455" data-name="全新" data-group="released" data-tags="icmanufacturing"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2455</span></div><div><div class="text-sm font-semibold">全新 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 6 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄6段</span></div><div class="sector">GaAs磊晶 <span class="mono text-red-400" style="font-size:11px">266.5 ▼10.0%</span> <span class="text-slate-600">16,197張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/17 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/17 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2455" data-name="全新" data-group="released" data-tags="icmanufacturing ind:通信網路"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2455</span></div><div><div class="text-sm font-semibold">全新 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 6 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄6段</span></div><div class="sector">通信網路 <span class="mono text-red-400" style="font-size:11px">266.5 ▼10.0%</span> <span class="text-slate-600" style="white-space:nowrap">16,197張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/17 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">11/16 期滿</span>
-          <span class="text-[11px] text-slate-400">2 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">2 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3189" data-name="景碩" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3189</span></div><div><div class="text-sm font-semibold">景碩 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">354.5 ▼9.9%</span> <span class="text-slate-600">25,345張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/16 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/16 期滿</div></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="4542" data-name="科嶠" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4542</span></div><div><div class="text-sm font-semibold">科嶠 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">精密零件 <span class="mono text-red-400" style="font-size:11px">150 ▼9.6%</span> <span class="text-slate-600">354張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/16 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/16 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="3189" data-name="景碩" data-group="released" data-tags="ind:半導體"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">3189</span></div><div><div class="text-sm font-semibold">景碩 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 3 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄3段</span></div><div class="sector">半導體 <span class="mono text-red-400" style="font-size:11px">354.5 ▼9.9%</span> <span class="text-slate-600" style="white-space:nowrap">25,345張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/16 期滿</span></div></div></div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono border-t border-slate-800">TPEx 上櫃</div><div><div class="table-row" data-code="4542" data-name="科嶠" data-group="released" data-tags="ind:電子零組件"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">4542</span></div><div><div class="text-sm font-semibold">科嶠 <span class="pill pill-gray ml-1" title="本站歷史庫收錄到 5 段處置期（自 2026-06-22 起收錄），非官方累犯次數">收錄5段</span></div><div class="sector">電子零組件 <span class="mono text-red-400" style="font-size:11px">150 ▼9.6%</span> <span class="text-slate-600" style="white-space:nowrap">354張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/16 期滿</span></div></div></div></div>
       </details>      <details class="mb-0">
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill pill-gray">11/13 期滿</span>
-          <span class="text-[11px] text-slate-400">1 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">1 檔</span>
         </summary>
-        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2360" data-name="致茂" data-group="released"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2360</span></div><div><div class="text-sm font-semibold">致茂</div><div class="sector">其他電子 <span class="mono text-red-400" style="font-size:11px">870 ▼8.6%</span> <span class="text-slate-600">4,211張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/13 期滿</span><div class="text-[10px] text-slate-500 mt-1 mono">11/13 期滿</div></div></div></div></div>
+        <div><div class="text-[10px] tracking-widest text-slate-500 uppercase px-3 pt-3 pb-1 mono">TWSE 上市</div><div><div class="table-row" data-code="2360" data-name="致茂" data-group="released" data-tags="ind:其他電子"><div class="flex items-center gap-2"><span class="severity-bar bg-yellow-500" style="height:32px;"></span><span class="ticker text-yellow-300 font-bold">2360</span></div><div><div class="text-sm font-semibold">致茂</div><div class="sector">其他電子 <span class="mono text-red-400" style="font-size:11px">870 ▼8.6%</span> <span class="text-slate-600" style="white-space:nowrap">4,211張</span></div></div><div class="end-date-desktop text-right"><span class="pill pill-yellow">11/13 期滿</span></div></div></div></div>
       </details>
     </div>
 <!-- AUTO:TAB3_CONTENT_END -->
@@ -1072,38 +1063,89 @@
 </main>
 
 <script>
-  // Map tag -> display name for status text
-  const TAG_NAMES = {
-    t50: '台股50',
-    memory: '記憶體',
-    icdesign: 'IC設計',
-    icmanufacturing: 'IC製造',
-    packaging: '封測',
-    pcb: 'PCB/ABF',
-    passive: '被動元件',
-    power: '電源/散熱',
-    optical: '光通訊',
-    satellite: '衛星',
-    shipping: '航運',
-    finance: '金融',
-    telecom: '電信'
-  };
+  const TAB_HASH = {1: 'active', 2: 'upcoming', 3: 'watch'};
 
-  function switchTab(n) {
+  function panelRows(n) {
+    return Array.from(document.querySelectorAll(`.tab-panel[data-panel="${n}"] .table-row`));
+  }
+
+  function activeTab() {
+    return Number(document.querySelector('.tab[data-active="true"]')?.dataset.tab || 1);
+  }
+
+  // 產業鈕的檔數以目前分頁為準；該分頁沒有的產業先收起來（已選取的保留，才能取消）
+  function refreshChips() {
+    const codes = {'': new Set()};
+    panelRows(activeTab()).forEach(row => {
+      codes[''].add(row.dataset.code);
+      (row.dataset.tags || '').split(/\s+/).filter(Boolean).forEach(tag => {
+        (codes[tag] = codes[tag] || new Set()).add(row.dataset.code);
+      });
+    });
+    document.querySelectorAll('.chip').forEach(chip => {
+      const n = codes[chip.dataset.tag]?.size || 0;
+      const badge = chip.querySelector('.chip-n');
+      if (badge) badge.textContent = n;
+      chip.hidden = !n && chip.dataset.tag !== '' && chip.dataset.active !== 'true';
+    });
+  }
+
+  function switchTab(n, {updateHash = true} = {}) {
     document.querySelectorAll('.tab').forEach(t => {
-      t.setAttribute('data-active', t.dataset.tab === String(n) ? 'true' : 'false');
+      const on = t.dataset.tab === String(n);
+      t.setAttribute('data-active', on);
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
     });
     document.querySelectorAll('.tab-panel').forEach(p => {
       p.setAttribute('data-active', p.dataset.panel === String(n) ? 'true' : 'false');
     });
+    refreshChips();
+    if (updateHash) history.replaceState(null, '', '#' + TAB_HASH[n]);
+    // 頁籤列已固定在頂端時換頁，回到新分頁的開頭，不要停在上一頁的捲動位置
+    const section = document.querySelector('.filter-section');
+    const bar = document.querySelector('.tabs');
+    if (section && bar && section.getBoundingClientRect().top < bar.offsetHeight) {
+      scrollTo({top: section.getBoundingClientRect().top + scrollY - bar.offsetHeight});
+    }
   }
 
+  // #active / #upcoming / #watch 直接開分頁；#stock=2330 開到有該股票的分頁並帶入搜尋
+  function routeFromHash() {
+    const hash = decodeURIComponent(location.hash.slice(1));
+    const stock = /^stock=([0-9A-Za-z]{4,6})$/.exec(hash);
+    if (stock) {
+      const n = [1, 2, 3].find(i => panelRows(i).some(r => r.dataset.code === stock[1])) || 1;
+      document.getElementById('stockSearch').value = stock[1];
+      switchTab(n, {updateHash: false});
+      applyFilter();
+      return;
+    }
+    const n = Object.keys(TAB_HASH).find(k => TAB_HASH[k] === hash);
+    if (n) switchTab(Number(n), {updateHash: false});
+  }
+
+  document.querySelector('.tabs').addEventListener('keydown', e => {
+    const step = {ArrowRight: 1, ArrowLeft: -1}[e.key];
+    let n = activeTab();
+    if (step) n = (n - 1 + step + 3) % 3 + 1;
+    else if (e.key === 'Home') n = 1;
+    else if (e.key === 'End') n = 3;
+    else return;
+    e.preventDefault();
+    switchTab(n);
+    document.getElementById('tab-' + n).focus();
+  });
+
   function toggleChip(el) {
-    // Single-select: activate only the clicked chip, deactivate all others
-    const clickedTag = el.dataset.tag;
+    // 單選；再按一次已選取的產業就回到「全部」
+    const tag = el.dataset.active === 'true' ? '' : el.dataset.tag;
     document.querySelectorAll('.chip').forEach(c => {
-      c.setAttribute('data-active', c.dataset.tag === clickedTag ? 'true' : 'false');
+      const on = c.dataset.tag === tag;
+      c.setAttribute('data-active', on);
+      c.setAttribute('aria-pressed', on);
     });
+    refreshChips();
     applyFilter();
   }
 
@@ -1187,12 +1229,16 @@
         status.innerHTML = '顯示全部';
       } else {
         const parts = [];
-        if (!showAll) parts.push(escapeHtml(TAG_NAMES[activeTag] || activeTag));
+        if (!showAll) parts.push(escapeHtml(activeChip.dataset.label));
         if (q) parts.push('搜尋「' + escapeHtml(q) + '」');
         status.innerHTML = '篩選中 · <span class="num">' + parts.join(' + ') + '</span>';
       }
     }
   }
+
+  refreshChips();
+  routeFromHash();
+  addEventListener('hashchange', routeFromHash);
 
   // 瀏覽統計：Abacus（免註冊、免API key）。原用的 CounterAPI v1 已於 2026/07 停用（410），故遷移。
   // /hit/ 會遞增並回傳 {"value":N}；日計數以台灣時間(UTC+8)換日，避免 UTC 造成早上8點才跨日。

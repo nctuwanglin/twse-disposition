@@ -30,6 +30,7 @@ import contextlib
 import shutil
 import tempfile
 import artifact_bundle
+import market_calendar
 from datetime import date, timedelta
 from pathlib import Path
 from collections import defaultdict
@@ -69,6 +70,7 @@ INDUSTRY_NAMES = {
     "27": "通信網路", "28": "電子零組件", "29": "電子通路", "30": "資訊服務",
     "31": "其他電子", "32": "文化創意", "33": "農業科技", "34": "電子商務",
     "35": "綠能環保", "36": "數位雲端", "37": "運動休閒", "38": "居家生活",
+    "91": "存託憑證",
 }
 
 # 注意標準門檻（%）：(第一款 6日累積, 第二款 30日起迄)
@@ -1115,10 +1117,19 @@ def fetch_twse_notetrans():
     data = safe_fetch_json(TWSE_NOTETRANS, default=[], source="twse_notetrans")
     if not source_ok("twse_notetrans"):
         return []
+    # 當日沒有任何注意累計時，openapi 回的是「唯一一列、欄位全空」而不是空陣列。
+    # 舊版把它當格式錯誤，頁面因此誤報「來源暫時無法取得」（2026-11-26、11-27、
+    # 12-09）。只認這一種形狀：欄位名稱仍要齊全；多列中夾空列照樣視為格式錯誤。
+    keys = ("Code", "RecentlyMetAttentionSecuritiesCriteria")
+    if (isinstance(data, list) and len(data) == 1 and isinstance(data[0], dict)
+            and all(k in data[0] for k in keys)
+            and not any(str(v or "").strip() for v in data[0].values())):
+        data = []
     try:
-        _validate_rows(data, "twse_notetrans", ("Code", "RecentlyMetAttentionSecuritiesCriteria"))
+        _validate_rows(data, "twse_notetrans", keys)
     except ValueError:
         return []
+    record_source("twse_notetrans", ok=True, rows=len(data))
     return [
         {"code": r.get("Code",""), "name": clean_name(r.get("Name","")),
          "exchange": "TWSE",
@@ -1140,6 +1151,7 @@ def fetch_tpex_warning():
                                ("證券代號", "證券名稱", "近期達本公司「公布注意交易資訊」標準之情形"))
     except ValueError:
         return []
+    record_source("tpex_warning", ok=True, rows=len(rows))
     result = []
     for d in rows:
         code = clean_name(d.get("證券代號", ""))
@@ -1887,55 +1899,14 @@ def write_build_manifest(today, *, mode, announcement_asof=None):
 # ──────────────────────────────────────────────
 # HTML 生成 — 共用
 # ──────────────────────────────────────────────
-_SECTOR_TAG_RULES = [
-    # IC 設計
-    ("IC設計",       "icdesign"),
-    ("類比",         "icdesign"),
-    # IC 製造 / 晶圓 / 面板 / 記憶體
-    ("矽晶圓",       "icmanufacturing"),
-    ("晶圓",         "icmanufacturing"),
-    ("面板",         "icmanufacturing"),
-    ("功率半導體",   "icmanufacturing"),
-    ("記憶體",       "icmanufacturing"),
-    ("DRAM",         "icmanufacturing"),
-    ("NOR",          "icmanufacturing"),
-    ("磊晶",         "icmanufacturing"),
-    ("GaAs",         "icmanufacturing"),
-    ("分離式",       "icmanufacturing"),
-    ("整流器",       "icmanufacturing"),
-    # 封裝測試
-    ("封測",         "packaging"),
-    ("封裝",         "packaging"),
-    ("導線架",       "packaging"),
-    # PCB / 基板
-    ("PCB",          "pcb"),
-    ("銅箔",         "pcb"),
-    ("CCL",          "pcb"),
-    ("基板",         "pcb"),
-    # 被動元件
-    ("MLCC",         "passive"),
-    ("被動元件",     "passive"),
-    ("電阻",         "passive"),
-    ("電容",         "passive"),
-    ("陶瓷",         "passive"),
-    ("電感",         "passive"),
-    # 光電 / 光學
-    ("光通訊",       "optical"),
-    ("光學",         "optical"),
-    ("光電",         "optical"),
-    # 衛星
-    ("衛星",         "satellite"),
-    # 電動車 / 電池 / 電源
-    ("EV",           "power"),
-    ("電源",         "power"),
-    ("電池",         "power"),
-    ("儲能",         "power"),
-]
-
-
-def sector_to_tags(sector: str) -> set:
-    """根據 sector 文字自動推導 tag 集合。"""
-    return {tag for kw, tag in _SECTOR_TAG_RULES if kw in sector}
+# 主題標籤（stock_info.json 手動 tags）→ 篩選鈕文字
+THEME_NAMES = {
+    "t50": "台股50", "memory": "記憶體", "icdesign": "IC設計", "icmanufacturing": "IC製造",
+    "packaging": "封測", "pcb": "PCB/ABF", "passive": "被動元件", "power": "電源/散熱",
+    "optical": "光通訊", "satellite": "衛星", "shipping": "航運", "finance": "金融",
+    "telecom": "電信",
+}
+INDUSTRY_TAG = "ind:"   # data-tags 裡官方產業別的前綴，與主題標籤區隔
 
 
 def load_stock_info():
@@ -1945,12 +1916,13 @@ def load_stock_info():
 
 def autofill_stock_info(stock_info, codes_needed):
     """
-    對 stock_info 缺漏的代碼，自動從公司基本資料 API 補 name/sector（產業別）。
-    tags 維持手動（sector_to_tags 會再從 sector 文字自動推導部分標籤）。
-    有新增時就地更新 dict 並寫回 stock_info.json，回傳新增檔數。
+    對 stock_info 缺漏的代碼（或缺官方產業別者），從公司基本資料 API 補齊。
+    industry 是官方產業別，頁面顯示與篩選都用它；sector 是早期手動描述，
+    與官方分類不一致的有 70 檔，只保留作紀錄。tags 維持手動。
+    有新增時就地更新 dict 並寫回 stock_info.json，回傳更新檔數。
     """
     missing = sorted(c for c in codes_needed
-                     if c not in stock_info and is_regular_stock(c))
+                     if is_regular_stock(c) and "industry" not in stock_info.get(c, {}))
     if not missing:
         return 0
 
@@ -1971,8 +1943,10 @@ def autofill_stock_info(stock_info, codes_needed):
         if c not in maps:
             continue
         name, ind, ex = maps[c]
-        sector = INDUSTRY_NAMES.get(ind, "")
-        stock_info[c] = {"name": name, "exchange": ex, "tags": "", "sector": sector}
+        industry = INDUSTRY_NAMES.get(ind, "")
+        entry = stock_info.setdefault(
+            c, {"name": name, "exchange": ex, "tags": "", "sector": industry})
+        entry["industry"] = industry
         added += 1
 
     if added:
@@ -1983,12 +1957,41 @@ def autofill_stock_info(stock_info, codes_needed):
 
 
 def get_stock_meta(code, stock_info):
-    meta   = stock_info.get(code, {})
-    sector = meta.get("sector", "")
-    manual = set(meta.get("tags", "").split())
-    auto   = sector_to_tags(sector)
-    tags   = " ".join(sorted(manual | auto))
-    return {"tags": tags, "sector": sector}
+    """顯示用產業與 data-tags（手動主題標籤 + 官方產業別）。"""
+    meta     = stock_info.get(code, {})
+    industry = meta.get("industry") or meta.get("sector", "")
+    tags     = set(meta.get("tags", "").split())
+    if industry:
+        tags.add(INDUSTRY_TAG + re.sub(r"\s+", "", industry))
+    return {"tags": " ".join(sorted(tags)), "sector": industry}
+
+
+def render_filter_chips(*fragments):
+    """
+    只列出頁面上真的有股票的產業／主題，依檔數排序。
+
+    舊版是 13 個寫死的主題鈕，新股只有官方產業別、沒有主題標籤，於是多數按鈕
+    按下去永遠是空的。檔數是三個分頁合計的不重複代碼；切換分頁時由前端改成
+    該分頁的檔數並隱藏 0 檔者。
+    """
+    members, codes = defaultdict(set), set()
+    for html in fragments:
+        for code, attrs in re.findall(r'data-code="([^"]+)"([^>]*)>', html):
+            codes.add(code)
+            m = re.search(r'data-tags="([^"]*)"', attrs)
+            for tag in (m.group(1).split() if m else []):
+                if tag.startswith(INDUSTRY_TAG) or tag in THEME_NAMES:
+                    members[tag].add(code)
+
+    def chip(tag, label, n, active=False):
+        return (f'        <button type="button" class="chip" data-tag="{tag}" data-label="{label}"'
+                f' aria-pressed="{str(active).lower()}" data-active="{str(active).lower()}"'
+                f' onclick="toggleChip(this)">{label} <span class="chip-n">{n}</span></button>')
+
+    ranked = sorted(members.items(),
+                    key=lambda kv: (not kv[0].startswith(INDUSTRY_TAG), -len(kv[1]), kv[0]))
+    return "\n".join([chip("", "全部", len(codes), True)] + [
+        chip(tag, THEME_NAMES.get(tag) or tag[len(INDUSTRY_TAG):], len(c)) for tag, c in ranked])
 
 
 def _quote_span(quote):
@@ -2007,7 +2010,7 @@ def _quote_span(quote):
         clr, arrow = "text-slate-400", "–"
     close_s = f"{close:,.2f}".rstrip("0").rstrip(".")
     pct_s   = f"{arrow}{abs(pct):.1f}%" if pct is not None else arrow
-    vol_s   = f' <span class="text-slate-600">{vol_k:,}張</span>' if vol_k else ""
+    vol_s   = f' <span class="text-slate-600" style="white-space:nowrap">{vol_k:,}張</span>' if vol_k else ""
     return (f' <span class="mono {clr}" style="font-size:11px">'
             f'{close_s} {pct_s}</span>{vol_s}')
 
@@ -2048,12 +2051,11 @@ def render_stock_row(stock, stock_info, today, pill_class_override=None, pill_la
                       f'非官方累犯次數">收錄{career}段</span>')
 
     end_html = ""
-    if "period_end" in stock and not is_yellow:
+    if "period_end" in stock:
         end_label = fmt_short(stock["period_end"])
-        end_html = f'<div class="text-[10px] text-slate-500 mt-1 mono">~ {end_label}</div>'
-    elif "period_end" in stock and is_yellow:
-        end_label = fmt_short(stock["period_end"])
-        end_html = f'<div class="text-[10px] text-slate-500 mt-1 mono">{end_label} 期滿</div>'
+        end_text  = f"{end_label} 期滿" if is_yellow else f"至 {end_label}"
+        if end_text != pill_label:   # 標籤已寫同一句就不重複
+            end_html = f'<div class="text-[10px] text-slate-500 mt-1 mono">{end_text}</div>'
 
     # R16：data-code/data-name 讓前端搜尋只比對代碼/股名，不再誤中價格、
     # 成交量等欄位文字；data-group="released" 讓 Tab3 的「注意累計」徽章
@@ -2165,9 +2167,47 @@ def render_source_notice():
             f'⚠ 部分更新：{names} 本次未取得，該區塊顯示的數字不代表市場實況</div>\n')
 
 
+def next_session_changes(active_groups, upcoming_groups, today):
+    """
+    下一交易日的異動：(日期, 恢復正常交易, 新處置生效)。
+
+    恢復交易＝現行有效處置在下一交易日之前期滿者；若同一檔當天又有新處置生效，
+    它並沒有恢復，只列在「新處置生效」。
+    """
+    nxt = market_calendar.next_session(today)
+    starts = {}
+    for ps, group in upcoming_groups.items():
+        if ps <= nxt:
+            for s in group["stocks"]:
+                starts.setdefault(s["code"], s)
+    resumes = [s for s in _canonical_active_by_code(active_groups).values()
+               if s["period_end"] < nxt and s["code"] not in starts]
+    by_code = lambda s: s["code"]
+    return nxt, sorted(resumes, key=by_code), sorted(starts.values(), key=by_code)
+
+
+def render_next_session(active_groups, upcoming_groups, today):
+    """頁首的「下一交易日」摘要——收盤後看這頁的人最需要的一行。"""
+    nxt, resumes, starts = next_session_changes(active_groups, upcoming_groups, today)
+
+    def names(stocks):
+        text = "、".join(f'{s["name"]}({s["code"]})' for s in stocks[:8])
+        return text + (f" …等 {len(stocks)} 檔" if len(stocks) > 8 else "")
+
+    parts = []
+    if resumes:
+        parts.append(f'<div><span class="pill pill-green">恢復交易 {len(resumes)}</span> {names(resumes)}</div>')
+    if starts:
+        parts.append(f'<div><span class="pill pill-red">新處置生效 {len(starts)}</span> {names(starts)}</div>')
+    if not parts:
+        parts.append('<div class="text-slate-400">沒有已公告的處置異動</div>')
+    return (f'        <div class="next-session"><div class="next-session-date">下一交易日 {fmt_weekday(nxt)}</div>'
+            + "".join(parts) + '</div>\n')
+
+
 def render_context_banner(taiex, total_active, today_released_count,
                           upcoming_count, upcoming_date, notetrans_twse, notetrans_tpex, today,
-                          announcement_asof=None):
+                          announcement_asof=None, next_session_html=""):
     # 大盤數字
     if taiex:
         close  = float(taiex["收盤指數"].replace(",",""))
@@ -2196,16 +2236,16 @@ def render_context_banner(taiex, total_active, today_released_count,
     else:
         upcoming_html = '<span class="text-slate-400">—</span>'
 
-    # 注意累計
-    nt_count = len(notetrans_twse) + len(notetrans_tpex)
-    nt_detail = (
-        f'TWSE {len(notetrans_twse)} 檔'
-        + (f'・TPEx {len(notetrans_tpex)} 檔' if notetrans_tpex else '')
-    )
-    # 列出累計股票代號
-    nt_codes = ", ".join(
-        f'{r["code"]}{r["name"]}' for r in (notetrans_twse + notetrans_tpex)
-    )
+    # 注意累計：兩市場分開講，沒抓到的寫「未取得」，不能寫成 0
+    def nt_part(label, source, rows):
+        if SOURCE_STATUS.get(source, {}).get("ok") is False:
+            return f"{label}未取得"
+        return f"{label} {len(rows)} 檔"
+    nt_html = (nt_part("上市", "twse_notetrans", notetrans_twse) + "・"
+               + nt_part("上櫃", "tpex_warning", notetrans_tpex))
+    nt_codes = "、".join(f'{r["name"]}({r["code"]})' for r in (notetrans_twse + notetrans_tpex))
+    if nt_codes:
+        nt_html += f'：<span class="text-slate-400">{nt_codes}</span>'
 
     return f"""  <div class="card mb-6 p-4 border-l-4" style="border-left-color: var(--amber);">
     <div class="flex items-start gap-3">
@@ -2215,12 +2255,10 @@ def render_context_banner(taiex, total_active, today_released_count,
         <div class="flex flex-wrap gap-x-6 gap-y-1 text-xs mb-2">
           <div><span class="text-slate-400">{taiex_label}</span> {taiex_html}</div>
           <div><span class="text-slate-400">處置中</span> <span class="text-red-400 font-bold mono">{total_active} 檔</span></div>
-          <div><span class="text-slate-400">今日出關</span> <span class="text-yellow-400 font-bold mono">{today_released_count} 檔</span></div>
+          <div><span class="text-slate-400">{fmt_short(today)} 恢復交易</span> <span class="text-yellow-400 font-bold mono">{today_released_count} 檔</span></div>
           {f'<div><span class="text-slate-400">即將加入</span> {upcoming_html}</div>' if upcoming_count else ''}
         </div>
-        <div class="text-[11px] text-slate-500">
-          注意累計 {nt_detail}：<span class="text-slate-400">{nt_codes}</span>
-        </div>
+{next_session_html}        <div class="text-[11px] text-slate-500">注意累計 {nt_html}</div>
 {render_data_freshness(today, announcement_asof)}{render_source_notice()}      </div>
     </div>
   </div>"""
@@ -2244,18 +2282,23 @@ def render_batch_block(batch, stock_info, today, is_latest=False, is_open=True,
     ann    = batch["ann_date"]
 
     is_expiring = (pe == today)
+    ends = [s["period_end"] for s in stocks if s.get("period_end")]
+    first_end = min(ends, default=pe)
 
     if status_pill is not None:
         pill = status_pill
-    elif is_latest:
-        pill = '<span class="pill pill-amber">最新公告 🆕</span>'
     elif is_expiring:
         # 迄日當天仍受管制，次一交易日才恢復正常交易
         pill = '<span class="pill pill-red">最後一天 ⏰</span>'
+    elif is_latest:
+        # 這批是「最近開始生效」；最新公告的通常還沒生效，列在分頁 2
+        pill = '<span class="pill pill-amber">最近生效</span>'
     else:
         pill = '<span class="pill pill-gray">處置中</span>'
 
-    period_label = f"處置期 {fmt_short(ps)} – {fmt_short(pe)}"
+    # 同一天開始的處置有 5 日與 7 日兩種，迄日不同時兩個都要寫
+    end_label = fmt_short(pe) if first_end == pe else f"{fmt_short(first_end)}／{fmt_short(pe)}"
+    period_label = f"處置期 {fmt_short(ps)} – {end_label}"
     ann_label    = f"公告 {fmt_short(ann)}"
     open_attr    = " open" if is_open else ""
 
@@ -2269,7 +2312,7 @@ def render_batch_block(batch, stock_info, today, is_latest=False, is_open=True,
 
     return f"""    <details class="card mb-3"{open_attr}>
       <summary class="p-3 flex items-center justify-between border-b border-slate-800">
-        <div class="flex items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2">
           {pill}
           <span class="text-sm font-semibold">{period_label}</span>
           <span class="text-[10px] text-slate-500 mono">{count} 檔</span>
@@ -2375,9 +2418,10 @@ def render_release_schedule(active_groups, today):
     rows = []
     for pe in sorted(by_end):
         stocks = sorted(by_end[pe], key=lambda s: s["code"])
-        days   = (pe - today).days
-        tag    = ('<span class="pill pill-red">最後一天</span>' if days == 0
-                  else f'<span class="mono text-slate-500">D+{days}</span>')
+        left   = market_calendar.sessions_left(today, pe)
+        tag    = ('<span class="pill pill-red">最後一天</span>' if left == 0
+                  else f'<span class="text-slate-400">剩 {left} 日</span>')
+        resume = fmt_weekday(market_calendar.next_session(pe))
         names  = "、".join(f'{s["name"]}({s["code"]})' for s in stocks[:8])
         if len(stocks) > 8:
             names += f" …等{len(stocks)}檔"
@@ -2386,13 +2430,13 @@ def render_release_schedule(active_groups, today):
             f'<span class="sched-date">{fmt_weekday(pe)}</span>'
             f'<span class="sched-tag">{tag}</span>'
             f'<span class="sched-count">{len(stocks)}檔</span>'
-            f'<span class="sched-names">{names}</span>'
+            f'<span class="sched-names"><span class="sched-resume">{resume} 恢復</span> {names}</span>'
             f'</div>')
     return f"""    <div class="card mb-3">
       <div class="p-3 border-b border-slate-800">
         <div class="text-sm font-semibold">📅 出關排程</div>
-        <div class="text-[11px] text-slate-400 mt-1">日期為處置<span class="text-slate-300">最後一日</span>，次一交易日解除本次處置 · 依現行有效管制（重疊處置取較長者）· 再處置以官方公告為準</div>
-        <div class="text-[10px] text-slate-500 mt-0.5">※ 本時間軸為全市場總覽，不受下方搜尋/產業篩選影響</div>
+        <div class="text-[11px] text-slate-400 mt-1">左側為處置<span class="text-slate-300">最後一日</span>；「剩 N 日」是交易日（已扣休市日，不含資料日當天）。重疊處置取較長者，再處置以官方公告為準。</div>
+        <div class="text-[10px] text-slate-500 mt-0.5">本表為全市場總覽，不受下方搜尋/產業篩選影響</div>
       </div>
       <div>{"".join(rows)}</div>
     </div>"""
@@ -2561,7 +2605,7 @@ def render_notetrans_rows(notetrans_list, stock_info, today, stock_quotes=None, 
         rows.append(
             # R16：data-code/data-name 讓前端搜尋只比對代碼/股名（見
             # render_stock_row 的同一備註），不會誤中收盤價、成交量等文字。
-            f'<div class="table-row" data-code="{r["code"]}" data-name="{r["name"]}"{tags}>'
+            f'<div class="table-row row-wide" data-code="{r["code"]}" data-name="{r["name"]}"{tags}>'
             f'<div class="flex items-center gap-2">'
             f'<span class="severity-bar {sev_color}" style="height:32px;"></span>'
             f'<span class="ticker {ticker_cl}">{r["code"]}</span>'
@@ -2614,6 +2658,13 @@ def render_tab3(notetrans_twse, notetrans_tpex, released_groups, stock_info, tod
         <div class="text-[11px] text-slate-400 mt-1">{down_names}本次抓取失敗，此清單<span class="text-slate-300">不是「今天沒有注意累計股」</span>，而是查不到。下一班會自動重試。</div>
       </div>
     </div>""")
+    else:
+        sections.append(f"""    <div class="card mb-3" data-section="radar">
+      <div class="p-3">
+        <div class="text-sm font-semibold">⚡ 注意累計中：{fmt_short(today)} 沒有股票</div>
+        <div class="text-[11px] text-slate-400 mt-1">兩市場來源都正常，名單內沒有 4 碼股票（權證、可轉債不列入）。</div>
+      </div>
+    </div>""")
 
     # ── Section 1.5: 處置績效統計（歷史庫樣本）──
     if perf_html:
@@ -2632,7 +2683,7 @@ def render_tab3(notetrans_twse, notetrans_tpex, released_groups, stock_info, tod
             open_attr = " open" if len(release_blocks) < 3 else ""
             # pe 是處置最後一日；pe == 前一交易日 ⇒ 今天起恢復正常交易
             is_today = (pe == prev_trading)
-            label_pill = "今日恢復交易 ⏰" if is_today else f"{fmt_short(pe)} 期滿"
+            label_pill = f"{fmt_short(today)} 恢復交易" if is_today else f"{fmt_short(pe)} 期滿"
             pill_cls   = "pill-red" if is_today else "pill-gray"
             count      = len(stocks)
 
@@ -2648,7 +2699,7 @@ def render_tab3(notetrans_twse, notetrans_tpex, released_groups, stock_info, tod
             release_blocks.append(f"""      <details class="mb-0"{open_attr}>
         <summary class="px-3 py-2 flex items-center gap-2 border-b border-slate-800 cursor-pointer">
           <span class="pill {pill_cls}">{label_pill}</span>
-          <span class="text-[11px] text-slate-400">{count} 檔 · 目前無有效處置</span>
+          <span class="text-[11px] text-slate-400">{count} 檔</span>
         </summary>
         <div>{rows_html}</div>
       </details>""")
@@ -3202,7 +3253,7 @@ def _render_bundle(bundle, *, allow_drop=False):
     upcoming_date  = min(upcoming_groups) if upcoming_groups else None
 
     print(f"  處置中: {total_active} 檔 (TWSE:{twse_count} TPEx:{tpex_count})")
-    print(f"  最新批次: {latest_count} 檔 / 即將被處置: {upcoming_count} 檔 / 今日出關: {today_released} 檔")
+    print(f"  最新批次: {latest_count} 檔 / 即將被處置: {upcoming_count} 檔 / 資料日恢復交易: {today_released} 檔")
     print(f"  二次處置: {second_count} 檔 / 注意累計: TWSE {len(notetrans_twse)} TPEx {len(notetrans_tpex)}")
 
     # 讀 stock_info（離線重繪不對外補抓缺漏的公司基本資料）
@@ -3232,7 +3283,11 @@ def _render_bundle(bundle, *, allow_drop=False):
         upcoming_count, upcoming_date,
         notetrans_twse, notetrans_tpex, today,
         announcement_asof=ann_asof,
+        next_session_html=render_next_session(active_groups, upcoming_groups, today),
     )
+    if market_calendar.needs_extension(today):
+        print(f"::warning::休市日曆只到 {market_calendar.COVERAGE_END}，"
+              f"請在 scripts/market_calendar.py 補次年休市日")
     stats_html = render_stats(total_active, latest_count, second_count,
                               twse_count, tpex_count, latest_ann, deltas=deltas,
                               baseline_date=baseline.get("date") if baseline else None)
@@ -3255,6 +3310,8 @@ def _render_bundle(bundle, *, allow_drop=False):
     html = replace_between(html, "<!-- AUTO:DATE_START -->",          "<!-- AUTO:DATE_END -->",          date_html)
     html = replace_between(html, "<!-- AUTO:CONTEXT_START -->",       "<!-- AUTO:CONTEXT_END -->",       context_html)
     html = replace_between(html, "<!-- AUTO:STATS_START -->",         "<!-- AUTO:STATS_END -->",         stats_html)
+    html = replace_between(html, "<!-- AUTO:CHIPS_START -->",         "<!-- AUTO:CHIPS_END -->",
+                           render_filter_chips(tab1_html, tab2_html, tab3_html))
     html = replace_between(html, "<!-- AUTO:TAB1_BATCHES_START -->",  "<!-- AUTO:TAB1_BATCHES_END -->",  tab1_html)
     html = replace_between(html, "<!-- AUTO:TAB2_CONTENT_START -->",  "<!-- AUTO:TAB2_CONTENT_END -->",  tab2_html)
     html = replace_between(html, "<!-- AUTO:TAB3_CONTENT_START -->",  "<!-- AUTO:TAB3_CONTENT_END -->",  tab3_html)
@@ -3280,7 +3337,7 @@ def _render_bundle(bundle, *, allow_drop=False):
     preview = 'false' if live else 'true'
     health_text = '正在查詢更新健康狀態…' if live else '離線預覽，非即時健康檢查；正式網站未變更。'
     health = (f'<div id="update-health" data-preview="{preview}" role="status" '
-              'style="margin:12px auto;padding:12px;max-width:1200px;font-size:12px;line-height:1.8">'
+              'class="health-line">'
               f'<span data-health-output>{health_text}</span> '
               '<a href="https://github.com/nctuwanglin/twse-disposition/actions/workflows/update.yml" '
               'target="_blank" rel="noopener">更新執行紀錄</a></div>')
