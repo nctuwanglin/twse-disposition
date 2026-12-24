@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-23",
-  "quote_date": "2026-12-23",
+  "date": "2026-12-24",
+  "quote_date": "2026-12-24",
   "announcement_asof": "2026-12-23",
-  "total_active": 10,
+  "total_active": 11,
   "twse": 2,
-  "tpex": 8,
+  "tpex": 9,
   "second": 0,
   "notetrans": 0,
   "prev_day": {
-    "date": "2026-12-22",
-    "total_active": 11,
-    "twse": 3,
+    "date": "2026-12-23",
+    "total_active": 10,
+    "twse": 2,
     "tpex": 8,
     "second": 0,
-    "notetrans": 3
+    "notetrans": 0
   }
 }
