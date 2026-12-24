@@ -197,7 +197,7 @@
    "thresholds": {
     "current_close": 131.5,
     "latest_date": "2026-12-24",
-    "history_days": 18,
+    "history_days": 39,
     "clause1": {
      "ref_date": "2026-12-16",
      "ref_close": 93.6,
@@ -207,8 +207,17 @@
      "diff_pct": -7.467680608365026,
      "triggered": true
     },
-    "vol_avg": 665.4117647058823,
-    "vol_days": 17
+    "clause2": {
+     "ref_date": "2026-11-13",
+     "ref_close": 105.5,
+     "cum_pct": 24.644549763033176,
+     "pct": 100.0,
+     "threshold": 211.0,
+     "diff_pct": 60.45627376425855,
+     "triggered": false
+    },
+    "vol_avg": 432.55263157894734,
+    "vol_days": 38
    }
   },
   {
@@ -250,22 +259,29 @@
    "criteria": "連續四次 (12/21–12/24)",
    "raw_criteria": "115年12月21日至115年12月24日連續四次",
    "thresholds": {
-    "current_close": 48.1,
-    "latest_date": "2026-11-30",
-    "history_days": 21,
+    "current_close": 85.1,
+    "latest_date": "2026-12-24",
+    "history_days": 39,
     "clause1": {
-     "ref_date": "2026-11-20",
-     "ref_close": 50.0,
-     "cum_pct": -3.799999999999997,
+     "ref_date": "2026-12-16",
+     "ref_close": 52.0,
+     "cum_pct": 63.65384615384614,
      "pct": 30.0,
-     "threshold": 65.0,
-     "diff_pct": 35.13513513513513,
-     "triggered": false,
-     "next_session_ref_date": "2026-11-23",
-     "next_session_threshold": 62.53
+     "threshold": 67.60000000000001,
+     "diff_pct": -20.564042303172723,
+     "triggered": true
     },
-    "vol_avg": 108.65,
-    "vol_days": 20
+    "clause2": {
+     "ref_date": "2026-11-13",
+     "ref_close": 51.6,
+     "cum_pct": 64.92248062015503,
+     "pct": 100.0,
+     "threshold": 103.2,
+     "diff_pct": 21.269095182138674,
+     "triggered": false
+    },
+    "vol_avg": 427.6842105263158,
+    "vol_days": 38
    }
   },
   {
@@ -275,29 +291,22 @@
    "criteria": "連續二次 (12/23–12/24)",
    "raw_criteria": "115年12月23日至115年12月24日連續二次",
    "thresholds": {
-    "current_close": 72.7,
-    "latest_date": "2026-12-24",
-    "history_days": 39,
+    "current_close": 28.2,
+    "latest_date": "2026-11-30",
+    "history_days": 21,
     "clause1": {
-     "ref_date": "2026-12-16",
-     "ref_close": 43.75,
-     "cum_pct": 66.17142857142858,
+     "ref_date": "2026-11-20",
+     "ref_close": 29.9,
+     "cum_pct": -5.685618729096988,
      "pct": 30.0,
-     "threshold": 56.875,
-     "diff_pct": -21.76753782668501,
-     "triggered": true
+     "threshold": 38.87,
+     "diff_pct": 37.83687943262411,
+     "triggered": false,
+     "next_session_ref_date": "2026-11-23",
+     "next_session_threshold": 36.465
     },
-    "clause2": {
-     "ref_date": "2026-11-13",
-     "ref_close": 37.7,
-     "cum_pct": 92.83819628647214,
-     "pct": 100.0,
-     "threshold": 75.4,
-     "diff_pct": 3.713892709766166,
-     "triggered": false
-    },
-    "vol_avg": 447.63157894736844,
-    "vol_days": 38
+    "vol_avg": 351.95,
+    "vol_days": 20
    }
   },
   {
