@@ -3,10 +3,10 @@
   "artifacts": {
     "assets/health.js": "cb04c7f25d9f4eb20dba9fe2019f1fe2f14de3a81f65898debd7e9da9a693ce0",
     "dispo.json": "80780eccfac12a7bfe7ae83515ea5799cc5d598e513e13885a24c5e48998cd50",
-    "index.html": "1a5deed82920ebbe8dd8627d2fc08a81caf003973db985f80e4d01d99de2f04e"
+    "index.html": "a146baf537f1a7e67ce6b8dcf54029c0bd6b79570fe8aaabe3020961f6279782"
   },
   "data_date": "2026-12-24",
-  "generator": "32a7d9648a5b",
+  "generator": "5885ecf1f7e8",
   "mode": "live",
   "schema": 1,
   "sources": {
