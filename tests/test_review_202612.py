@@ -148,9 +148,17 @@ class ExternalTextTests(unittest.TestCase):
     def test_markup_cannot_enter_through_name_or_code(self):
         self.assertEqual(u.clean_name('<b>台積電</b>'), '台積電')
         self.assertNotRegex(u.clean_name('甲" onmouseover="x <img src=x'), r'[<>"]')
+        self.assertEqual(u.clean_name(r'甲\074img'), '甲074img')
         self.assertTrue(u.is_regular_stock('2330'))
         for bad in ('23"0', '<b>1', '233', '23301', ''):
             self.assertFalse(u.is_regular_stock(bad), bad)
+
+
+class MarkerTests(unittest.TestCase):
+    def test_content_is_inserted_literally(self):
+        content = r'甲\074b\1\g<0>'
+        self.assertEqual(u.replace_between('<!--A-->old<!--B-->', '<!--A-->', '<!--B-->', content),
+                         f'<!--A-->\n{content}\n<!--B-->')
 
 
 class StylesheetTests(unittest.TestCase):

@@ -269,7 +269,7 @@ def clean_name(raw):
     # TPEx 名稱格式：股名(相對URL)
     s = re.sub(r"\([^)]*(?:\.\./|https?://)[^)]*\)", "", s)
     # 股名會直接進到頁面文字與 data-* 屬性：殘缺標籤或引號在入口就拿掉
-    return re.sub(r"[<>\"'`]", "", s).strip()
+    return re.sub(r"[<>\"'`\\]", "", s).strip()
 
 
 def is_regular_stock(code):
@@ -1738,7 +1738,7 @@ def released_securities(expired_groups, active_groups):
                     stock["period_end"] > latest[code]["period_end"]):
                 latest[code] = stock
     groups = {}
-    for stock in latest.values():
+    for stock in sorted(latest.values(), key=lambda s: s["code"]):
         pe = stock["period_end"]
         groups.setdefault(pe, {"period_end": pe, "stocks": []})["stocks"].append(stock)
     return groups
@@ -2797,7 +2797,10 @@ def replace_between(html, start_marker, end_marker, new_content):
         raise MarkerError(f"marker 順序錯誤：{start_marker!r} 出現在 {end_marker!r} 之後")
 
     pattern = rf"({re.escape(start_marker)}).*?({re.escape(end_marker)})"
-    result, count = re.subn(pattern, rf"\1\n{new_content}\n\2", html, count=1, flags=re.DOTALL)
+    result, count = re.subn(
+        # 用函式插入：字串樣板會把內容裡的反斜線當跳脫序列解讀
+        pattern, lambda m: f"{m.group(1)}\n{new_content}\n{m.group(2)}",
+        html, count=1, flags=re.DOTALL)
     if count != 1:
         raise MarkerError(f"marker 區段取代失敗：{start_marker!r}")
     return result
