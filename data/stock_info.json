@@ -2139,5 +2139,19 @@
     "tags": "",
     "sector": "資訊服務",
     "industry": "資訊服務"
+  },
+  "3558": {
+    "name": "神準",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "通信網路",
+    "industry": "通信網路"
+  },
+  "5212": {
+    "name": "凌網",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "資訊服務",
+    "industry": "資訊服務"
   }
 }
