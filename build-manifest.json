@@ -2,8 +2,8 @@
   "announcement_asof": "2026-12-23",
   "artifacts": {
     "assets/health.js": "cb04c7f25d9f4eb20dba9fe2019f1fe2f14de3a81f65898debd7e9da9a693ce0",
-    "dispo.json": "8cb8fecd69a446c943cb54253343fdd6b8df8d59a20a3468726553d99eb5e228",
-    "index.html": "679af835204efb387cfc45fe36b1d1170615f012b71a54fca60f8a96b4ef60e9"
+    "dispo.json": "36916b893d4f4a7ba7556a29527d6072544c7b65d750cc45054f12add1287378",
+    "index.html": "e62e483f009e632cfe0043ab8b763dbe5f51839223fcfa5e34adb2de08d4d6ba"
   },
   "data_date": "2026-12-24",
   "generator": "5885ecf1f7e8",
@@ -49,11 +49,10 @@
     },
     "twse_punish": {
       "as_of": null,
-      "endpoint": "https://openapi.twse.com.tw/v1/announcement/punish",
+      "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish",
       "error": null,
-      "fallback_reason": "HTTPError: HTTP Error 307: Temporary Redirect",
       "ok": true,
-      "rows": 1
+      "rows": 41
     },
     "twse_quotes": {
       "as_of": "20261224",
