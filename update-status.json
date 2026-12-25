@@ -2,13 +2,13 @@
   "data_date": "2026-12-24",
   "degraded_sources": [],
   "last_attempt": {
-    "at": "2026-12-25T16:49:49Z",
+    "at": "2026-12-25T18:46:52Z",
     "outcome": "success",
-    "run_id": "51816834273"
+    "run_id": "51831338087"
   },
-  "last_market_change_at": "2026-12-25T16:49:49Z",
-  "last_successful_check_at": "2026-12-25T16:49:49Z",
-  "market_hash": "8cb8fecd69a446c943cb54253343fdd6b8df8d59a20a3468726553d99eb5e228",
+  "last_market_change_at": "2026-12-25T18:46:52Z",
+  "last_successful_check_at": "2026-12-25T18:46:52Z",
+  "market_hash": "36916b893d4f4a7ba7556a29527d6072544c7b65d750cc45054f12add1287378",
   "pipeline_since_run_id": "37106777249",
   "pipeline_version": 2,
   "schema": 1,
@@ -52,11 +52,10 @@
     },
     "twse_punish": {
       "as_of": null,
-      "endpoint": "https://openapi.twse.com.tw/v1/announcement/punish",
+      "endpoint": "https://www.twse.com.tw/rwd/zh/announcement/punish",
       "error": null,
-      "fallback_reason": "HTTPError: HTTP Error 307: Temporary Redirect",
       "ok": true,
-      "rows": 1
+      "rows": 41
     },
     "twse_quotes": {
       "as_of": "20261224",
