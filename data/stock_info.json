@@ -2153,5 +2153,19 @@
     "tags": "",
     "sector": "資訊服務",
     "industry": "資訊服務"
+  },
+  "5388": {
+    "name": "中磊",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "通信網路",
+    "industry": "通信網路"
+  },
+  "7823": {
+    "name": "奧義賽博-KY創",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "數位雲端",
+    "industry": "數位雲端"
   }
 }

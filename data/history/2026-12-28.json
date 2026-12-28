@@ -14,7 +14,7 @@
   "twse": 1,
   "tpex": 9,
   "second": 0,
-  "notetrans": 5
+  "notetrans": 7
  },
  "active": [
   {
@@ -190,11 +190,43 @@
  ],
  "notetrans": [
   {
+   "code": "5388",
+   "name": "中磊",
+   "exchange": "TWSE",
+   "criteria": "連續二次 (12/24–12/28)",
+   "raw_criteria": "115年12月24日至115年12月28日連續二次",
+   "thresholds": {
+    "current_close": 112.5,
+    "latest_date": "2026-12-28",
+    "history_days": 40,
+    "clause1": {
+     "ref_date": "2026-12-17",
+     "ref_close": 76.3,
+     "cum_pct": 47.44429882044561,
+     "pct": 32.0,
+     "threshold": 100.716,
+     "diff_pct": -10.474666666666673,
+     "triggered": true
+    },
+    "clause2": {
+     "ref_date": "2026-11-16",
+     "ref_close": 68.9,
+     "cum_pct": 63.280116110304775,
+     "pct": 100.0,
+     "threshold": 137.8,
+     "diff_pct": 22.4888888888889,
+     "triggered": false
+    },
+    "vol_avg": 8321.410256410256,
+    "vol_days": 39
+   }
+  },
+  {
    "code": "7765",
    "name": "中華資安",
    "exchange": "TWSE",
-   "criteria": "連續四次 (12/21–12/24)",
-   "raw_criteria": "115年12月21日至115年12月24日連續四次115年12月14日至115年12月24日等九個營業日已有五次",
+   "criteria": "115年12月15日至115年12月28日等九個營業日已有五",
+   "raw_criteria": "115年12月15日至115年12月28日等九個營業日已有五次",
    "thresholds": {
     "current_close": 643.0,
     "latest_date": "2026-12-28",
@@ -224,11 +256,43 @@
    }
   },
   {
+   "code": "7823",
+   "name": "奧義賽博-KY創",
+   "exchange": "TWSE",
+   "criteria": "連續二次 (12/24–12/28)",
+   "raw_criteria": "115年12月24日至115年12月28日連續二次115年12月15日至115年12月28日等九個營業日已有五次",
+   "thresholds": {
+    "current_close": 136.0,
+    "latest_date": "2026-12-28",
+    "history_days": 40,
+    "clause1": {
+     "ref_date": "2026-12-17",
+     "ref_close": 93.1,
+     "cum_pct": 46.079484425349094,
+     "pct": 32.0,
+     "threshold": 122.892,
+     "diff_pct": -9.638235294117651,
+     "triggered": true
+    },
+    "clause2": {
+     "ref_date": "2026-11-16",
+     "ref_close": 80.1,
+     "cum_pct": 69.78776529338329,
+     "pct": 100.0,
+     "threshold": 160.2,
+     "diff_pct": 17.794117647058815,
+     "triggered": false
+    },
+    "vol_avg": 379.61538461538464,
+    "vol_days": 39
+   }
+  },
+  {
    "code": "9103",
    "name": "美德醫療-DR",
    "exchange": "TWSE",
-   "criteria": "115年12月14日至115年12月24日等九個營業日已有五",
-   "raw_criteria": "115年12月14日至115年12月24日等九個營業日已有五次",
+   "criteria": "115年12月15日至115年12月28日等九個營業日已有五",
+   "raw_criteria": "115年12月15日至115年12月28日等九個營業日已有五次",
    "thresholds": {
     "current_close": 5.1,
     "latest_date": "2026-12-28",
@@ -1764,6 +1828,14 @@
    "vol_k": 7063,
    "date": "20261228"
   },
+  "5388": {
+   "close": 112.5,
+   "change": 3.0,
+   "change_pct": 2.73972602739726,
+   "vol_k": 67527,
+   "monthly_avg": 78.77,
+   "date": "20261228"
+  },
   "5490": {
    "close": 47.2,
    "change": -3.0,
@@ -1962,6 +2034,14 @@
    "change": -6.0,
    "change_pct": -9.950248756218906,
    "vol_k": 973,
+   "date": "20261228"
+  },
+  "7823": {
+   "close": 136.0,
+   "change": -10.0,
+   "change_pct": -6.8493150684931505,
+   "vol_k": 3123,
+   "monthly_avg": 93.93,
    "date": "20261228"
   },
   "7827": {
