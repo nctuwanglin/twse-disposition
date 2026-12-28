@@ -37,6 +37,21 @@
   "period_end": "2026-10-15",
   "period_start": "2026-10-08"
  },
+ "1795:2026-12-18:2026-12-24": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "1795",
+  "during_pct": 9.226190476190466,
+  "entry_close": 168.0,
+  "exchange": "TWSE",
+  "exit_close": 183.5,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "美時",
+  "period_end": "2026-12-24",
+  "period_start": "2026-12-18"
+ },
  "1799:2026-12-15:2026-12-21": {
   "after5_overlap": false,
   "after5_pct": null,
@@ -420,16 +435,14 @@
   "period_start": "2026-08-03"
  },
  "3051:2026-12-14:2026-12-18": {
+  "after5_date": "2026-12-28",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -9.298245614035084,
   "code": "3051",
   "during_pct": 19.246861924686208,
   "entry_close": 23.9,
   "exchange": "TWSE",
   "exit_close": 28.5,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "力特",
   "period_end": "2026-12-18",
   "period_start": "2026-12-14"
@@ -994,16 +1007,14 @@
   "period_start": "2026-12-09"
  },
  "3529:2026-12-14:2026-12-18": {
+  "after5_date": "2026-12-28",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": 10.230547550432266,
   "code": "3529",
   "during_pct": 12.116316639741509,
   "entry_close": 3095.0,
   "exchange": "TPEx",
   "exit_close": 3470.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "力旺",
   "period_end": "2026-12-18",
   "period_start": "2026-12-14"
@@ -1898,16 +1909,14 @@
   "period_start": "2026-06-26"
  },
  "5490:2026-12-10:2026-12-18": {
+  "after5_date": "2026-12-28",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -6.53465346534653,
   "code": "5490",
   "during_pct": 28.498727735368966,
   "entry_close": 39.3,
   "exchange": "TPEx",
   "exit_close": 50.5,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "同亨",
   "period_end": "2026-12-18",
   "period_start": "2026-12-10"
@@ -2117,17 +2126,37 @@
   "period_end": "2026-10-01",
   "period_start": "2026-09-21"
  },
- "6245:2026-12-10:2026-12-18": {
-  "after5_overlap": false,
+ "6241:2026-12-18:2026-12-24": {
+  "after5_overlap": true,
+  "after5_overlap_events": [
+   {
+    "code": "6241",
+    "period_end": "2026-12-30",
+    "period_start": "2026-12-23"
+   }
+  ],
   "after5_pct": null,
+  "code": "6241",
+  "during_pct": 14.763779527559052,
+  "entry_close": 25.4,
+  "exchange": "TPEx",
+  "exit_close": 29.15,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "鑫永洋",
+  "period_end": "2026-12-24",
+  "period_start": "2026-12-18"
+ },
+ "6245:2026-12-10:2026-12-18": {
+  "after5_date": "2026-12-28",
+  "after5_overlap": false,
+  "after5_pct": 13.571428571428568,
   "code": "6245",
   "during_pct": 21.739130434782616,
   "entry_close": 115.0,
   "exchange": "TPEx",
   "exit_close": 140.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "立端",
   "period_end": "2026-12-18",
   "period_start": "2026-12-10"
