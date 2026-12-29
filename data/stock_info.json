@@ -2167,5 +2167,12 @@
     "tags": "",
     "sector": "數位雲端",
     "industry": "數位雲端"
+  },
+  "5353": {
+    "name": "台林",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "通信網路",
+    "industry": "通信網路"
   }
 }
