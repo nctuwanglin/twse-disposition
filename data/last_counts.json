@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-29",
-  "quote_date": "2026-12-29",
-  "announcement_asof": "2026-12-29",
-  "total_active": 8,
-  "twse": 1,
+  "date": "2026-12-30",
+  "quote_date": "2026-12-30",
+  "announcement_asof": "2026-12-30",
+  "total_active": 12,
+  "twse": 5,
   "tpex": 7,
-  "second": 0,
-  "notetrans": 6,
+  "second": 1,
+  "notetrans": 2,
   "prev_day": {
-    "date": "2026-12-28",
-    "total_active": 10,
+    "date": "2026-12-29",
+    "total_active": 8,
     "twse": 1,
-    "tpex": 9,
+    "tpex": 7,
     "second": 0,
-    "notetrans": 7
+    "notetrans": 6
   }
 }

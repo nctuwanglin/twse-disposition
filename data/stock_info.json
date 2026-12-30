@@ -2174,5 +2174,12 @@
     "tags": "",
     "sector": "通信網路",
     "industry": "通信網路"
+  },
+  "6733": {
+    "name": "博晟生醫",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "生技醫療",
+    "industry": "生技醫療"
   }
 }

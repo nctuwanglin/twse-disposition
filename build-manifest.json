@@ -1,11 +1,11 @@
 {
-  "announcement_asof": "2026-12-29",
+  "announcement_asof": "2026-12-30",
   "artifacts": {
     "assets/health.js": "cb04c7f25d9f4eb20dba9fe2019f1fe2f14de3a81f65898debd7e9da9a693ce0",
-    "dispo.json": "ceccb414d0ca533e5767218f476a38503bd40a428733da4897e0a0a361142914",
-    "index.html": "cc105dafdfbc40d2e75398d19b378a2e18ad502351e3e363ea95651ed0fefe9f"
+    "dispo.json": "8d10817336a374664b4d13b7ed1e10a863325ad8ae6e46dae507d1fb7476c63d",
+    "index.html": "dd447e855255a9e4688685e02323ebf1e73ae9ffecdc6b8f25e9d7b20ed02ca3"
   },
-  "data_date": "2026-12-29",
+  "data_date": "2026-12-30",
   "generator": "5885ecf1f7e8",
   "mode": "live",
   "schema": 1,
@@ -21,13 +21,13 @@
       "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal",
       "error": null,
       "ok": true,
-      "rows": 79
+      "rows": 78
     },
     "tpex_quotes": {
-      "as_of": "20261229",
+      "as_of": "20261230",
       "error": null,
       "ok": true,
-      "rows": 995
+      "rows": 983
     },
     "tpex_warning": {
       "as_of": null,
@@ -36,16 +36,16 @@
       "rows": 2
     },
     "trading_calendar": {
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "error": null,
       "ok": true,
-      "rows": 60
+      "rows": 61
     },
     "twse_notetrans": {
       "as_of": null,
       "error": null,
       "ok": true,
-      "rows": 8
+      "rows": 2
     },
     "twse_punish": {
       "as_of": null,
@@ -55,7 +55,7 @@
       "rows": 43
     },
     "twse_quotes": {
-      "as_of": "20261229",
+      "as_of": "20261230",
       "error": null,
       "ok": true,
       "rows": 1406

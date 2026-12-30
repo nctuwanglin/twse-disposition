@@ -2205,16 +2205,14 @@
   "period_start": "2026-08-10"
  },
  "6274:2026-12-16:2026-12-22": {
+  "after5_date": "2026-12-30",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -2.12389380530974,
   "code": "6274",
   "during_pct": 2.169981916817365,
   "entry_close": 553.0,
   "exchange": "TPEx",
   "exit_close": 565.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "台燿",
   "period_end": "2026-12-22",
   "period_start": "2026-12-16"
@@ -2355,6 +2353,21 @@
   "name": "普鴻",
   "period_end": "2026-12-21",
   "period_start": "2026-12-15"
+ },
+ "6590:2026-12-22:2026-12-29": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "6590",
+  "during_pct": -7.14285714285714,
+  "entry_close": 224.0,
+  "exchange": "TPEx",
+  "exit_close": 208.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "普鴻",
+  "period_end": "2026-12-29",
+  "period_start": "2026-12-22"
  },
  "6617:2026-07-08:2026-07-21": {
   "after5_overlap": false,
@@ -2822,6 +2835,21 @@
   "period_end": "2026-12-10",
   "period_start": "2026-12-04"
  },
+ "7717:2026-12-18:2026-12-29": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "7717",
+  "during_pct": -4.102564102564099,
+  "entry_close": 780.0,
+  "exchange": "TPEx",
+  "exit_close": 748.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "萊德光電-KY",
+  "period_end": "2026-12-29",
+  "period_start": "2026-12-18"
+ },
  "7772:2026-09-24:2026-10-02": {
   "after5_date": "2026-10-12",
   "after5_overlap": false,
@@ -3022,16 +3050,14 @@
   "period_start": "2026-08-03"
  },
  "8046:2026-12-16:2026-12-22": {
+  "after5_date": "2026-12-30",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -0.6072874493927127,
   "code": "8046",
   "during_pct": 2.171664943123064,
   "entry_close": 483.5,
   "exchange": "TWSE",
   "exit_close": 494.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "南電",
   "period_end": "2026-12-22",
   "period_start": "2026-12-16"
@@ -3220,7 +3246,14 @@
   "period_start": "2026-11-05"
  },
  "8272:2026-12-21:2026-12-28": {
-  "after5_overlap": false,
+  "after5_overlap": true,
+  "after5_overlap_events": [
+   {
+    "code": "8272",
+    "period_end": "2027-01-07",
+    "period_start": "2026-12-31"
+   }
+  ],
   "after5_pct": null,
   "code": "8272",
   "during_pct": 25.0,
