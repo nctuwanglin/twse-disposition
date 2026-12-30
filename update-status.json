@@ -1,14 +1,14 @@
 {
-  "data_date": "2026-12-29",
+  "data_date": "2026-12-30",
   "degraded_sources": [],
   "last_attempt": {
-    "at": "2026-12-29T20:03:49Z",
+    "at": "2026-12-30T17:14:50Z",
     "outcome": "success",
-    "run_id": "52602589711"
+    "run_id": "52800026165"
   },
-  "last_market_change_at": "2026-12-29T20:03:49Z",
-  "last_successful_check_at": "2026-12-29T20:03:49Z",
-  "market_hash": "ceccb414d0ca533e5767218f476a38503bd40a428733da4897e0a0a361142914",
+  "last_market_change_at": "2026-12-30T17:14:50Z",
+  "last_successful_check_at": "2026-12-30T17:14:50Z",
+  "market_hash": "8d10817336a374664b4d13b7ed1e10a863325ad8ae6e46dae507d1fb7476c63d",
   "pipeline_since_run_id": "37106777249",
   "pipeline_version": 2,
   "schema": 1,
@@ -24,13 +24,13 @@
       "endpoint": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal",
       "error": null,
       "ok": true,
-      "rows": 79
+      "rows": 78
     },
     "tpex_quotes": {
-      "as_of": "20261229",
+      "as_of": "20261230",
       "error": null,
       "ok": true,
-      "rows": 995
+      "rows": 983
     },
     "tpex_warning": {
       "as_of": null,
@@ -39,16 +39,16 @@
       "rows": 2
     },
     "trading_calendar": {
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "error": null,
       "ok": true,
-      "rows": 60
+      "rows": 61
     },
     "twse_notetrans": {
       "as_of": null,
       "error": null,
       "ok": true,
-      "rows": 8
+      "rows": 2
     },
     "twse_punish": {
       "as_of": null,
@@ -58,7 +58,7 @@
       "rows": 43
     },
     "twse_quotes": {
-      "as_of": "20261229",
+      "as_of": "20261230",
       "error": null,
       "ok": true,
       "rows": 1406
