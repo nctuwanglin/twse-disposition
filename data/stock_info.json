@@ -2181,5 +2181,19 @@
     "tags": "",
     "sector": "生技醫療",
     "industry": "生技醫療"
+  },
+  "6470": {
+    "name": "宇智",
+    "exchange": "TPEx",
+    "tags": "",
+    "sector": "通信網路",
+    "industry": "通信網路"
+  },
+  "6541": {
+    "name": "泰福-KY",
+    "exchange": "TWSE",
+    "tags": "",
+    "sector": "生技醫療",
+    "industry": "生技醫療"
   }
 }

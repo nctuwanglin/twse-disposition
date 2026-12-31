@@ -1407,6 +1407,28 @@
   "period_end": "2026-12-21",
   "period_start": "2026-12-15"
  },
+ "4198:2026-12-23:2026-12-30": {
+  "after5_overlap": true,
+  "after5_overlap_events": [
+   {
+    "code": "4198",
+    "period_end": "2027-01-05",
+    "period_start": "2026-12-29"
+   }
+  ],
+  "after5_pct": null,
+  "code": "4198",
+  "during_pct": 11.33004926108374,
+  "entry_close": 101.5,
+  "exchange": "TPEx",
+  "exit_close": 113.0,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "欣大健康",
+  "period_end": "2026-12-30",
+  "period_start": "2026-12-23"
+ },
  "4526:2026-10-30:2026-11-09": {
   "after5_date": "2026-11-16",
   "after5_overlap": false,
@@ -2166,6 +2188,21 @@
   "period_end": "2026-12-24",
   "period_start": "2026-12-18"
  },
+ "6241:2026-12-23:2026-12-30": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "6241",
+  "during_pct": -0.8833922261484051,
+  "entry_close": 28.3,
+  "exchange": "TPEx",
+  "exit_close": 28.05,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "鑫永洋",
+  "period_end": "2026-12-30",
+  "period_start": "2026-12-23"
+ },
  "6245:2026-12-10:2026-12-18": {
   "after5_date": "2026-12-28",
   "after5_overlap": false,
@@ -2218,16 +2255,14 @@
   "period_start": "2026-12-16"
  },
  "6423:2026-12-17:2026-12-23": {
+  "after5_date": "2026-12-31",
   "after5_overlap": false,
-  "after5_pct": null,
+  "after5_pct": -21.83333333333334,
   "code": "6423",
   "during_pct": 18.811881188118807,
   "entry_close": 101.0,
   "exchange": "TPEx",
   "exit_close": 120.0,
-  "missing": [
-   "after5_pct"
-  ],
   "name": "億而得",
   "period_end": "2026-12-23",
   "period_start": "2026-12-17"
@@ -2368,6 +2403,21 @@
   "name": "普鴻",
   "period_end": "2026-12-29",
   "period_start": "2026-12-22"
+ },
+ "6614:2026-12-21:2026-12-30": {
+  "after5_overlap": false,
+  "after5_pct": null,
+  "code": "6614",
+  "during_pct": 13.188220230473767,
+  "entry_close": 78.1,
+  "exchange": "TWSE",
+  "exit_close": 88.4,
+  "missing": [
+   "after5_pct"
+  ],
+  "name": "資拓宏宇",
+  "period_end": "2026-12-30",
+  "period_start": "2026-12-21"
  },
  "6617:2026-07-08:2026-07-21": {
   "after5_overlap": false,
