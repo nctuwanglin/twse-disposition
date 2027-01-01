@@ -232,34 +232,34 @@
  ],
  "notetrans": [
   {
-   "code": "6541",
-   "name": "泰福-KY",
+   "code": "7823",
+   "name": "奧義賽博-KY創",
    "exchange": "TWSE",
-   "criteria": "連續二次 (12/29–12/30)",
-   "raw_criteria": "115年12月29日至115年12月30日連續二次",
+   "criteria": "連續二次 (12/30–12/31)",
+   "raw_criteria": "115年12月30日至115年12月31日連續二次",
    "thresholds": {
-    "current_close": 40.95,
+    "current_close": 180.0,
     "latest_date": "2026-12-31",
     "history_days": 43,
     "clause1": {
      "ref_date": "2026-12-22",
-     "ref_close": 25.1,
-     "cum_pct": 63.147410358565736,
+     "ref_close": 121.0,
+     "cum_pct": 48.760330578512395,
      "pct": 32.0,
-     "threshold": 33.132000000000005,
-     "diff_pct": -19.091575091575088,
+     "threshold": 159.72,
+     "diff_pct": -11.266666666666667,
      "triggered": true
     },
     "clause2": {
      "ref_date": "2026-11-19",
-     "ref_close": 24.4,
-     "cum_pct": 67.82786885245903,
+     "ref_close": 68.5,
+     "cum_pct": 162.77372262773721,
      "pct": 100.0,
-     "threshold": 48.8,
-     "diff_pct": 19.169719169719155,
-     "triggered": false
+     "threshold": 137.0,
+     "diff_pct": -23.88888888888889,
+     "triggered": true
     },
-    "vol_avg": 473.3333333333333,
+    "vol_avg": 480.0,
     "vol_days": 42
    }
   },
@@ -2218,7 +2218,7 @@
   "twse_notetrans": {
    "ok": true,
    "as_of": null,
-   "rows": 2,
+   "rows": 3,
    "error": null
   },
   "twse_punish": {
